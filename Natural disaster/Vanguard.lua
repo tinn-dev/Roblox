@@ -610,7 +610,7 @@ function VG_OWNER_PARTS()
         pcall(VG_SETHIDDEN, LOCAL_PLAYER, "MaxSimulationRadius", math.huge)
         pcall(VG_SETHIDDEN, LOCAL_PLAYER, "SimulationRadius", math.huge)
     end
-    if VG_SETSIMRADIUS then pcall(VG_SETSIMRADIUS, 900.000.000, 9.000.000.000) end
+    if VG_SETSIMRADIUS then pcall(VG_SETSIMRADIUS, 900000000, 9000000000) end
 
     for _, other in ipairs(PLAYERS:GetPlayers()) do
         if other ~= LOCAL_PLAYER then
