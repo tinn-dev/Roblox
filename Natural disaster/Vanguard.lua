@@ -1,11 +1,20 @@
--- [ ========== EXECUTION  ========== ] --
+-- [ ========== EXECUTION ========== ] --
 
-if not game:IsLoaded() then game.Loaded:Wait() end
-if game.PlaceId ~= 189707 then return end
+if not game:IsLoaded() then
+    game.Loaded:Wait()
+end
 
-ENV = (getgenv and getgenv()) or _G
-if ENV.VG_LOADED then return end
-if ENV then ENV.VG_LOADED = true end
+if game.PlaceId ~= 189707 then
+    return
+end
+
+local ENV = (getgenv and getgenv()) or _G
+
+if ENV.VG_LOADED then
+    return
+end
+
+ENV.VG_LOADED = true
 
 -- [ ========== SERVICES & REFERENCES  ========== ] --
 
