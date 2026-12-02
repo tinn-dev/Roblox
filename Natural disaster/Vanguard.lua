@@ -3,7 +3,7 @@
 if not game:IsLoaded() then game.Loaded:Wait() end
 if game.PlaceId ~= 189707 then return end
 
-ENV = (getgenv and getgenv())
+ENV = (getgenv and getgenv()) or _G
 if ENV.VG_LOADED then return end
 if ENV then ENV.VG_LOADED = true end
 
@@ -601,7 +601,7 @@ function VG_OWNER_PARTS()
         pcall(VG_SETHIDDEN, LOCAL_PLAYER, "MaxSimulationRadius", math.huge)
         pcall(VG_SETHIDDEN, LOCAL_PLAYER, "SimulationRadius", math.huge)
     end
-    if VG_SETSIMRADIUS then pcall(VG_SETSIMRADIUS, 9e8, 9e9) end
+    if VG_SETSIMRADIUS then pcall(VG_SETSIMRADIUS, 900.000.000, 9.000.000.000) end
 
     for _, other in ipairs(PLAYERS:GetPlayers()) do
         if other ~= LOCAL_PLAYER then
