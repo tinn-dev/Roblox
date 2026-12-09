@@ -387,7 +387,7 @@ VG_ICON.AnchorPoint = Vector2.new(0.5, 0.5)
 VG_ICON.Size = UDim2.new(0.6, 0, 0.6, 0)
 VG_ICON.Position = UDim2.new(0.5, 0, 0.5, 0)
 VG_ICON.BackgroundTransparency = 1
-VG_ICON.Image = "rbxassetid://91221760435176"
+VG_ICON.Image = "rbxassetid://120650226928899"
 VG_ICON.Parent = VG_BUTTON
 
 VG_MENU = Instance.new("Frame")
@@ -399,7 +399,7 @@ VG_MENU.SizeConstraint = Enum.SizeConstraint.RelativeXY
 VG_MENU.BackgroundColor3 = ROBLOX.BackgroundColor3
 VG_MENU.BackgroundTransparency = ROBLOX.BackgroundTransparency
 VG_MENU.BorderSizePixel = 0
-VG_MENU.Visible = false
+VG_MENU.Visible = true
 VG_MENU.ClipsDescendants = true
 VG_MENU.Parent = VG_SG
 Instance.new("UICorner", VG_MENU).CornerRadius = UDim.new(0.05, 0)
@@ -880,7 +880,7 @@ AntiPartFling, TOGGLE_APF = ADD_OPTION(140519548062693, "Anti part fling", funct
 end)
 if GET_SETTING("AntiPartFling") then TOGGLE_APF(true) end
 
--- [ ========== DISASTER PROTECTION  ========== ] --
+-- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
 
 ADD_SEPARATOR("Natural disaster protections")
 
