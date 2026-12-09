@@ -362,7 +362,7 @@ VG_SG.IgnoreGuiInset = true
 VG_SG.ResetOnSpawn = false
 VG_SG.Parent = CORE
 
-VG_BUTTON_HOLDER = Instance.new("ImageButton")
+VG_BUTTON_HOLDER = Instance.new("Frame")
 VG_BUTTON_HOLDER.Name = HTTP:GenerateGUID(false) .. "_" .. math.random(100000, 999999)
 VG_BUTTON_HOLDER.Size = ROBLOX.Size
 VG_BUTTON_HOLDER.Position = UDim2.new(1, 8, 0, 0)
