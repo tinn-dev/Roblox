@@ -8287,26 +8287,26 @@
   "skin-tone-5": {
     "popularity": 9999,
     "base": "🏾",
-    "category": "Component"
+    "category": "Tones"
   },
   "skin-tone-4": {
     "popularity": 9999,
     "base": "🏽",
-    "category": "Component"
+    "category": "Tones"
   },
   "skin-tone-3": {
     "popularity": 9999,
     "base": "🏼",
-    "category": "Component"
+    "category": "Tones"
   },
   "skin-tone-6": {
     "popularity": 9999,
     "base": "🏿",
-    "category": "Component"
+    "category": "Tones"
   },
   "skin-tone-2": {
     "popularity": 9999,
     "base": "🏻",
-    "category": "Component"
+    "category": "Tones"
   }
 }
