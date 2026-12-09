@@ -1,4 +1,4 @@
--- [ ========== EXECUTION ========== ] --
+-- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
 
 if not game:IsLoaded() then
     game.Loaded:Wait()
@@ -16,7 +16,7 @@ end
 
 ENV.VG_LOADED = true
 
--- [ ========== SERVICES & REFERENCES  ========== ] --
+-- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
 
 CR = cloneref or function(object) return object end
 CORE = CR(game:GetService("CoreGui"))
@@ -31,12 +31,7 @@ LOCAL_PLAYER = PLAYERS.LocalPlayer
 UNIBAR = CORE:WaitForChild("TopBarApp"):WaitForChild("TopBarApp"):WaitForChild("UnibarLeftFrame"):WaitForChild("UnibarMenu"):WaitForChild("2"):WaitForChild("Unibar")
 ROBLOX = CORE:WaitForChild("TopBarApp"):WaitForChild("TopBarApp"):WaitForChild("MenuIconHolder"):WaitForChild("TriggerPoint"):WaitForChild("IconHitArea")
 
-VG_SG = Instance.new("ScreenGui")
-VG_SG.IgnoreGuiInset = true
-VG_SG.ResetOnSpawn = false
-VG_SG.Parent = CORE
-
--- [ ========== SETTINGS  ========== ] --
+-- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
 
 SETTINGS_PATH = "[NDS] VANGUARD/options.json"
 
@@ -110,12 +105,12 @@ function GET_SETTING(key)
     return READ_SETTING()[key]
 end
 
--- [ ========== SOUND EFFECTS  ========== ] --
+-- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
 
 VG_SOUND = Instance.new("Sound")
 VG_SOUND.Looped = false
 VG_SOUND.Volume = 1
-VG_SOUND.Parent = VG_SG
+VG_SOUND.Parent = CORE
 
 function Sound(id)
     VG_SOUND:Stop()
@@ -123,7 +118,7 @@ function Sound(id)
     VG_SOUND:Play()
 end
 
--- [ ========== NOTIFICATIONS  ========== ] --
+-- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
 
 notifyId = 0
 currentNotification = nil
@@ -360,24 +355,40 @@ function Notify(title, text, duration)
     end)
 end
 
--- [ ========== MAIN INTERFACE  ========== ] --
+-- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
+
+VG_SG = Instance.new("ScreenGui")
+VG_SG.IgnoreGuiInset = true
+VG_SG.ResetOnSpawn = false
+VG_SG.Parent = CORE
+
+VG_BUTTON_HOLDER = Instance.new("ImageButton")
+VG_BUTTON_HOLDER.Name = HTTP:GenerateGUID(false) .. "_" .. math.random(100000, 999999)
+VG_BUTTON_HOLDER.Size = ROBLOX.Size
+VG_BUTTON_HOLDER.Position = UDim2.new(1, 8, 0, 0)
+VG_BUTTON_HOLDER.BackgroundColor3 = ROBLOX.BackgroundColor3
+VG_BUTTON_HOLDER.BackgroundTransparency = ROBLOX.BackgroundTransparency
+VG_BUTTON_HOLDER.Parent = UNIBAR
+Instance.new("UICorner", VG_BUTTON_HOLDER).CornerRadius = UDim.new(1, 0)
 
 VG_BUTTON = Instance.new("ImageButton")
-VG_BUTTON.Name = HTTP:GenerateGUID(false) .. "_" .. math.random(100000, 999999)
-VG_BUTTON.Size = ROBLOX.Size
-VG_BUTTON.Position = UDim2.new(1, 8, 0, 0)
-VG_BUTTON.BackgroundColor3 = ROBLOX.BackgroundColor3
-VG_BUTTON.BackgroundTransparency = ROBLOX.BackgroundTransparency
-VG_BUTTON.Parent = UNIBAR
+VG_BUTTON.AnchorPoint = Vector2.new(0.5, 0.5)
+VG_BUTTON.Position = UDim2.new(0.5, 0, 0.5, 0)
+VG_BUTTON.Size = UDim2.fromOffset(35, 35)
+VG_BUTTON.BackgroundColor3 = Color3.fromRGB(208, 217, 251)
+VG_BUTTON.BackgroundTransparency = 1
+VG_BUTTON.BorderSizePixel = 0
+VG_BUTTON.AutoButtonColor = false
+VG_BUTTON.Parent = VG_BUTTON_HOLDER
+Instance.new("UICorner", VG_BUTTON).CornerRadius = UDim.new(1, 0)
 
 VG_ICON = Instance.new("ImageLabel")
 VG_ICON.AnchorPoint = Vector2.new(0.5, 0.5)
-VG_ICON.Size = UDim2.new(0.5, 0, 0.5, 0)
+VG_ICON.Size = UDim2.new(0.6, 0, 0.6, 0)
 VG_ICON.Position = UDim2.new(0.5, 0, 0.5, 0)
 VG_ICON.BackgroundTransparency = 1
 VG_ICON.Image = "rbxassetid://91221760435176"
 VG_ICON.Parent = VG_BUTTON
-Instance.new("UICorner", VG_BUTTON).CornerRadius = UDim.new(1, 0)
 
 VG_MENU = Instance.new("Frame")
 VG_MENU.AnchorPoint = Vector2.new(0.5, 0.5)
@@ -439,7 +450,7 @@ VG_LAY.SortOrder = Enum.SortOrder.LayoutOrder
 VG_LAY.Padding = UDim.new(0, 1)
 VG_LAY.Parent = VG_SCROLL
 
--- [ ========== MENU & OPTIONS  ========== ] --
+-- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
 
 VG_TWEEN = nil
 
@@ -470,11 +481,20 @@ function OPEN_VG()
     end
 end
 
+VG_BUTTON.MouseEnter:Connect(function()
+    VG_BUTTON.BackgroundTransparency = 0.880
+end)
+
+VG_BUTTON.MouseLeave:Connect(function()
+    VG_BUTTON.BackgroundTransparency = 1
+end)
+
 VG_BUTTON.MouseButton1Click:Connect(function()
     if GUISERVICE.MenuIsOpen then return end
     OPEN_VG()
     Sound("14243105702")
 end)
+
 VG_CLOSE.MouseButton1Click:Connect(function()
     OPEN_VG()
     Sound("14243105702")
@@ -485,7 +505,7 @@ GUISERVICE.MenuOpened:Connect(function()
 end)
 
 ROBLOX:GetPropertyChangedSignal("Size"):Connect(function()
-    VG_BUTTON.Size = ROBLOX.Size
+    VG_BUTTON_HOLDER.Size = ROBLOX.Size
 end)
 
 function ADD_SEPARATOR(name)
@@ -596,7 +616,7 @@ function ADD_OPTION(icon, name, callback)
     return option, ToggleClick
 end
 
--- [ ========== PHYSICS OWNERSHIP  ========== ] --
+-- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
 
 VG_SETHIDDEN = sethiddenproperty or sethiddenprop
 VG_SETSIMRADIUS = setsimulationradius
@@ -670,7 +690,7 @@ function VG_UNREGISTER_VELOCITY(key)
     end
 end
 
--- [ ========== EXPLOITER PROTECTIONS  ========== ] --
+-- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
 
 ADD_SEPARATOR("Protection against exploiters")
 
@@ -1312,13 +1332,18 @@ end
 function PD_MONITOR(character)
     DISABLE_PD()
 
+    local currentTag
+
     local function CheckTag(child)
         if child.Name ~= "SurvivalTag" then return end
+        if currentTag == child then return end
 
         if VG_PD_VALUE_CHANGED then
             VG_PD_VALUE_CHANGED:Disconnect()
             VG_PD_VALUE_CHANGED = nil
         end
+
+        currentTag = child
 
         local function Update()
             if not child.Parent then return end
@@ -1331,14 +1356,15 @@ function PD_MONITOR(character)
         end
 
         Update()
+
         VG_PD_VALUE_CHANGED = child.Changed:Connect(Update)
     end
+
+    VG_PD_CHILD_ADDED = character.ChildAdded:Connect(CheckTag)
 
     for _, child in ipairs(character:GetChildren()) do
         CheckTag(child)
     end
-
-    VG_PD_CHILD_ADDED = character.ChildAdded:Connect(CheckTag)
 end
 
 if LOCAL_PLAYER.Character then
