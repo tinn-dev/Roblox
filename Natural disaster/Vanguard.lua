@@ -643,7 +643,7 @@ function VG_OWNER_PARTS()
     end
 end
 
--- [ ========== PARTS HANDLER  ========== ] --
+-- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
 
 VG_VELOCITY_SETS = {}
 VG_VELOCITY_CONNECTION = nil
