@@ -1,8312 +1,9974 @@
-{
-  "hole": {
+[
+  {
+    "id": 658127,
     "popularity": 493,
     "base": "🕳️",
     "category": "Smileys"
   },
-  "heartpulse": {
+  {
+    "id": 581332,
     "popularity": 43,
     "base": "💗",
     "category": "Smileys"
   },
-  "green-heart": {
+  {
+    "id": 569983,
     "popularity": 85,
     "base": "💚",
     "category": "Smileys"
   },
-  "black-heart": {
+  {
+    "id": 102487,
     "popularity": 87,
     "base": "🖤",
     "category": "Smileys"
   },
-  "no-mouth": {
+  {
+    "id": 242780,
     "popularity": 160,
     "base": "😶",
     "category": "Smileys"
   },
-  "smiley-cat": {
+  {
+    "id": 107544,
     "popularity": 240,
     "base": "😺",
     "category": "Smileys"
   },
-  "face-with-raised-eyebrow": {
+  {
+    "id": 608880,
     "popularity": 129,
     "base": "🤨",
     "category": "Smileys"
   },
-  "hankey": {
+  {
+    "id": 336917,
     "popularity": 98,
     "base": "💩",
     "category": "Smileys"
   },
-  "smirk": {
+  {
+    "id": 827922,
     "popularity": 40,
     "base": "😏",
     "category": "Smileys"
   },
-  "thought-balloon": {
+  {
+    "id": 322599,
     "popularity": 335,
     "base": "💭",
     "category": "Smileys"
   },
-  "dash": {
+  {
+    "id": 289771,
     "popularity": 207,
     "base": "💨",
     "category": "Smileys"
   },
-  "face-with-hand-over-mouth": {
+  {
+    "id": 899678,
     "popularity": 73,
     "base": "🤭",
     "category": "Smileys"
   },
-  "persevere": {
+  {
+    "id": 939594,
     "popularity": 142,
     "base": "😣",
     "category": "Smileys"
   },
-  "scream-cat": {
+  {
+    "id": 915597,
     "popularity": 360,
     "base": "🙀",
     "category": "Smileys"
   },
-  "alien": {
+  {
+    "id": 359895,
     "popularity": 299,
     "base": "👽",
     "category": "Smileys"
   },
-  "confounded": {
+  {
+    "id": 149114,
     "popularity": 161,
     "base": "😖",
     "category": "Smileys"
   },
-  "face-with-cowboy-hat": {
+  {
+    "id": 263181,
     "popularity": 145,
     "base": "🤠",
     "category": "Smileys"
   },
-  "yum": {
+  {
+    "id": 613989,
     "popularity": 39,
     "base": "😋",
     "category": "Smileys"
   },
-  "sweat": {
+  {
+    "id": 770209,
     "popularity": 138,
     "base": "😓",
     "category": "Smileys"
   },
-  "heart-eyes-cat": {
+  {
+    "id": 249440,
     "popularity": 146,
     "base": "😻",
     "category": "Smileys"
   },
-  "sleeping": {
+  {
+    "id": 335255,
     "popularity": 72,
     "base": "😴",
     "category": "Smileys"
   },
-  "dizzy": {
+  {
+    "id": 281049,
     "popularity": 217,
     "base": "💫",
     "category": "Smileys"
   },
-  "astonished": {
+  {
+    "id": 265476,
     "popularity": 111,
     "base": "😲",
     "category": "Smileys"
   },
-  "rage": {
+  {
+    "id": 722136,
     "popularity": 51,
     "base": "😡",
     "category": "Smileys"
   },
-  "worried": {
+  {
+    "id": 368143,
     "popularity": 141,
     "base": "😟",
     "category": "Smileys"
   },
-  "boom": {
+  {
+    "id": 152169,
     "popularity": 92,
     "base": "💥",
     "category": "Smileys"
   },
-  "shushing-face": {
+  {
+    "id": 221143,
     "popularity": 153,
     "base": "🤫",
     "category": "Smileys"
   },
-  "sleepy": {
+  {
+    "id": 389265,
     "popularity": 188,
     "base": "😪",
     "category": "Smileys"
   },
-  "revolving-hearts": {
+  {
+    "id": 658417,
     "popularity": 47,
     "base": "💞",
     "category": "Smileys"
   },
-  "imp": {
+  {
+    "id": 140297,
     "popularity": 278,
     "base": "👿",
     "category": "Smileys"
   },
-  "stuck-out-tongue-closed-eyes": {
+  {
+    "id": 295815,
     "popularity": 109,
     "base": "😝",
     "category": "Smileys"
   },
-  "smiley": {
+  {
+    "id": 852307,
     "popularity": 50,
     "base": "😃",
     "category": "Smileys"
   },
-  "pouting-cat": {
+  {
+    "id": 185236,
     "popularity": 291,
     "base": "😾",
     "category": "Smileys"
   },
-  "money-mouth-face": {
+  {
+    "id": 339011,
     "popularity": 166,
     "base": "🤑",
     "category": "Smileys"
   },
-  "speech-balloon": {
+  {
+    "id": 109048,
     "popularity": 375,
     "base": "💬",
     "category": "Smileys"
   },
-  "upside-down-face": {
+  {
+    "id": 551584,
     "popularity": 69,
     "base": "🙃",
     "category": "Smileys"
   },
-  "zany-face": {
+  {
+    "id": 621113,
     "popularity": 59,
     "base": "🤪",
     "category": "Smileys"
   },
-  "hugging-face": {
+  {
+    "id": 776614,
     "popularity": 23,
     "base": "🤗",
     "category": "Smileys"
   },
-  "frowning": {
+  {
+    "id": 101696,
     "popularity": 348,
     "base": "😦",
     "category": "Smileys"
   },
-  "flushed": {
+  {
+    "id": 730338,
     "popularity": 29,
     "base": "😳",
     "category": "Smileys"
   },
-  "woozy-face": {
+  {
+    "id": 353439,
     "popularity": 96,
     "base": "🥴",
     "category": "Smileys"
   },
-  "laughing": {
+  {
+    "id": 118444,
     "popularity": 22,
     "base": "😆",
     "category": "Smileys"
   },
-  "broken-heart": {
+  {
+    "id": 279031,
     "popularity": 65,
     "base": "💔",
     "category": "Smileys"
   },
-  "zzz": {
+  {
+    "id": 284811,
     "popularity": 135,
     "base": "💤",
     "category": "Smileys"
   },
-  "smile": {
+  {
+    "id": 928688,
     "popularity": 56,
     "base": "😄",
     "category": "Smileys"
   },
-  "mask": {
+  {
+    "id": 767275,
     "popularity": 156,
     "base": "😷",
     "category": "Smileys"
   },
-  "nauseated-face": {
+  {
+    "id": 573391,
     "popularity": 103,
     "base": "🤢",
     "category": "Smileys"
   },
-  "star-struck": {
+  {
+    "id": 828779,
     "popularity": 68,
     "base": "🤩",
     "category": "Smileys"
   },
-  "disappointed": {
+  {
+    "id": 727178,
     "popularity": 84,
     "base": "😞",
     "category": "Smileys"
   },
-  "crying-cat-face": {
+  {
+    "id": 261310,
     "popularity": 317,
     "base": "😿",
     "category": "Smileys"
   },
-  "pensive": {
+  {
+    "id": 428871,
     "popularity": 34,
     "base": "😔",
     "category": "Smileys"
   },
-  "stuck-out-tongue-winking-eye": {
+  {
+    "id": 651695,
     "popularity": 53,
     "base": "😜",
     "category": "Smileys"
   },
-  "white-heart": {
+  {
+    "id": 887388,
     "popularity": 9999,
     "base": "🤍",
     "category": "Smileys"
   },
-  "100": {
+  {
+    "id": 567516,
     "popularity": 45,
     "base": "💯",
     "category": "Smileys"
   },
-  "hot-face": {
+  {
+    "id": 231093,
     "popularity": 83,
     "base": "🥵",
     "category": "Smileys"
   },
-  "sweat-smile": {
+  {
+    "id": 718129,
     "popularity": 15,
     "base": "😅",
     "category": "Smileys"
   },
-  "purple-heart": {
+  {
+    "id": 449294,
     "popularity": 33,
     "base": "💜",
     "category": "Smileys"
   },
-  "white-frowning-face": {
+  {
+    "id": 512982,
     "popularity": 94,
     "base": "☹️",
     "category": "Smileys"
   },
-  "open-mouth": {
+  {
+    "id": 419900,
     "popularity": 181,
     "base": "😮",
     "category": "Smileys"
   },
-  "grin": {
+  {
+    "id": 565742,
     "popularity": 12,
     "base": "😁",
     "category": "Smileys"
   },
-  "clown-face": {
+  {
+    "id": 201432,
     "popularity": 152,
     "base": "🤡",
     "category": "Smileys"
   },
-  "joy": {
+  {
+    "id": 447299,
     "popularity": 1,
     "base": "😂",
     "category": "Smileys"
   },
-  "speak-no-evil": {
+  {
+    "id": 162220,
     "popularity": 150,
     "base": "🙊",
     "category": "Smileys"
   },
-  "yellow-heart": {
+  {
+    "id": 590023,
     "popularity": 108,
     "base": "💛",
     "category": "Smileys"
   },
-  "heart-eyes": {
+  {
+    "id": 759610,
     "popularity": 9,
     "base": "😍",
     "category": "Smileys"
   },
-  "heart-decoration": {
+  {
+    "id": 459619,
     "popularity": 259,
     "base": "💟",
     "category": "Smileys"
   },
-  "fearful": {
+  {
+    "id": 811390,
     "popularity": 267,
     "base": "😨",
     "category": "Smileys"
   },
-  "right-anger-bubble": {
+  {
+    "id": 379176,
     "popularity": 1297,
     "base": "🗯️",
     "category": "Smileys"
   },
-  "two-hearts": {
+  {
+    "id": 205789,
     "popularity": 13,
     "base": "💕",
     "category": "Smileys"
   },
-  "skull-and-crossbones": {
+  {
+    "id": 615161,
     "popularity": 158,
     "base": "☠️",
     "category": "Smileys"
   },
-  "brown-heart": {
+  {
+    "id": 344697,
     "popularity": 9999,
     "base": "🤎",
     "category": "Smileys"
   },
-  "orange-heart": {
+  {
+    "id": 699171,
     "popularity": 151,
     "base": "🧡",
     "category": "Smileys"
   },
-  "face-with-thermometer": {
+  {
+    "id": 393533,
     "popularity": 390,
     "base": "🤒",
     "category": "Smileys"
   },
-  "neutral-face": {
+  {
+    "id": 158072,
     "popularity": 74,
     "base": "😐",
     "category": "Smileys"
   },
-  "triumph": {
+  {
+    "id": 659635,
     "popularity": 102,
     "base": "😤",
     "category": "Smileys"
   },
-  "slightly-frowning-face": {
+  {
+    "id": 913164,
     "popularity": 186,
     "base": "🙁",
     "category": "Smileys"
   },
-  "smiling-imp": {
+  {
+    "id": 587148,
     "popularity": 79,
     "base": "😈",
     "category": "Smileys"
   },
-  "rolling-on-the-floor-laughing": {
+  {
+    "id": 734755,
     "popularity": 3,
     "base": "🤣",
     "category": "Smileys"
   },
-  "hushed": {
+  {
+    "id": 783515,
     "popularity": 229,
     "base": "😯",
     "category": "Smileys"
   },
-  "japanese-ogre": {
+  {
+    "id": 270943,
     "popularity": 260,
     "base": "👹",
     "category": "Smileys"
   },
-  "anguished": {
+  {
+    "id": 579688,
     "popularity": 289,
     "base": "😧",
     "category": "Smileys"
   },
-  "eye-in-speech-bubble": {
+  {
+    "id": 171570,
     "popularity": 1357,
     "base": "👁️‍🗨️",
     "category": "Smileys"
   },
-  "gift-heart": {
+  {
+    "id": 939483,
     "popularity": 134,
     "base": "💝",
     "category": "Smileys"
   },
-  "face-with-monocle": {
+  {
+    "id": 550249,
     "popularity": 143,
     "base": "🧐",
     "category": "Smileys"
   },
-  "ghost": {
+  {
+    "id": 764313,
     "popularity": 276,
     "base": "👻",
     "category": "Smileys"
   },
-  "relaxed": {
+  {
+    "id": 342263,
     "popularity": 17,
     "base": "☺️",
     "category": "Smileys"
   },
-  "anger": {
+  {
+    "id": 392641,
     "popularity": 195,
     "base": "💢",
     "category": "Smileys"
   },
-  "stuck-out-tongue": {
+  {
+    "id": 555460,
     "popularity": 148,
     "base": "😛",
     "category": "Smileys"
   },
-  "sneezing-face": {
+  {
+    "id": 969675,
     "popularity": 222,
     "base": "🤧",
     "category": "Smileys"
   },
-  "disappointed-relieved": {
+  {
+    "id": 221190,
     "popularity": 106,
     "base": "😥",
     "category": "Smileys"
   },
-  "sob": {
+  {
+    "id": 259803,
     "popularity": 5,
     "base": "😭",
     "category": "Smileys"
   },
-  "sunglasses": {
+  {
+    "id": 465753,
     "popularity": 31,
     "base": "😎",
     "category": "Smileys"
   },
-  "lying-face": {
+  {
+    "id": 579917,
     "popularity": 435,
     "base": "🤥",
     "category": "Smileys"
   },
-  "cry": {
+  {
+    "id": 529577,
     "popularity": 41,
     "base": "😢",
     "category": "Smileys"
   },
-  "expressionless": {
+  {
+    "id": 399666,
     "popularity": 95,
     "base": "😑",
     "category": "Smileys"
   },
-  "grimacing": {
+  {
+    "id": 862696,
     "popularity": 70,
     "base": "😬",
     "category": "Smileys"
   },
-  "dizzy-face": {
+  {
+    "id": 866329,
     "popularity": 218,
     "base": "😵",
     "category": "Smileys"
   },
-  "relieved": {
+  {
+    "id": 300213,
     "popularity": 66,
     "base": "😌",
     "category": "Smileys"
   },
-  "cupid": {
+  {
+    "id": 853485,
     "popularity": 139,
     "base": "💘",
     "category": "Smileys"
   },
-  "wink": {
+  {
+    "id": 606707,
     "popularity": 24,
     "base": "😉",
     "category": "Smileys"
   },
-  "skull": {
+  {
+    "id": 508973,
     "popularity": 63,
     "base": "💀",
     "category": "Smileys"
   },
-  "exploding-head": {
+  {
+    "id": 367245,
     "popularity": 116,
     "base": "🤯",
     "category": "Smileys"
   },
-  "left-speech-bubble": {
+  {
+    "id": 246543,
     "popularity": 1070,
     "base": "🗨️",
     "category": "Smileys"
   },
-  "yawning-face": {
+  {
+    "id": 453741,
     "popularity": 9999,
     "base": "🥱",
     "category": "Smileys"
   },
-  "joy-cat": {
+  {
+    "id": 577609,
     "popularity": 131,
     "base": "😹",
     "category": "Smileys"
   },
-  "pleading-face": {
+  {
+    "id": 255666,
     "popularity": 14,
     "base": "🥺",
     "category": "Smileys"
   },
-  "nerd-face": {
+  {
+    "id": 811839,
     "popularity": 157,
     "base": "🤓",
     "category": "Smileys"
   },
-  "tired-face": {
+  {
+    "id": 799909,
     "popularity": 110,
     "base": "😫",
     "category": "Smileys"
   },
-  "smiling-face-with-3-hearts": {
+  {
+    "id": 695546,
     "popularity": 8,
     "base": "🥰",
     "category": "Smileys"
   },
-  "face-with-rolling-eyes": {
+  {
+    "id": 230795,
     "popularity": 21,
     "base": "🙄",
     "category": "Smileys"
   },
-  "face-vomiting": {
+  {
+    "id": 938295,
     "popularity": 101,
     "base": "🤮",
     "category": "Smileys"
   },
-  "robot-face": {
+  {
+    "id": 809948,
     "popularity": 525,
     "base": "🤖",
     "category": "Smileys"
   },
-  "heart": {
+  {
+    "id": 263387,
     "popularity": 2,
     "base": "❤️",
     "category": "Smileys"
   },
-  "hear-no-evil": {
+  {
+    "id": 371811,
     "popularity": 347,
     "base": "🙉",
     "category": "Smileys"
   },
-  "scream": {
+  {
+    "id": 938840,
     "popularity": 71,
     "base": "😱",
     "category": "Smileys"
   },
-  "face-with-head-bandage": {
+  {
+    "id": 645488,
     "popularity": 270,
     "base": "🤕",
     "category": "Smileys"
   },
-  "angry": {
+  {
+    "id": 328879,
     "popularity": 144,
     "base": "😠",
     "category": "Smileys"
   },
-  "sparkling-heart": {
+  {
+    "id": 123372,
     "popularity": 37,
     "base": "💖",
     "category": "Smileys"
   },
-  "drooling-face": {
+  {
+    "id": 434986,
     "popularity": 57,
     "base": "🤤",
     "category": "Smileys"
   },
-  "thinking-face": {
+  {
+    "id": 622147,
     "popularity": 26,
     "base": "🤔",
     "category": "Smileys"
   },
-  "zipper-mouth-face": {
+  {
+    "id": 484696,
     "popularity": 243,
     "base": "🤐",
     "category": "Smileys"
   },
-  "weary": {
+  {
+    "id": 541443,
     "popularity": 44,
     "base": "😩",
     "category": "Smileys"
   },
-  "smile-cat": {
+  {
+    "id": 265880,
     "popularity": 197,
     "base": "😸",
     "category": "Smileys"
   },
-  "space-invader": {
+  {
+    "id": 521972,
     "popularity": 637,
     "base": "👾",
     "category": "Smileys"
   },
-  "blush": {
+  {
+    "id": 727927,
     "popularity": 10,
     "base": "😊",
     "category": "Smileys"
   },
-  "heavy-heart-exclamation-mark-ornament": {
+  {
+    "id": 926530,
     "popularity": 60,
     "base": "❣️",
     "category": "Smileys"
   },
-  "grinning": {
+  {
+    "id": 547881,
     "popularity": 61,
     "base": "😀",
     "category": "Smileys"
   },
-  "unamused": {
+  {
+    "id": 986120,
     "popularity": 76,
     "base": "😒",
     "category": "Smileys"
   },
-  "cold-sweat": {
+  {
+    "id": 405375,
     "popularity": 213,
     "base": "😰",
     "category": "Smileys"
   },
-  "confused": {
+  {
+    "id": 832360,
     "popularity": 121,
     "base": "😕",
     "category": "Smileys"
   },
-  "smirk-cat": {
+  {
+    "id": 865049,
     "popularity": 378,
     "base": "😼",
     "category": "Smileys"
   },
-  "innocent": {
+  {
+    "id": 201439,
     "popularity": 77,
     "base": "😇",
     "category": "Smileys"
   },
-  "partying-face": {
+  {
+    "id": 187813,
     "popularity": 30,
     "base": "🥳",
     "category": "Smileys"
   },
-  "cold-face": {
+  {
+    "id": 606892,
     "popularity": 159,
     "base": "🥶",
     "category": "Smileys"
   },
-  "see-no-evil": {
+  {
+    "id": 742067,
     "popularity": 54,
     "base": "🙈",
     "category": "Smileys"
   },
-  "heartbeat": {
+  {
+    "id": 241349,
     "popularity": 67,
     "base": "💓",
     "category": "Smileys"
   },
-  "japanese-goblin": {
+  {
+    "id": 650872,
     "popularity": 402,
     "base": "👺",
     "category": "Smileys"
   },
-  "blue-heart": {
+  {
+    "id": 581388,
     "popularity": 49,
     "base": "💙",
     "category": "Smileys"
   },
-  "slightly-smiling-face": {
+  {
+    "id": 227199,
     "popularity": 28,
     "base": "🙂",
     "category": "Smileys"
   },
-  "call-me-hand": {
+  {
+    "id": 471474,
     "popularity": 149,
     "base": "🤙",
     "category": "People"
   },
-  "male-judge": {
+  {
+    "id": 277673,
     "popularity": 1364,
     "base": "👨‍⚖️",
     "category": "People"
   },
-  "vampire": {
+  {
+    "id": 685276,
     "popularity": 865,
     "base": "🧛",
     "category": "People"
   },
-  "man-man-girl-boy": {
+  {
+    "id": 391636,
     "popularity": 1498,
     "base": "👨‍👨‍👧‍👦",
     "category": "People"
   },
-  "man-woman-boy-boy": {
+  {
+    "id": 986486,
     "popularity": 1348,
     "base": "👨‍👩‍👦‍👦",
     "category": "People"
   },
-  "health-worker": {
+  {
+    "id": 258562,
     "popularity": 9999,
     "base": "🧑‍⚕️",
     "category": "People"
   },
-  "man-wrestling": {
+  {
+    "id": 450163,
     "popularity": 9999,
     "base": "🤼‍♂️",
     "category": "People"
   },
-  "man-swimming": {
+  {
+    "id": 210326,
     "popularity": 9999,
     "base": "🏊‍♂️",
     "category": "People"
   },
-  "female-pilot": {
+  {
+    "id": 506309,
     "popularity": 1350,
     "base": "👩‍✈️",
     "category": "People"
   },
-  "female-doctor": {
+  {
+    "id": 585729,
     "popularity": 965,
     "base": "👩‍⚕️",
     "category": "People"
   },
-  "raised-hand-with-fingers-splayed": {
+  {
+    "id": 320329,
     "popularity": 263,
     "base": "🖐️",
     "category": "People"
   },
-  "raised-hands": {
+  {
+    "id": 192566,
     "popularity": 58,
     "base": "🙌",
     "category": "People"
   },
-  "female-detective": {
+  {
+    "id": 954937,
     "popularity": 9999,
     "base": "🕵️‍♀️",
     "category": "People"
   },
-  "male-zombie": {
+  {
+    "id": 165160,
     "popularity": 9999,
     "base": "🧟‍♂️",
     "category": "People"
   },
-  "red-haired-person": {
+  {
+    "id": 899609,
     "popularity": 9999,
     "base": "🧑‍🦰",
     "category": "People"
   },
-  "v": {
+  {
+    "id": 288296,
     "popularity": 81,
     "base": "✌️",
     "category": "People"
   },
-  "supervillain": {
+  {
+    "id": 521183,
     "popularity": 868,
     "base": "🦹",
     "category": "People"
   },
-  "man-in-lotus-position": {
+  {
+    "id": 958072,
     "popularity": 9999,
     "base": "🧘‍♂️",
     "category": "People"
   },
-  "point-right": {
+  {
+    "id": 467186,
     "popularity": 42,
     "base": "👉",
     "category": "People"
   },
-  "woman-tipping-hand": {
+  {
+    "id": 837400,
     "popularity": 9999,
     "base": "💁‍♀️",
     "category": "People"
   },
-  "clap": {
+  {
+    "id": 561627,
     "popularity": 27,
     "base": "👏",
     "category": "People"
   },
-  "woman-pouting": {
+  {
+    "id": 791211,
     "popularity": 9999,
     "base": "🙎‍♀️",
     "category": "People"
   },
-  "male-mage": {
+  {
+    "id": 814741,
     "popularity": 9999,
     "base": "🧙‍♂️",
     "category": "People"
   },
-  "bearded-person": {
+  {
+    "id": 380886,
     "popularity": 810,
     "base": "🧔",
     "category": "People"
   },
-  "ear": {
+  {
+    "id": 249481,
     "popularity": 469,
     "base": "👂",
     "category": "People"
   },
-  "zombie": {
+  {
+    "id": 908427,
     "popularity": 548,
     "base": "🧟",
     "category": "People"
   },
-  "busts-in-silhouette": {
+  {
+    "id": 301167,
     "popularity": 693,
     "base": "👥",
     "category": "People"
   },
-  "family": {
+  {
+    "id": 241543,
     "popularity": 1004,
     "base": "👪",
     "category": "People"
   },
-  "woman-frowning": {
+  {
+    "id": 493976,
     "popularity": 9999,
     "base": "🙍‍♀️",
     "category": "People"
   },
-  "woman-mountain-biking": {
+  {
+    "id": 688830,
     "popularity": 9999,
     "base": "🚵‍♀️",
     "category": "People"
   },
-  "man-bouncing-ball": {
+  {
+    "id": 919227,
     "popularity": 9999,
     "base": "⛹️‍♂️",
     "category": "People"
   },
-  "bicyclist": {
+  {
+    "id": 599458,
     "popularity": 497,
     "base": "🚴",
     "category": "People"
   },
-  "man-walking": {
+  {
+    "id": 205244,
     "popularity": 9999,
     "base": "🚶‍♂️",
     "category": "People"
   },
-  "juggling": {
+  {
+    "id": 172534,
     "popularity": 884,
     "base": "🤹",
     "category": "People"
   },
-  "woman-woman-boy-boy": {
+  {
+    "id": 851730,
     "popularity": 1525,
     "base": "👩‍👩‍👦‍👦",
     "category": "People"
   },
-  "man-bowing": {
+  {
+    "id": 499575,
     "popularity": 9999,
     "base": "🙇‍♂️",
     "category": "People"
   },
-  "man-gesturing-no": {
+  {
+    "id": 790253,
     "popularity": 9999,
     "base": "🙅‍♂️",
     "category": "People"
   },
-  "man-girl": {
+  {
+    "id": 870567,
     "popularity": 1426,
     "base": "👨‍👧",
     "category": "People"
   },
-  "male-vampire": {
+  {
+    "id": 683486,
     "popularity": 9999,
     "base": "🧛‍♂️",
     "category": "People"
   },
-  "curly-haired-person": {
+  {
+    "id": 524028,
     "popularity": 9999,
     "base": "🧑‍🦱",
     "category": "People"
   },
-  "merperson": {
+  {
+    "id": 388685,
     "popularity": 683,
     "base": "🧜",
     "category": "People"
   },
-  "shrug": {
+  {
+    "id": 947810,
     "popularity": 20,
     "base": "🤷",
     "category": "People"
   },
-  "woman": {
+  {
+    "id": 483716,
     "popularity": 429,
     "base": "👩",
     "category": "People"
   },
-  "woman-juggling": {
+  {
+    "id": 354472,
     "popularity": 9999,
     "base": "🤹‍♀️",
     "category": "People"
   },
-  "mage": {
+  {
+    "id": 710097,
     "popularity": 734,
     "base": "🧙",
     "category": "People"
   },
-  "woman-woman-boy": {
+  {
+    "id": 826869,
     "popularity": 1485,
     "base": "👩‍👩‍👦",
     "category": "People"
   },
-  "woman-bouncing-ball": {
+  {
+    "id": 441923,
     "popularity": 9999,
     "base": "⛹️‍♀️",
     "category": "People"
   },
-  "no-good": {
+  {
+    "id": 568156,
     "popularity": 250,
     "base": "🙅",
     "category": "People"
   },
-  "woman-playing-handball": {
+  {
+    "id": 686877,
     "popularity": 9999,
     "base": "🤾‍♀️",
     "category": "People"
   },
-  "female-singer": {
+  {
+    "id": 556713,
     "popularity": 1115,
     "base": "👩‍🎤",
     "category": "People"
   },
-  "woman-rowing-boat": {
+  {
+    "id": 366710,
     "popularity": 9999,
     "base": "🚣‍♀️",
     "category": "People"
   },
-  "man-man-boy-boy": {
+  {
+    "id": 193151,
     "popularity": 1455,
     "base": "👨‍👨‍👦‍👦",
     "category": "People"
   },
-  "woman-kneeling": {
+  {
+    "id": 753900,
     "popularity": 9999,
     "base": "🧎‍♀️",
     "category": "People"
   },
-  "curly-haired-man": {
+  {
+    "id": 654759,
     "popularity": 1322,
     "base": "👨‍🦱",
     "category": "People"
   },
-  "female-supervillain": {
+  {
+    "id": 759286,
     "popularity": 9999,
     "base": "🦹‍♀️",
     "category": "People"
   },
-  "firefighter": {
+  {
+    "id": 569804,
     "popularity": 9999,
     "base": "🧑‍🚒",
     "category": "People"
   },
-  "point-up-2": {
+  {
+    "id": 182295,
     "popularity": 228,
     "base": "👆",
     "category": "People"
   },
-  "female-astronaut": {
+  {
+    "id": 556101,
     "popularity": 1267,
     "base": "👩‍🚀",
     "category": "People"
   },
-  "man-shrugging": {
+  {
+    "id": 818927,
     "popularity": 9999,
     "base": "🤷‍♂️",
     "category": "People"
   },
-  "hand": {
+  {
+    "id": 259895,
     "popularity": 171,
     "base": "✋",
     "category": "People"
   },
-  "cook": {
+  {
+    "id": 380490,
     "popularity": 9999,
     "base": "🧑‍🍳",
     "category": "People"
   },
-  "weight-lifter": {
+  {
+    "id": 619018,
     "popularity": 529,
     "base": "🏋️",
     "category": "People"
   },
-  "person-with-ball": {
+  {
+    "id": 365810,
     "popularity": 895,
     "base": "⛹️",
     "category": "People"
   },
-  "woman-getting-haircut": {
+  {
+    "id": 845975,
     "popularity": 9999,
     "base": "💇‍♀️",
     "category": "People"
   },
-  "mechanical-leg": {
+  {
+    "id": 344243,
     "popularity": 9999,
     "base": "🦿",
     "category": "People"
   },
-  "woman-golfing": {
+  {
+    "id": 322232,
     "popularity": 9999,
     "base": "🏌️‍♀️",
     "category": "People"
   },
-  "female-cook": {
+  {
+    "id": 368658,
     "popularity": 906,
     "base": "👩‍🍳",
     "category": "People"
   },
-  "woman-girl": {
+  {
+    "id": 194834,
     "popularity": 1239,
     "base": "👩‍👧",
     "category": "People"
   },
-  "person-frowning": {
+  {
+    "id": 611448,
     "popularity": 738,
     "base": "🙍",
     "category": "People"
   },
-  "baby": {
+  {
+    "id": 287591,
     "popularity": 214,
     "base": "👶",
     "category": "People"
   },
-  "male-doctor": {
+  {
+    "id": 757543,
     "popularity": 1107,
     "base": "👨‍⚕️",
     "category": "People"
   },
-  "older-man": {
+  {
+    "id": 129963,
     "popularity": 559,
     "base": "👴",
     "category": "People"
   },
-  "female-artist": {
+  {
+    "id": 718171,
     "popularity": 1201,
     "base": "👩‍🎨",
     "category": "People"
   },
-  "skier": {
+  {
+    "id": 247895,
     "popularity": 899,
     "base": "⛷️",
     "category": "People"
   },
-  "standing-person": {
+  {
+    "id": 768189,
     "popularity": 9999,
     "base": "🧍",
     "category": "People"
   },
-  "female-mage": {
+  {
+    "id": 906950,
     "popularity": 9999,
     "base": "🧙‍♀️",
     "category": "People"
   },
-  "raising-hand": {
+  {
+    "id": 825214,
     "popularity": 93,
     "base": "🙋",
     "category": "People"
   },
-  "male-farmer": {
+  {
+    "id": 200403,
     "popularity": 1181,
     "base": "👨‍🌾",
     "category": "People"
   },
-  "woman-gesturing-ok": {
+  {
+    "id": 149858,
     "popularity": 9999,
     "base": "🙆‍♀️",
     "category": "People"
   },
-  "female-scientist": {
+  {
+    "id": 123701,
     "popularity": 1215,
     "base": "👩‍🔬",
     "category": "People"
   },
-  "female-factory-worker": {
+  {
+    "id": 272253,
     "popularity": 1374,
     "base": "👩‍🏭",
     "category": "People"
   },
-  "girl": {
+  {
+    "id": 942517,
     "popularity": 339,
     "base": "👧",
     "category": "People"
   },
-  "child": {
+  {
+    "id": 253794,
     "popularity": 939,
     "base": "🧒",
     "category": "People"
   },
-  "i-love-you-hand-sign": {
+  {
+    "id": 967416,
     "popularity": 178,
     "base": "🤟",
     "category": "People"
   },
-  "student": {
+  {
+    "id": 197337,
     "popularity": 9999,
     "base": "🧑‍🎓",
     "category": "People"
   },
-  "male-fairy": {
+  {
+    "id": 568576,
     "popularity": 9999,
     "base": "🧚‍♂️",
     "category": "People"
   },
-  "man-in-business-suit-levitating": {
+  {
+    "id": 536764,
     "popularity": 838,
     "base": "🕴️",
     "category": "People"
   },
-  "man-man-girl-girl": {
+  {
+    "id": 532259,
     "popularity": 1520,
     "base": "👨‍👨‍👧‍👧",
     "category": "People"
   },
-  "factory-worker": {
+  {
+    "id": 734393,
     "popularity": 9999,
     "base": "🧑‍🏭",
     "category": "People"
   },
-  "female-vampire": {
+  {
+    "id": 412844,
     "popularity": 9999,
     "base": "🧛‍♀️",
     "category": "People"
   },
-  "sleuth-or-spy": {
+  {
+    "id": 273457,
     "popularity": 590,
     "base": "🕵️",
     "category": "People"
   },
-  "man-wearing-turban": {
+  {
+    "id": 200843,
     "popularity": 9999,
     "base": "👳‍♂️",
     "category": "People"
   },
-  "the-horns": {
+  {
+    "id": 422837,
     "popularity": 132,
     "base": "🤘",
     "category": "People"
   },
-  "female-construction-worker": {
+  {
+    "id": 260901,
     "popularity": 9999,
     "base": "👷‍♀️",
     "category": "People"
   },
-  "woman-wearing-turban": {
+  {
+    "id": 762896,
     "popularity": 9999,
     "base": "👳‍♀️",
     "category": "People"
   },
-  "bald-man": {
+  {
+    "id": 365037,
     "popularity": 1320,
     "base": "👨‍🦲",
     "category": "People"
   },
-  "female-elf": {
+  {
+    "id": 839277,
     "popularity": 9999,
     "base": "🧝‍♀️",
     "category": "People"
   },
-  "tongue": {
+  {
+    "id": 593552,
     "popularity": 172,
     "base": "👅",
     "category": "People"
   },
-  "open-hands": {
+  {
+    "id": 562349,
     "popularity": 302,
     "base": "👐",
     "category": "People"
   },
-  "adult": {
+  {
+    "id": 565267,
     "popularity": 1039,
     "base": "🧑",
     "category": "People"
   },
-  "point-left": {
+  {
+    "id": 936094,
     "popularity": 97,
     "base": "👈",
     "category": "People"
   },
-  "man-standing": {
+  {
+    "id": 739191,
     "popularity": 9999,
     "base": "🧍‍♂️",
     "category": "People"
   },
-  "farmer": {
+  {
+    "id": 163604,
     "popularity": 9999,
     "base": "🧑‍🌾",
     "category": "People"
   },
-  "woman-swimming": {
+  {
+    "id": 934866,
     "popularity": 9999,
     "base": "🏊‍♀️",
     "category": "People"
   },
-  "kneeling-person": {
+  {
+    "id": 171558,
     "popularity": 9999,
     "base": "🧎",
     "category": "People"
   },
-  "woman-climbing": {
+  {
+    "id": 521555,
     "popularity": 9999,
     "base": "🧗‍♀️",
     "category": "People"
   },
-  "man-getting-massage": {
+  {
+    "id": 714232,
     "popularity": 9999,
     "base": "💆‍♂️",
     "category": "People"
   },
-  "ok-hand": {
+  {
+    "id": 834699,
     "popularity": 32,
     "base": "👌",
     "category": "People"
   },
-  "mechanical-arm": {
+  {
+    "id": 257288,
     "popularity": 9999,
     "base": "🦾",
     "category": "People"
   },
-  "point-down": {
+  {
+    "id": 719608,
     "popularity": 64,
     "base": "👇",
     "category": "People"
   },
-  "male-construction-worker": {
+  {
+    "id": 382010,
     "popularity": 9999,
     "base": "👷‍♂️",
     "category": "People"
   },
-  "woman-running": {
+  {
+    "id": 541227,
     "popularity": 9999,
     "base": "🏃‍♀️",
     "category": "People"
   },
-  "woman-standing": {
+  {
+    "id": 734668,
     "popularity": 9999,
     "base": "🧍‍♀️",
     "category": "People"
   },
-  "male-police-officer": {
+  {
+    "id": 701214,
     "popularity": 9999,
     "base": "👮‍♂️",
     "category": "People"
   },
-  "person-with-headscarf": {
+  {
+    "id": 579776,
     "popularity": 1010,
     "base": "🧕",
     "category": "People"
   },
-  "right-facing-fist": {
+  {
+    "id": 864721,
     "popularity": 341,
     "base": "🤜",
     "category": "People"
   },
-  "muscle": {
+  {
+    "id": 583025,
     "popularity": 35,
     "base": "💪",
     "category": "People"
   },
-  "face-palm": {
+  {
+    "id": 386958,
     "popularity": 18,
     "base": "🤦",
     "category": "People"
   },
-  "male-superhero": {
+  {
+    "id": 575729,
     "popularity": 9999,
     "base": "🦸‍♂️",
     "category": "People"
   },
-  "genie": {
+  {
+    "id": 648934,
     "popularity": 929,
     "base": "🧞",
     "category": "People"
   },
-  "man-woman-girl-girl": {
+  {
+    "id": 169101,
     "popularity": 1333,
     "base": "👨‍👩‍👧‍👧",
     "category": "People"
   },
-  "man-surfing": {
+  {
+    "id": 709297,
     "popularity": 9999,
     "base": "🏄‍♂️",
     "category": "People"
   },
-  "man-biking": {
+  {
+    "id": 653539,
     "popularity": 9999,
     "base": "🚴‍♂️",
     "category": "People"
   },
-  "person-with-probing-cane": {
+  {
+    "id": 555394,
     "popularity": 9999,
     "base": "🧑‍🦯",
     "category": "People"
   },
-  "man-rowing-boat": {
+  {
+    "id": 660211,
     "popularity": 9999,
     "base": "🚣‍♂️",
     "category": "People"
   },
-  "man": {
+  {
+    "id": 846149,
     "popularity": 589,
     "base": "👨",
     "category": "People"
   },
-  "fist": {
+  {
+    "id": 466212,
     "popularity": 230,
     "base": "✊",
     "category": "People"
   },
-  "brain": {
+  {
+    "id": 567969,
     "popularity": 383,
     "base": "🧠",
     "category": "People"
   },
-  "male-singer": {
+  {
+    "id": 694722,
     "popularity": 1259,
     "base": "👨‍🎤",
     "category": "People"
   },
-  "person-doing-cartwheel": {
+  {
+    "id": 678303,
     "popularity": 293,
     "base": "🤸",
     "category": "People"
   },
-  "bald-woman": {
+  {
+    "id": 817123,
     "popularity": 1167,
     "base": "👩‍🦲",
     "category": "People"
   },
-  "nose": {
+  {
+    "id": 242388,
     "popularity": 471,
     "base": "👃",
     "category": "People"
   },
-  "elf": {
+  {
+    "id": 588320,
     "popularity": 1086,
     "base": "🧝",
     "category": "People"
   },
-  "woman-gesturing-no": {
+  {
+    "id": 861195,
     "popularity": 9999,
     "base": "🙅‍♀️",
     "category": "People"
   },
-  "boy": {
+  {
+    "id": 868223,
     "popularity": 374,
     "base": "👦",
     "category": "People"
   },
-  "men-with-bunny-ears-partying": {
+  {
+    "id": 602696,
     "popularity": 9999,
     "base": "👯‍♂️",
     "category": "People"
   },
-  "eye": {
+  {
+    "id": 732840,
     "popularity": 122,
     "base": "👁️",
     "category": "People"
   },
-  "handball": {
+  {
+    "id": 124427,
     "popularity": 981,
     "base": "🤾",
     "category": "People"
   },
-  "man-mountain-biking": {
+  {
+    "id": 832181,
     "popularity": 9999,
     "base": "🚵‍♂️",
     "category": "People"
   },
-  "pray": {
+  {
+    "id": 457340,
     "popularity": 6,
     "base": "🙏",
     "category": "People"
   },
-  "man-with-probing-cane": {
+  {
+    "id": 152024,
     "popularity": 9999,
     "base": "👨‍🦯",
     "category": "People"
   },
-  "woman-getting-massage": {
+  {
+    "id": 787252,
     "popularity": 9999,
     "base": "💆‍♀️",
     "category": "People"
   },
-  "left-facing-fist": {
+  {
+    "id": 516134,
     "popularity": 389,
     "base": "🤛",
     "category": "People"
   },
-  "foot": {
+  {
+    "id": 422762,
     "popularity": 636,
     "base": "🦶",
     "category": "People"
   },
-  "male-student": {
+  {
+    "id": 564034,
     "popularity": 1124,
     "base": "👨‍🎓",
     "category": "People"
   },
-  "ok-woman": {
+  {
+    "id": 933421,
     "popularity": 369,
     "base": "🙆",
     "category": "People"
   },
-  "male-pilot": {
+  {
+    "id": 862508,
     "popularity": 1281,
     "base": "👨‍✈️",
     "category": "People"
   },
-  "haircut": {
+  {
+    "id": 584533,
     "popularity": 688,
     "base": "💇",
     "category": "People"
   },
-  "ear-with-hearing-aid": {
+  {
+    "id": 992932,
     "popularity": 9999,
     "base": "🦻",
     "category": "People"
   },
-  "mechanic": {
+  {
+    "id": 557417,
     "popularity": 9999,
     "base": "🧑‍🔧",
     "category": "People"
   },
-  "female-fairy": {
+  {
+    "id": 204145,
     "popularity": 9999,
     "base": "🧚‍♀️",
     "category": "People"
   },
-  "bald-person": {
+  {
+    "id": 334185,
     "popularity": 9999,
     "base": "🧑‍🦲",
     "category": "People"
   },
-  "man-girl-boy": {
+  {
+    "id": 640120,
     "popularity": 1493,
     "base": "👨‍👧‍👦",
     "category": "People"
   },
-  "man-getting-haircut": {
+  {
+    "id": 413430,
     "popularity": 9999,
     "base": "💇‍♂️",
     "category": "People"
   },
-  "dancers": {
+  {
+    "id": 336054,
     "popularity": 465,
     "base": "👯",
     "category": "People"
   },
-  "woman-facepalming": {
+  {
+    "id": 617724,
     "popularity": 9999,
     "base": "🤦‍♀️",
     "category": "People"
   },
-  "white-haired-woman": {
+  {
+    "id": 629393,
     "popularity": 1246,
     "base": "👩‍🦳",
     "category": "People"
   },
-  "golfer": {
+  {
+    "id": 609207,
     "popularity": 599,
     "base": "🏌️",
     "category": "People"
   },
-  "bust-in-silhouette": {
+  {
+    "id": 327139,
     "popularity": 566,
     "base": "👤",
     "category": "People"
   },
-  "older-adult": {
+  {
+    "id": 979186,
     "popularity": 803,
     "base": "🧓",
     "category": "People"
   },
-  "person-in-lotus-position": {
+  {
+    "id": 104956,
     "popularity": 354,
     "base": "🧘",
     "category": "People"
   },
-  "nail-care": {
+  {
+    "id": 571434,
     "popularity": 167,
     "base": "💅",
     "category": "People"
   },
-  "curly-haired-woman": {
+  {
+    "id": 474018,
     "popularity": 1237,
     "base": "👩‍🦱",
     "category": "People"
   },
-  "walking": {
+  {
+    "id": 277289,
     "popularity": 163,
     "base": "🚶",
     "category": "People"
   },
-  "male-elf": {
+  {
+    "id": 941411,
     "popularity": 9999,
     "base": "🧝‍♂️",
     "category": "People"
   },
-  "santa": {
+  {
+    "id": 811388,
     "popularity": 911,
     "base": "🎅",
     "category": "People"
   },
-  "male-detective": {
+  {
+    "id": 691261,
     "popularity": 9999,
     "base": "🕵️‍♂️",
     "category": "People"
   },
-  "man-woman-girl": {
+  {
+    "id": 323515,
     "popularity": 1213,
     "base": "👨‍👩‍👧",
     "category": "People"
   },
-  "woman-playing-water-polo": {
+  {
+    "id": 943180,
     "popularity": 9999,
     "base": "🤽‍♀️",
     "category": "People"
   },
-  "princess": {
+  {
+    "id": 527275,
     "popularity": 371,
     "base": "👸",
     "category": "People"
   },
-  "footprints": {
+  {
+    "id": 343231,
     "popularity": 490,
     "base": "👣",
     "category": "People"
   },
-  "selfie": {
+  {
+    "id": 779793,
     "popularity": 563,
     "base": "🤳",
     "category": "People"
   },
-  "man-playing-water-polo": {
+  {
+    "id": 621329,
     "popularity": 9999,
     "base": "🤽‍♂️",
     "category": "People"
   },
-  "runner": {
+  {
+    "id": 622738,
     "popularity": 120,
     "base": "🏃",
     "category": "People"
   },
-  "person-climbing": {
+  {
+    "id": 403512,
     "popularity": 997,
     "base": "🧗",
     "category": "People"
   },
-  "older-woman": {
+  {
+    "id": 162042,
     "popularity": 562,
     "base": "👵",
     "category": "People"
   },
-  "mountain-bicyclist": {
+  {
+    "id": 273006,
     "popularity": 938,
     "base": "🚵",
     "category": "People"
   },
-  "man-with-gua-pi-mao": {
+  {
+    "id": 523233,
     "popularity": 1225,
     "base": "👲",
     "category": "People"
   },
-  "woman-biking": {
+  {
+    "id": 246829,
     "popularity": 9999,
     "base": "🚴‍♀️",
     "category": "People"
   },
-  "woman-boy-boy": {
+  {
+    "id": 262552,
     "popularity": 1462,
     "base": "👩‍👦‍👦",
     "category": "People"
   },
-  "palms-up-together": {
+  {
+    "id": 736650,
     "popularity": 226,
     "base": "🤲",
     "category": "People"
   },
-  "female-teacher": {
+  {
+    "id": 560201,
     "popularity": 1047,
     "base": "👩‍🏫",
     "category": "People"
   },
-  "point-up": {
+  {
+    "id": 384448,
     "popularity": 202,
     "base": "☝️",
     "category": "People"
   },
-  "man-climbing": {
+  {
+    "id": 654042,
     "popularity": 9999,
     "base": "🧗‍♂️",
     "category": "People"
   },
-  "fairy": {
+  {
+    "id": 138876,
     "popularity": 279,
     "base": "🧚",
     "category": "People"
   },
-  "deaf-woman": {
+  {
+    "id": 537082,
     "popularity": 9999,
     "base": "🧏‍♀️",
     "category": "People"
   },
-  "angel": {
+  {
+    "id": 270394,
     "popularity": 334,
     "base": "👼",
     "category": "People"
   },
-  "woman-boy": {
+  {
+    "id": 448760,
     "popularity": 1353,
     "base": "👩‍👦",
     "category": "People"
   },
-  "women-with-bunny-ears-partying": {
+  {
+    "id": 963534,
     "popularity": 9999,
     "base": "👯‍♀️",
     "category": "People"
   },
-  "male-cook": {
+  {
+    "id": 787657,
     "popularity": 935,
     "base": "👨‍🍳",
     "category": "People"
   },
-  "speaking-head-in-silhouette": {
+  {
+    "id": 389518,
     "popularity": 277,
     "base": "🗣️",
     "category": "People"
   },
-  "facepunch": {
+  {
+    "id": 989068,
     "popularity": 118,
     "base": "👊",
     "category": "People"
   },
-  "man-frowning": {
+  {
+    "id": 901916,
     "popularity": 9999,
     "base": "🙍‍♂️",
     "category": "People"
   },
-  "scientist": {
+  {
+    "id": 324522,
     "popularity": 9999,
     "base": "🧑‍🔬",
     "category": "People"
   },
-  "man-playing-handball": {
+  {
+    "id": 445924,
     "popularity": 9999,
     "base": "🤾‍♂️",
     "category": "People"
   },
-  "blond-haired-woman": {
+  {
+    "id": 914343,
     "popularity": 9999,
     "base": "👱‍♀️",
     "category": "People"
   },
-  "male-scientist": {
+  {
+    "id": 876482,
     "popularity": 1332,
     "base": "👨‍🔬",
     "category": "People"
   },
-  "man-boy": {
+  {
+    "id": 369148,
     "popularity": 1346,
     "base": "👨‍👦",
     "category": "People"
   },
-  "man-kneeling": {
+  {
+    "id": 591766,
     "popularity": 9999,
     "base": "🧎‍♂️",
     "category": "People"
   },
-  "dancer": {
+  {
+    "id": 703957,
     "popularity": 117,
     "base": "💃",
     "category": "People"
   },
-  "information-desk-person": {
+  {
+    "id": 636894,
     "popularity": 247,
     "base": "💁",
     "category": "People"
   },
-  "massage": {
+  {
+    "id": 764075,
     "popularity": 431,
     "base": "💆",
     "category": "People"
   },
-  "man-golfing": {
+  {
+    "id": 240445,
     "popularity": 9999,
     "base": "🏌️‍♂️",
     "category": "People"
   },
-  "woman-with-probing-cane": {
+  {
+    "id": 874418,
     "popularity": 9999,
     "base": "👩‍🦯",
     "category": "People"
   },
-  "female-police-officer": {
+  {
+    "id": 476418,
     "popularity": 9999,
     "base": "👮‍♀️",
     "category": "People"
   },
-  "bone": {
+  {
+    "id": 742751,
     "popularity": 517,
     "base": "🦴",
     "category": "People"
   },
-  "woman-shrugging": {
+  {
+    "id": 449389,
     "popularity": 9999,
     "base": "🤷‍♀️",
     "category": "People"
   },
-  "deaf-man": {
+  {
+    "id": 880800,
     "popularity": 9999,
     "base": "🧏‍♂️",
     "category": "People"
   },
-  "wrestlers": {
+  {
+    "id": 336902,
     "popularity": 963,
     "base": "🤼",
     "category": "People"
   },
-  "male-office-worker": {
+  {
+    "id": 409593,
     "popularity": 1319,
     "base": "👨‍💼",
     "category": "People"
   },
-  "wave": {
+  {
+    "id": 737739,
     "popularity": 100,
     "base": "👋",
     "category": "People"
   },
-  "woman-bowing": {
+  {
+    "id": 334234,
     "popularity": 9999,
     "base": "🙇‍♀️",
     "category": "People"
   },
-  "female-office-worker": {
+  {
+    "id": 662185,
     "popularity": 1266,
     "base": "👩‍💼",
     "category": "People"
   },
-  "snowboarder": {
+  {
+    "id": 498499,
     "popularity": 972,
     "base": "🏂",
     "category": "People"
   },
-  "office-worker": {
+  {
+    "id": 101946,
     "popularity": 9999,
     "base": "🧑‍💼",
     "category": "People"
   },
-  "male-technologist": {
+  {
+    "id": 597643,
     "popularity": 996,
     "base": "👨‍💻",
     "category": "People"
   },
-  "merman": {
+  {
+    "id": 576996,
     "popularity": 9999,
     "base": "🧜‍♂️",
     "category": "People"
   },
-  "male-genie": {
+  {
+    "id": 549115,
     "popularity": 9999,
     "base": "🧞‍♂️",
     "category": "People"
   },
-  "pilot": {
+  {
+    "id": 807458,
     "popularity": 9999,
     "base": "🧑‍✈️",
     "category": "People"
   },
-  "bow": {
+  {
+    "id": 733829,
     "popularity": 206,
     "base": "🙇",
     "category": "People"
   },
-  "female-judge": {
+  {
+    "id": 963123,
     "popularity": 1330,
     "base": "👩‍⚖️",
     "category": "People"
   },
-  "female-guard": {
+  {
+    "id": 792295,
     "popularity": 9999,
     "base": "💂‍♀️",
     "category": "People"
   },
-  "male-factory-worker": {
+  {
+    "id": 552972,
     "popularity": 1475,
     "base": "👨‍🏭",
     "category": "People"
   },
-  "male-mechanic": {
+  {
+    "id": 564065,
     "popularity": 1361,
     "base": "👨‍🔧",
     "category": "People"
   },
-  "female-student": {
+  {
+    "id": 845018,
     "popularity": 942,
     "base": "👩‍🎓",
     "category": "People"
   },
-  "teacher": {
+  {
+    "id": 708148,
     "popularity": 9999,
     "base": "🧑‍🏫",
     "category": "People"
   },
-  "man-running": {
+  {
+    "id": 768416,
     "popularity": 9999,
     "base": "🏃‍♂️",
     "category": "People"
   },
-  "red-haired-woman": {
+  {
+    "id": 485217,
     "popularity": 1060,
     "base": "👩‍🦰",
     "category": "People"
   },
-  "man-juggling": {
+  {
+    "id": 563381,
     "popularity": 9999,
     "base": "🤹‍♂️",
     "category": "People"
   },
-  "female-superhero": {
+  {
+    "id": 470576,
     "popularity": 9999,
     "base": "🦸‍♀️",
     "category": "People"
   },
-  "+1": {
+  {
+    "id": 231585,
     "popularity": 4,
     "base": "👍",
     "category": "People"
   },
-  "male-artist": {
+  {
+    "id": 548482,
     "popularity": 1323,
     "base": "👨‍🎨",
     "category": "People"
   },
-  "-1": {
+  {
+    "id": 915302,
     "popularity": 199,
     "base": "👎",
     "category": "People"
   },
-  "woman-walking": {
+  {
+    "id": 598740,
     "popularity": 9999,
     "base": "🚶‍♀️",
     "category": "People"
   },
-  "person-in-motorized-wheelchair": {
+  {
+    "id": 149188,
     "popularity": 9999,
     "base": "🧑‍🦼",
     "category": "People"
   },
-  "prince": {
+  {
+    "id": 861354,
     "popularity": 560,
     "base": "🤴",
     "category": "People"
   },
-  "female-mechanic": {
+  {
+    "id": 750878,
     "popularity": 1299,
     "base": "👩‍🔧",
     "category": "People"
   },
-  "man-man-boy": {
+  {
+    "id": 549428,
     "popularity": 1458,
     "base": "👨‍👨‍👦",
     "category": "People"
   },
-  "woman-surfing": {
+  {
+    "id": 556052,
     "popularity": 9999,
     "base": "🏄‍♀️",
     "category": "People"
   },
-  "man-tipping-hand": {
+  {
+    "id": 641372,
     "popularity": 9999,
     "base": "💁‍♂️",
     "category": "People"
   },
-  "woman-cartwheeling": {
+  {
+    "id": 819474,
     "popularity": 9999,
     "base": "🤸‍♀️",
     "category": "People"
   },
-  "cop": {
+  {
+    "id": 113537,
     "popularity": 398,
     "base": "👮",
     "category": "People"
   },
-  "man-raising-hand": {
+  {
+    "id": 538126,
     "popularity": 9999,
     "base": "🙋‍♂️",
     "category": "People"
   },
-  "spock-hand": {
+  {
+    "id": 644015,
     "popularity": 543,
     "base": "🖖",
     "category": "People"
   },
-  "raised-back-of-hand": {
+  {
+    "id": 329123,
     "popularity": 331,
     "base": "🤚",
     "category": "People"
   },
-  "woman-girl-boy": {
+  {
+    "id": 394416,
     "popularity": 1398,
     "base": "👩‍👧‍👦",
     "category": "People"
   },
-  "man-lifting-weights": {
+  {
+    "id": 968794,
     "popularity": 9999,
     "base": "🏋️‍♂️",
     "category": "People"
   },
-  "crossed-fingers": {
+  {
+    "id": 952189,
     "popularity": 55,
     "base": "🤞",
     "category": "People"
   },
-  "man-man-girl": {
+  {
+    "id": 976128,
     "popularity": 1432,
     "base": "👨‍👨‍👧",
     "category": "People"
   },
-  "female-zombie": {
+  {
+    "id": 582472,
     "popularity": 9999,
     "base": "🧟‍♀️",
     "category": "People"
   },
-  "man-woman-girl-boy": {
+  {
+    "id": 210227,
     "popularity": 1127,
     "base": "👨‍👩‍👧‍👦",
     "category": "People"
   },
-  "woman-in-motorized-wheelchair": {
+  {
+    "id": 282853,
     "popularity": 9999,
     "base": "👩‍🦼",
     "category": "People"
   },
-  "writing-hand": {
+  {
+    "id": 511703,
     "popularity": 328,
     "base": "✍️",
     "category": "People"
   },
-  "person-in-manual-wheelchair": {
+  {
+    "id": 775069,
     "popularity": 9999,
     "base": "🧑‍🦽",
     "category": "People"
   },
-  "tooth": {
+  {
+    "id": 872909,
     "popularity": 496,
     "base": "🦷",
     "category": "People"
   },
-  "singer": {
+  {
+    "id": 426005,
     "popularity": 9999,
     "base": "🧑‍🎤",
     "category": "People"
   },
-  "man-woman-boy": {
+  {
+    "id": 541872,
     "popularity": 1175,
     "base": "👨‍👩‍👦",
     "category": "People"
   },
-  "person-with-blond-hair": {
+  {
+    "id": 116509,
     "popularity": 680,
     "base": "👱",
     "category": "People"
   },
-  "leg": {
+  {
+    "id": 718817,
     "popularity": 619,
     "base": "🦵",
     "category": "People"
   },
-  "woman-raising-hand": {
+  {
+    "id": 676517,
     "popularity": 9999,
     "base": "🙋‍♀️",
     "category": "People"
   },
-  "rowboat": {
+  {
+    "id": 506186,
     "popularity": 896,
     "base": "🚣",
     "category": "People"
   },
-  "male-supervillain": {
+  {
+    "id": 122710,
     "popularity": 9999,
     "base": "🦹‍♂️",
     "category": "People"
   },
-  "swimmer": {
+  {
+    "id": 847444,
     "popularity": 620,
     "base": "🏊",
     "category": "People"
   },
-  "woman-lifting-weights": {
+  {
+    "id": 422248,
     "popularity": 9999,
     "base": "🏋️‍♀️",
     "category": "People"
   },
-  "man-cartwheeling": {
+  {
+    "id": 190787,
     "popularity": 9999,
     "base": "🤸‍♂️",
     "category": "People"
   },
-  "male-firefighter": {
+  {
+    "id": 648227,
     "popularity": 1318,
     "base": "👨‍🚒",
     "category": "People"
   },
-  "blond-haired-man": {
+  {
+    "id": 535454,
     "popularity": 9999,
     "base": "👱‍♂️",
     "category": "People"
   },
-  "woman-in-lotus-position": {
+  {
+    "id": 327219,
     "popularity": 9999,
     "base": "🧘‍♀️",
     "category": "People"
   },
-  "woman-woman-girl": {
+  {
+    "id": 237727,
     "popularity": 1500,
     "base": "👩‍👩‍👧",
     "category": "People"
   },
-  "white-haired-man": {
+  {
+    "id": 937352,
     "popularity": 1227,
     "base": "👨‍🦳",
     "category": "People"
   },
-  "female-farmer": {
+  {
+    "id": 899191,
     "popularity": 1128,
     "base": "👩‍🌾",
     "category": "People"
   },
-  "red-haired-man": {
+  {
+    "id": 711851,
     "popularity": 1341,
     "base": "👨‍🦰",
     "category": "People"
   },
-  "man-with-turban": {
+  {
+    "id": 613628,
     "popularity": 901,
     "base": "👳",
     "category": "People"
   },
-  "judge": {
+  {
+    "id": 277147,
     "popularity": 9999,
     "base": "🧑‍⚖️",
     "category": "People"
   },
-  "astronaut": {
+  {
+    "id": 629238,
     "popularity": 9999,
     "base": "🧑‍🚀",
     "category": "People"
   },
-  "people-holding-hands": {
+  {
+    "id": 778425,
     "popularity": 9999,
     "base": "🧑‍🤝‍🧑",
     "category": "People"
   },
-  "superhero": {
+  {
+    "id": 334956,
     "popularity": 670,
     "base": "🦸",
     "category": "People"
   },
-  "male-guard": {
+  {
+    "id": 220654,
     "popularity": 9999,
     "base": "💂‍♂️",
     "category": "People"
   },
-  "woman-woman-girl-boy": {
+  {
+    "id": 875927,
     "popularity": 1497,
     "base": "👩‍👩‍👧‍👦",
     "category": "People"
   },
-  "pinching-hand": {
+  {
+    "id": 545375,
     "popularity": 9999,
     "base": "🤏",
     "category": "People"
   },
-  "man-dancing": {
+  {
+    "id": 618107,
     "popularity": 238,
     "base": "🕺",
     "category": "People"
   },
-  "man-gesturing-ok": {
+  {
+    "id": 809817,
     "popularity": 9999,
     "base": "🙆‍♂️",
     "category": "People"
   },
-  "white-haired-person": {
+  {
+    "id": 402578,
     "popularity": 9999,
     "base": "🧑‍🦳",
     "category": "People"
   },
-  "eyes": {
+  {
+    "id": 821879,
     "popularity": 38,
     "base": "👀",
     "category": "People"
   },
-  "woman-in-manual-wheelchair": {
+  {
+    "id": 513152,
     "popularity": 9999,
     "base": "👩‍🦽",
     "category": "People"
   },
-  "fencer": {
+  {
+    "id": 565197,
     "popularity": 699,
     "base": "🤺",
     "category": "People"
   },
-  "woman-woman-girl-girl": {
+  {
+    "id": 614978,
     "popularity": 1478,
     "base": "👩‍👩‍👧‍👧",
     "category": "People"
   },
-  "deaf-person": {
+  {
+    "id": 113590,
     "popularity": 9999,
     "base": "🧏",
     "category": "People"
   },
-  "man-in-motorized-wheelchair": {
+  {
+    "id": 845124,
     "popularity": 9999,
     "base": "👨‍🦼",
     "category": "People"
   },
-  "male-astronaut": {
+  {
+    "id": 694731,
     "popularity": 1280,
     "base": "👨‍🚀",
     "category": "People"
   },
-  "handshake": {
+  {
+    "id": 546595,
     "popularity": 136,
     "base": "🤝",
     "category": "People"
   },
-  "construction-worker": {
+  {
+    "id": 625653,
     "popularity": 893,
     "base": "👷",
     "category": "People"
   },
-  "female-technologist": {
+  {
+    "id": 525465,
     "popularity": 897,
     "base": "👩‍💻",
     "category": "People"
   },
-  "guardsman": {
+  {
+    "id": 976039,
     "popularity": 1089,
     "base": "💂",
     "category": "People"
   },
-  "surfer": {
+  {
+    "id": 517686,
     "popularity": 528,
     "base": "🏄",
     "category": "People"
   },
-  "man-girl-girl": {
+  {
+    "id": 480286,
     "popularity": 1542,
     "base": "👨‍👧‍👧",
     "category": "People"
   },
-  "artist": {
+  {
+    "id": 272730,
     "popularity": 9999,
     "base": "🧑‍🎨",
     "category": "People"
   },
-  "female-firefighter": {
+  {
+    "id": 586933,
     "popularity": 1273,
     "base": "👩‍🚒",
     "category": "People"
   },
-  "technologist": {
+  {
+    "id": 411562,
     "popularity": 9999,
     "base": "🧑‍💻",
     "category": "People"
   },
-  "man-in-manual-wheelchair": {
+  {
+    "id": 302054,
     "popularity": 9999,
     "base": "👨‍🦽",
     "category": "People"
   },
-  "woman-girl-girl": {
+  {
+    "id": 572158,
     "popularity": 1431,
     "base": "👩‍👧‍👧",
     "category": "People"
   },
-  "woman-wrestling": {
+  {
+    "id": 685894,
     "popularity": 9999,
     "base": "🤼‍♀️",
     "category": "People"
   },
-  "mermaid": {
+  {
+    "id": 144798,
     "popularity": 9999,
     "base": "🧜‍♀️",
     "category": "People"
   },
-  "person-with-pouting-face": {
+  {
+    "id": 569084,
     "popularity": 795,
     "base": "🙎",
     "category": "People"
   },
-  "mrs-claus": {
+  {
+    "id": 276158,
     "popularity": 1172,
     "base": "🤶",
     "category": "People"
   },
-  "male-teacher": {
+  {
+    "id": 954311,
     "popularity": 1133,
     "base": "👨‍🏫",
     "category": "People"
   },
-  "water-polo": {
+  {
+    "id": 173682,
     "popularity": 1126,
     "base": "🤽",
     "category": "People"
   },
-  "man-boy-boy": {
+  {
+    "id": 582502,
     "popularity": 1445,
     "base": "👨‍👦‍👦",
     "category": "People"
   },
-  "man-facepalming": {
+  {
+    "id": 814609,
     "popularity": 9999,
     "base": "🤦‍♂️",
     "category": "People"
   },
-  "horse-racing": {
+  {
+    "id": 149181,
     "popularity": 793,
     "base": "🏇",
     "category": "People"
   },
-  "female-genie": {
+  {
+    "id": 264818,
     "popularity": 9999,
     "base": "🧞‍♀️",
     "category": "People"
   },
-  "man-pouting": {
+  {
+    "id": 757926,
     "popularity": 9999,
     "base": "🙎‍♂️",
     "category": "People"
   },
-  "lips": {
+  {
+    "id": 243566,
     "popularity": 173,
     "base": "👄",
     "category": "People"
   },
-  "rabbit2": {
+  {
+    "id": 886232,
     "popularity": 211,
     "base": "🐇",
     "category": "Animals"
   },
-  "hippopotamus": {
+  {
+    "id": 126179,
     "popularity": 874,
     "base": "🦛",
     "category": "Animals"
   },
-  "horse": {
+  {
+    "id": 542689,
     "popularity": 473,
     "base": "🐴",
     "category": "Animals"
   },
-  "scorpion": {
+  {
+    "id": 883136,
     "popularity": 815,
     "base": "🦂",
     "category": "Animals"
   },
-  "skunk": {
+  {
+    "id": 216373,
     "popularity": 9999,
     "base": "🦨",
     "category": "Animals"
   },
-  "octopus": {
+  {
+    "id": 259093,
     "popularity": 411,
     "base": "🐙",
     "category": "Animals"
   },
-  "eagle": {
+  {
+    "id": 867127,
     "popularity": 322,
     "base": "🦅",
     "category": "Animals"
   },
-  "service-dog": {
+  {
+    "id": 433908,
     "popularity": 9999,
     "base": "🐕‍🦺",
     "category": "Animals"
   },
-  "ram": {
+  {
+    "id": 368733,
     "popularity": 775,
     "base": "🐏",
     "category": "Animals"
   },
-  "cat": {
+  {
+    "id": 468489,
     "popularity": 255,
     "base": "🐱",
     "category": "Animals"
   },
-  "bat": {
+  {
+    "id": 378531,
     "popularity": 587,
     "base": "🦇",
     "category": "Animals"
   },
-  "white-flower": {
+  {
+    "id": 471402,
     "popularity": 638,
     "base": "💮",
     "category": "Animals"
   },
-  "chicken": {
+  {
+    "id": 969047,
     "popularity": 314,
     "base": "🐔",
     "category": "Animals"
   },
-  "rat": {
+  {
+    "id": 394547,
     "popularity": 522,
     "base": "🐀",
     "category": "Animals"
   },
-  "dromedary-camel": {
+  {
+    "id": 120488,
     "popularity": 745,
     "base": "🐪",
     "category": "Animals"
   },
-  "kangaroo": {
+  {
+    "id": 675584,
     "popularity": 705,
     "base": "🦘",
     "category": "Animals"
   },
-  "fox-face": {
+  {
+    "id": 200363,
     "popularity": 470,
     "base": "🦊",
     "category": "Animals"
   },
-  "peacock": {
+  {
+    "id": 100112,
     "popularity": 757,
     "base": "🦚",
     "category": "Animals"
   },
-  "palm-tree": {
+  {
+    "id": 767739,
     "popularity": 296,
     "base": "🌴",
     "category": "Animals"
   },
-  "penguin": {
+  {
+    "id": 303987,
     "popularity": 526,
     "base": "🐧",
     "category": "Animals"
   },
-  "blowfish": {
+  {
+    "id": 395531,
     "popularity": 856,
     "base": "🐡",
     "category": "Animals"
   },
-  "bear": {
+  {
+    "id": 339649,
     "popularity": 274,
     "base": "🐻",
     "category": "Animals"
   },
-  "shark": {
+  {
+    "id": 260923,
     "popularity": 527,
     "base": "🦈",
     "category": "Animals"
   },
-  "bee": {
+  {
+    "id": 659383,
     "popularity": 284,
     "base": "🐝",
     "category": "Animals"
   },
-  "maple-leaf": {
+  {
+    "id": 182202,
     "popularity": 225,
     "base": "🍁",
     "category": "Animals"
   },
-  "hedgehog": {
+  {
+    "id": 875953,
     "popularity": 835,
     "base": "🦔",
     "category": "Animals"
   },
-  "rabbit": {
+  {
+    "id": 197238,
     "popularity": 137,
     "base": "🐰",
     "category": "Animals"
   },
-  "dolphin": {
+  {
+    "id": 971081,
     "popularity": 523,
     "base": "🐬",
     "category": "Animals"
   },
-  "cat2": {
+  {
+    "id": 982335,
     "popularity": 285,
     "base": "🐈",
     "category": "Animals"
   },
-  "otter": {
+  {
+    "id": 754909,
     "popularity": 9999,
     "base": "🦦",
     "category": "Animals"
   },
-  "fish": {
+  {
+    "id": 539270,
     "popularity": 282,
     "base": "🐟",
     "category": "Animals"
   },
-  "tropical-fish": {
+  {
+    "id": 666824,
     "popularity": 448,
     "base": "🐠",
     "category": "Animals"
   },
-  "tiger": {
+  {
+    "id": 759285,
     "popularity": 537,
     "base": "🐯",
     "category": "Animals"
   },
-  "rooster": {
+  {
+    "id": 487587,
     "popularity": 452,
     "base": "🐓",
     "category": "Animals"
   },
-  "shamrock": {
+  {
+    "id": 324264,
     "popularity": 271,
     "base": "☘️",
     "category": "Animals"
   },
-  "dragon": {
+  {
+    "id": 817717,
     "popularity": 648,
     "base": "🐉",
     "category": "Animals"
   },
-  "blossom": {
+  {
+    "id": 524282,
     "popularity": 154,
     "base": "🌼",
     "category": "Animals"
   },
-  "turkey": {
+  {
+    "id": 101313,
     "popularity": 519,
     "base": "🦃",
     "category": "Animals"
   },
-  "dragon-face": {
+  {
+    "id": 967082,
     "popularity": 780,
     "base": "🐲",
     "category": "Animals"
   },
-  "frog": {
+  {
+    "id": 792735,
     "popularity": 283,
     "base": "🐸",
     "category": "Animals"
   },
-  "fallen-leaf": {
+  {
+    "id": 381147,
     "popularity": 357,
     "base": "🍂",
     "category": "Animals"
   },
-  "dog": {
+  {
+    "id": 308166,
     "popularity": 169,
     "base": "🐶",
     "category": "Animals"
   },
-  "baby-chick": {
+  {
+    "id": 447300,
     "popularity": 547,
     "base": "🐤",
     "category": "Animals"
   },
-  "unicorn-face": {
+  {
+    "id": 182069,
     "popularity": 306,
     "base": "🦄",
     "category": "Animals"
   },
-  "cactus": {
+  {
+    "id": 529775,
     "popularity": 364,
     "base": "🌵",
     "category": "Animals"
   },
-  "ant": {
+  {
+    "id": 617801,
     "popularity": 632,
     "base": "🐜",
     "category": "Animals"
   },
-  "pig-nose": {
+  {
+    "id": 381749,
     "popularity": 503,
     "base": "🐽",
     "category": "Animals"
   },
-  "orangutan": {
+  {
+    "id": 428808,
     "popularity": 9999,
     "base": "🦧",
     "category": "Animals"
   },
-  "bug": {
+  {
+    "id": 110891,
     "popularity": 544,
     "base": "🐛",
     "category": "Animals"
   },
-  "monkey": {
+  {
+    "id": 955767,
     "popularity": 358,
     "base": "🐒",
     "category": "Animals"
   },
-  "spider": {
+  {
+    "id": 587619,
     "popularity": 578,
     "base": "🕷️",
     "category": "Animals"
   },
-  "hatched-chick": {
+  {
+    "id": 815127,
     "popularity": 246,
     "base": "🐥",
     "category": "Animals"
   },
-  "dog2": {
+  {
+    "id": 784072,
     "popularity": 216,
     "base": "🐕",
     "category": "Animals"
   },
-  "bird": {
+  {
+    "id": 211306,
     "popularity": 396,
     "base": "🐦",
     "category": "Animals"
   },
-  "sheep": {
+  {
+    "id": 618482,
     "popularity": 410,
     "base": "🐑",
     "category": "Animals"
   },
-  "pig2": {
+  {
+    "id": 614125,
     "popularity": 424,
     "base": "🐖",
     "category": "Animals"
   },
-  "pig": {
+  {
+    "id": 562588,
     "popularity": 245,
     "base": "🐷",
     "category": "Animals"
   },
-  "lizard": {
+  {
+    "id": 744317,
     "popularity": 601,
     "base": "🦎",
     "category": "Animals"
   },
-  "butterfly": {
+  {
+    "id": 884508,
     "popularity": 128,
     "base": "🦋",
     "category": "Animals"
   },
-  "ladybug": {
+  {
+    "id": 871177,
     "popularity": 552,
     "base": "🐞",
     "category": "Animals"
   },
-  "flamingo": {
+  {
+    "id": 350990,
     "popularity": 9999,
     "base": "🦩",
     "category": "Animals"
   },
-  "cherry-blossom": {
+  {
+    "id": 920880,
     "popularity": 78,
     "base": "🌸",
     "category": "Animals"
   },
-  "rose": {
+  {
+    "id": 534955,
     "popularity": 46,
     "base": "🌹",
     "category": "Animals"
   },
-  "whale": {
+  {
+    "id": 496637,
     "popularity": 515,
     "base": "🐳",
     "category": "Animals"
   },
-  "rosette": {
+  {
+    "id": 842778,
     "popularity": 340,
     "base": "🏵️",
     "category": "Animals"
   },
-  "rhinoceros": {
+  {
+    "id": 142103,
     "popularity": 1044,
     "base": "🦏",
     "category": "Animals"
   },
-  "deer": {
+  {
+    "id": 102018,
     "popularity": 628,
     "base": "🦌",
     "category": "Animals"
   },
-  "tiger2": {
+  {
+    "id": 743451,
     "popularity": 675,
     "base": "🐅",
     "category": "Animals"
   },
-  "snake": {
+  {
+    "id": 847337,
     "popularity": 373,
     "base": "🐍",
     "category": "Animals"
   },
-  "microbe": {
+  {
+    "id": 773577,
     "popularity": 477,
     "base": "🦠",
     "category": "Animals"
   },
-  "giraffe-face": {
+  {
+    "id": 227360,
     "popularity": 785,
     "base": "🦒",
     "category": "Animals"
   },
-  "llama": {
+  {
+    "id": 667017,
     "popularity": 733,
     "base": "🦙",
     "category": "Animals"
   },
-  "seedling": {
+  {
+    "id": 455793,
     "popularity": 184,
     "base": "🌱",
     "category": "Animals"
   },
-  "whale2": {
+  {
+    "id": 806241,
     "popularity": 778,
     "base": "🐋",
     "category": "Animals"
   },
-  "sloth": {
+  {
+    "id": 276896,
     "popularity": 9999,
     "base": "🦥",
     "category": "Animals"
   },
-  "parrot": {
+  {
+    "id": 736748,
     "popularity": 409,
     "base": "🦜",
     "category": "Animals"
   },
-  "hamster": {
+  {
+    "id": 432241,
     "popularity": 813,
     "base": "🐹",
     "category": "Animals"
   },
-  "panda-face": {
+  {
+    "id": 668491,
     "popularity": 400,
     "base": "🐼",
     "category": "Animals"
   },
-  "mouse2": {
+  {
+    "id": 695329,
     "popularity": 641,
     "base": "🐁",
     "category": "Animals"
   },
-  "gorilla": {
+  {
+    "id": 288535,
     "popularity": 412,
     "base": "🦍",
     "category": "Animals"
   },
-  "hibiscus": {
+  {
+    "id": 910450,
     "popularity": 130,
     "base": "🌺",
     "category": "Animals"
   },
-  "wilted-flower": {
+  {
+    "id": 443697,
     "popularity": 221,
     "base": "🥀",
     "category": "Animals"
   },
-  "sauropod": {
+  {
+    "id": 143199,
     "popularity": 593,
     "base": "🦕",
     "category": "Animals"
   },
-  "poodle": {
+  {
+    "id": 406417,
     "popularity": 698,
     "base": "🐩",
     "category": "Animals"
   },
-  "evergreen-tree": {
+  {
+    "id": 821743,
     "popularity": 393,
     "base": "🌲",
     "category": "Animals"
   },
-  "leaves": {
+  {
+    "id": 444292,
     "popularity": 180,
     "base": "🍃",
     "category": "Animals"
   },
-  "lion-face": {
+  {
+    "id": 155958,
     "popularity": 368,
     "base": "🦁",
     "category": "Animals"
   },
-  "wolf": {
+  {
+    "id": 436886,
     "popularity": 502,
     "base": "🐺",
     "category": "Animals"
   },
-  "raccoon": {
+  {
+    "id": 244110,
     "popularity": 677,
     "base": "🦝",
     "category": "Animals"
   },
-  "t-rex": {
+  {
+    "id": 491529,
     "popularity": 472,
     "base": "🦖",
     "category": "Animals"
   },
-  "camel": {
+  {
+    "id": 172572,
     "popularity": 805,
     "base": "🐫",
     "category": "Animals"
   },
-  "badger": {
+  {
+    "id": 515631,
     "popularity": 1102,
     "base": "🦡",
     "category": "Animals"
   },
-  "dove-of-peace": {
+  {
+    "id": 248826,
     "popularity": 320,
     "base": "🕊️",
     "category": "Animals"
   },
-  "tulip": {
+  {
+    "id": 368605,
     "popularity": 133,
     "base": "🌷",
     "category": "Animals"
   },
-  "owl": {
+  {
+    "id": 720480,
     "popularity": 602,
     "base": "🦉",
     "category": "Animals"
   },
-  "water-buffalo": {
+  {
+    "id": 303276,
     "popularity": 764,
     "base": "🐃",
     "category": "Animals"
   },
-  "mosquito": {
+  {
+    "id": 154500,
     "popularity": 735,
     "base": "🦟",
     "category": "Animals"
   },
-  "chipmunk": {
+  {
+    "id": 149408,
     "popularity": 486,
     "base": "🐿️",
     "category": "Animals"
   },
-  "crocodile": {
+  {
+    "id": 707150,
     "popularity": 500,
     "base": "🐊",
     "category": "Animals"
   },
-  "swan": {
+  {
+    "id": 315223,
     "popularity": 922,
     "base": "🦢",
     "category": "Animals"
   },
-  "snail": {
+  {
+    "id": 763078,
     "popularity": 643,
     "base": "🐌",
     "category": "Animals"
   },
-  "leopard": {
+  {
+    "id": 750468,
     "popularity": 741,
     "base": "🐆",
     "category": "Animals"
   },
-  "deciduous-tree": {
+  {
+    "id": 662294,
     "popularity": 346,
     "base": "🌳",
     "category": "Animals"
   },
-  "guide-dog": {
+  {
+    "id": 129896,
     "popularity": 9999,
     "base": "🦮",
     "category": "Animals"
   },
-  "cow": {
+  {
+    "id": 795919,
     "popularity": 595,
     "base": "🐮",
     "category": "Animals"
   },
-  "feet": {
+  {
+    "id": 802458,
     "popularity": 198,
     "base": "🐾",
     "category": "Animals"
   },
-  "sunflower": {
+  {
+    "id": 852647,
     "popularity": 115,
     "base": "🌻",
     "category": "Animals"
   },
-  "spider-web": {
+  {
+    "id": 707603,
     "popularity": 876,
     "base": "🕸️",
     "category": "Animals"
   },
-  "ear-of-rice": {
+  {
+    "id": 371205,
     "popularity": 379,
     "base": "🌾",
     "category": "Animals"
   },
-  "zebra-face": {
+  {
+    "id": 392728,
     "popularity": 891,
     "base": "🦓",
     "category": "Animals"
   },
-  "four-leaf-clover": {
+  {
+    "id": 431541,
     "popularity": 125,
     "base": "🍀",
     "category": "Animals"
   },
-  "hatching-chick": {
+  {
+    "id": 228418,
     "popularity": 256,
     "base": "🐣",
     "category": "Animals"
   },
-  "ox": {
+  {
+    "id": 342415,
     "popularity": 603,
     "base": "🐂",
     "category": "Animals"
   },
-  "bouquet": {
+  {
+    "id": 299442,
     "popularity": 52,
     "base": "💐",
     "category": "Animals"
   },
-  "racehorse": {
+  {
+    "id": 688095,
     "popularity": 437,
     "base": "🐎",
     "category": "Animals"
   },
-  "turtle": {
+  {
+    "id": 841864,
     "popularity": 297,
     "base": "🐢",
     "category": "Animals"
   },
-  "goat": {
+  {
+    "id": 772626,
     "popularity": 366,
     "base": "🐐",
     "category": "Animals"
   },
-  "mouse": {
+  {
+    "id": 883409,
     "popularity": 719,
     "base": "🐭",
     "category": "Animals"
   },
-  "koala": {
+  {
+    "id": 644565,
     "popularity": 691,
     "base": "🐨",
     "category": "Animals"
   },
-  "duck": {
+  {
+    "id": 423771,
     "popularity": 324,
     "base": "🦆",
     "category": "Animals"
   },
-  "monkey-face": {
+  {
+    "id": 946047,
     "popularity": 553,
     "base": "🐵",
     "category": "Animals"
   },
-  "boar": {
+  {
+    "id": 667665,
     "popularity": 960,
     "base": "🐗",
     "category": "Animals"
   },
-  "herb": {
+  {
+    "id": 275136,
     "popularity": 174,
     "base": "🌿",
     "category": "Animals"
   },
-  "mushroom": {
+  {
+    "id": 340914,
     "popularity": 365,
     "base": "🍄",
     "category": "Animals"
   },
-  "cricket": {
+  {
+    "id": 842315,
     "popularity": 591,
     "base": "🦗",
     "category": "Animals"
   },
-  "shell": {
+  {
+    "id": 995824,
     "popularity": 580,
     "base": "🐚",
     "category": "Animals"
   },
-  "elephant": {
+  {
+    "id": 102120,
     "popularity": 606,
     "base": "🐘",
     "category": "Animals"
   },
-  "cow2": {
+  {
+    "id": 682462,
     "popularity": 507,
     "base": "🐄",
     "category": "Animals"
   },
-  "lobster": {
+  {
+    "id": 368607,
     "popularity": 545,
     "base": "🦞",
     "category": "Food"
   },
-  "kiwifruit": {
+  {
+    "id": 419589,
     "popularity": 635,
     "base": "🥝",
     "category": "Food"
   },
-  "cherries": {
+  {
+    "id": 447364,
     "popularity": 191,
     "base": "🍒",
     "category": "Food"
   },
-  "beverage-box": {
+  {
+    "id": 601080,
     "popularity": 9999,
     "base": "🧃",
     "category": "Food"
   },
-  "sweet-potato": {
+  {
+    "id": 264279,
     "popularity": 758,
     "base": "🍠",
     "category": "Food"
   },
-  "melon": {
+  {
+    "id": 301524,
     "popularity": 604,
     "base": "🍈",
     "category": "Food"
   },
-  "rice": {
+  {
+    "id": 994396,
     "popularity": 524,
     "base": "🍚",
     "category": "Food"
   },
-  "crab": {
+  {
+    "id": 542386,
     "popularity": 447,
     "base": "🦀",
     "category": "Food"
   },
-  "green-apple": {
+  {
+    "id": 643310,
     "popularity": 345,
     "base": "🍏",
     "category": "Food"
   },
-  "chocolate-bar": {
+  {
+    "id": 327950,
     "popularity": 268,
     "base": "🍫",
     "category": "Food"
   },
-  "bread": {
+  {
+    "id": 765881,
     "popularity": 407,
     "base": "🍞",
     "category": "Food"
   },
-  "glass-of-milk": {
+  {
+    "id": 840009,
     "popularity": 541,
     "base": "🥛",
     "category": "Food"
   },
-  "green-salad": {
+  {
+    "id": 784259,
     "popularity": 555,
     "base": "🥗",
     "category": "Food"
   },
-  "poultry-leg": {
+  {
+    "id": 757634,
     "popularity": 361,
     "base": "🍗",
     "category": "Food"
   },
-  "ice-cream": {
+  {
+    "id": 412245,
     "popularity": 329,
     "base": "🍨",
     "category": "Food"
   },
-  "pineapple": {
+  {
+    "id": 605744,
     "popularity": 466,
     "base": "🍍",
     "category": "Food"
   },
-  "pear": {
+  {
+    "id": 577065,
     "popularity": 654,
     "base": "🍐",
     "category": "Food"
   },
-  "dango": {
+  {
+    "id": 434380,
     "popularity": 494,
     "base": "🍡",
     "category": "Food"
   },
-  "tea": {
+  {
+    "id": 853568,
     "popularity": 505,
     "base": "🍵",
     "category": "Food"
   },
-  "chestnut": {
+  {
+    "id": 506684,
     "popularity": 799,
     "base": "🌰",
     "category": "Food"
   },
-  "dumpling": {
+  {
+    "id": 855445,
     "popularity": 746,
     "base": "🥟",
     "category": "Food"
   },
-  "fish-cake": {
+  {
+    "id": 367783,
     "popularity": 653,
     "base": "🍥",
     "category": "Food"
   },
-  "cupcake": {
+  {
+    "id": 515897,
     "popularity": 234,
     "base": "🧁",
     "category": "Food"
   },
-  "baby-bottle": {
+  {
+    "id": 426374,
     "popularity": 262,
     "base": "🍼",
     "category": "Food"
   },
-  "broccoli": {
+  {
+    "id": 323680,
     "popularity": 536,
     "base": "🥦",
     "category": "Food"
   },
-  "popcorn": {
+  {
+    "id": 377873,
     "popularity": 342,
     "base": "🍿",
     "category": "Food"
   },
-  "hotdog": {
+  {
+    "id": 414401,
     "popularity": 506,
     "base": "🌭",
     "category": "Food"
   },
-  "hocho": {
+  {
+    "id": 963077,
     "popularity": 288,
     "base": "🔪",
     "category": "Food"
   },
-  "coffee": {
+  {
+    "id": 606954,
     "popularity": 124,
     "base": "☕",
     "category": "Food"
   },
-  "curry": {
+  {
+    "id": 900611,
     "popularity": 800,
     "base": "🍛",
     "category": "Food"
   },
-  "fries": {
+  {
+    "id": 400351,
     "popularity": 483,
     "base": "🍟",
     "category": "Food"
   },
-  "salt": {
+  {
+    "id": 238399,
     "popularity": 912,
     "base": "🧂",
     "category": "Food"
   },
-  "oden": {
+  {
+    "id": 779454,
     "popularity": 832,
     "base": "🍢",
     "category": "Food"
   },
-  "taco": {
+  {
+    "id": 118541,
     "popularity": 280,
     "base": "🌮",
     "category": "Food"
   },
-  "bowl-with-spoon": {
+  {
+    "id": 974397,
     "popularity": 664,
     "base": "🥣",
     "category": "Food"
   },
-  "canned-food": {
+  {
+    "id": 863794,
     "popularity": 569,
     "base": "🥫",
     "category": "Food"
   },
-  "shallow-pan-of-food": {
+  {
+    "id": 410640,
     "popularity": 882,
     "base": "🥘",
     "category": "Food"
   },
-  "chopsticks": {
+  {
+    "id": 171346,
     "popularity": 806,
     "base": "🥢",
     "category": "Food"
   },
-  "egg": {
+  {
+    "id": 351014,
     "popularity": 311,
     "base": "🥚",
     "category": "Food"
   },
-  "knife-fork-plate": {
+  {
+    "id": 917131,
     "popularity": 491,
     "base": "🍽️",
     "category": "Food"
   },
-  "doughnut": {
+  {
+    "id": 597130,
     "popularity": 367,
     "base": "🍩",
     "category": "Food"
   },
-  "lollipop": {
+  {
+    "id": 288202,
     "popularity": 281,
     "base": "🍭",
     "category": "Food"
   },
-  "pie": {
+  {
+    "id": 690473,
     "popularity": 421,
     "base": "🥧",
     "category": "Food"
   },
-  "apple": {
+  {
+    "id": 295835,
     "popularity": 244,
     "base": "🍎",
     "category": "Food"
   },
-  "potato": {
+  {
+    "id": 417015,
     "popularity": 460,
     "base": "🥔",
     "category": "Food"
   },
-  "tangerine": {
+  {
+    "id": 713719,
     "popularity": 266,
     "base": "🍊",
     "category": "Food"
   },
-  "coconut": {
+  {
+    "id": 688019,
     "popularity": 706,
     "base": "🥥",
     "category": "Food"
   },
-  "garlic": {
+  {
+    "id": 865508,
     "popularity": 9999,
     "base": "🧄",
     "category": "Food"
   },
-  "rice-ball": {
+  {
+    "id": 229992,
     "popularity": 976,
     "base": "🍙",
     "category": "Food"
   },
-  "pizza": {
+  {
+    "id": 328728,
     "popularity": 208,
     "base": "🍕",
     "category": "Food"
   },
-  "cheese-wedge": {
+  {
+    "id": 132144,
     "popularity": 380,
     "base": "🧀",
     "category": "Food"
   },
-  "pancakes": {
+  {
+    "id": 795483,
     "popularity": 488,
     "base": "🥞",
     "category": "Food"
   },
-  "fried-shrimp": {
+  {
+    "id": 911034,
     "popularity": 549,
     "base": "🍤",
     "category": "Food"
   },
-  "watermelon": {
+  {
+    "id": 156715,
     "popularity": 325,
     "base": "🍉",
     "category": "Food"
   },
-  "cake": {
+  {
+    "id": 521075,
     "popularity": 224,
     "base": "🍰",
     "category": "Food"
   },
-  "carrot": {
+  {
+    "id": 399147,
     "popularity": 444,
     "base": "🥕",
     "category": "Food"
   },
-  "cup-with-straw": {
+  {
+    "id": 950267,
     "popularity": 376,
     "base": "🥤",
     "category": "Food"
   },
-  "lemon": {
+  {
+    "id": 537607,
     "popularity": 310,
     "base": "🍋",
     "category": "Food"
   },
-  "tomato": {
+  {
+    "id": 763741,
     "popularity": 372,
     "base": "🍅",
     "category": "Food"
   },
-  "hot-pepper": {
+  {
+    "id": 688285,
     "popularity": 476,
     "base": "🌶️",
     "category": "Food"
   },
-  "birthday": {
+  {
+    "id": 125835,
     "popularity": 25,
     "base": "🎂",
     "category": "Food"
   },
-  "croissant": {
+  {
+    "id": 577988,
     "popularity": 572,
     "base": "🥐",
     "category": "Food"
   },
-  "shrimp": {
+  {
+    "id": 106189,
     "popularity": 550,
     "base": "🦐",
     "category": "Food"
   },
-  "falafel": {
+  {
+    "id": 435356,
     "popularity": 9999,
     "base": "🧆",
     "category": "Food"
   },
-  "fried-egg": {
+  {
+    "id": 279274,
     "popularity": 510,
     "base": "🍳",
     "category": "Food"
   },
-  "fortune-cookie": {
+  {
+    "id": 303142,
     "popularity": 1146,
     "base": "🥠",
     "category": "Food"
   },
-  "butter": {
+  {
+    "id": 232748,
     "popularity": 9999,
     "base": "🧈",
     "category": "Food"
   },
-  "leafy-green": {
+  {
+    "id": 281054,
     "popularity": 690,
     "base": "🥬",
     "category": "Food"
   },
-  "hamburger": {
+  {
+    "id": 153997,
     "popularity": 355,
     "base": "🍔",
     "category": "Food"
   },
-  "grapes": {
+  {
+    "id": 564575,
     "popularity": 295,
     "base": "🍇",
     "category": "Food"
   },
-  "squid": {
+  {
+    "id": 259430,
     "popularity": 639,
     "base": "🦑",
     "category": "Food"
   },
-  "stew": {
+  {
+    "id": 369165,
     "popularity": 704,
     "base": "🍲",
     "category": "Food"
   },
-  "stuffed-flatbread": {
+  {
+    "id": 408960,
     "popularity": 1022,
     "base": "🥙",
     "category": "Food"
   },
-  "bento": {
+  {
+    "id": 281184,
     "popularity": 829,
     "base": "🍱",
     "category": "Food"
   },
-  "ramen": {
+  {
+    "id": 251463,
     "popularity": 395,
     "base": "🍜",
     "category": "Food"
   },
-  "bacon": {
+  {
+    "id": 169772,
     "popularity": 418,
     "base": "🥓",
     "category": "Food"
   },
-  "honey-pot": {
+  {
+    "id": 911710,
     "popularity": 397,
     "base": "🍯",
     "category": "Food"
   },
-  "sandwich": {
+  {
+    "id": 379513,
     "popularity": 518,
     "base": "🥪",
     "category": "Food"
   },
-  "avocado": {
+  {
+    "id": 763919,
     "popularity": 464,
     "base": "🥑",
     "category": "Food"
   },
-  "strawberry": {
+  {
+    "id": 879056,
     "popularity": 170,
     "base": "🍓",
     "category": "Food"
   },
-  "custard": {
+  {
+    "id": 729889,
     "popularity": 761,
     "base": "🍮",
     "category": "Food"
   },
-  "corn": {
+  {
+    "id": 715883,
     "popularity": 434,
     "base": "🌽",
     "category": "Food"
   },
-  "candy": {
+  {
+    "id": 804403,
     "popularity": 326,
     "base": "🍬",
     "category": "Food"
   },
-  "icecream": {
+  {
+    "id": 756675,
     "popularity": 352,
     "base": "🍦",
     "category": "Food"
   },
-  "takeout-box": {
+  {
+    "id": 336800,
     "popularity": 1058,
     "base": "🥡",
     "category": "Food"
   },
-  "moon-cake": {
+  {
+    "id": 603971,
     "popularity": 1066,
     "base": "🥮",
     "category": "Food"
   },
-  "sushi": {
+  {
+    "id": 609303,
     "popularity": 554,
     "base": "🍣",
     "category": "Food"
   },
-  "rice-cracker": {
+  {
+    "id": 925230,
     "popularity": 1048,
     "base": "🍘",
     "category": "Food"
   },
-  "mango": {
+  {
+    "id": 230473,
     "popularity": 542,
     "base": "🥭",
     "category": "Food"
   },
-  "cut-of-meat": {
+  {
+    "id": 554151,
     "popularity": 432,
     "base": "🥩",
     "category": "Food"
   },
-  "cookie": {
+  {
+    "id": 314204,
     "popularity": 359,
     "base": "🍪",
     "category": "Food"
   },
-  "oyster": {
+  {
+    "id": 260166,
     "popularity": 9999,
     "base": "🦪",
     "category": "Food"
   },
-  "mate-drink": {
+  {
+    "id": 529312,
     "popularity": 9999,
     "base": "🧉",
     "category": "Food"
   },
-  "fork-and-knife": {
+  {
+    "id": 481933,
     "popularity": 459,
     "base": "🍴",
     "category": "Food"
   },
-  "meat-on-bone": {
+  {
+    "id": 104614,
     "popularity": 501,
     "base": "🍖",
     "category": "Food"
   },
-  "burrito": {
+  {
+    "id": 973776,
     "popularity": 516,
     "base": "🌯",
     "category": "Food"
   },
-  "waffle": {
+  {
+    "id": 575084,
     "popularity": 9999,
     "base": "🧇",
     "category": "Food"
   },
-  "amphora": {
+  {
+    "id": 944254,
     "popularity": 1235,
     "base": "🏺",
     "category": "Food"
   },
-  "spoon": {
+  {
+    "id": 217009,
     "popularity": 864,
     "base": "🥄",
     "category": "Food"
   },
-  "ice-cube": {
+  {
+    "id": 910933,
     "popularity": 9999,
     "base": "🧊",
     "category": "Food"
   },
-  "shaved-ice": {
+  {
+    "id": 327926,
     "popularity": 482,
     "base": "🍧",
     "category": "Food"
   },
-  "bagel": {
+  {
+    "id": 263105,
     "popularity": 811,
     "base": "🥯",
     "category": "Food"
   },
-  "pretzel": {
+  {
+    "id": 155577,
     "popularity": 759,
     "base": "🥨",
     "category": "Food"
   },
-  "onion": {
+  {
+    "id": 471398,
     "popularity": 9999,
     "base": "🧅",
     "category": "Food"
   },
-  "spaghetti": {
+  {
+    "id": 611136,
     "popularity": 498,
     "base": "🍝",
     "category": "Food"
   },
-  "european-castle": {
+  {
+    "id": 473534,
     "popularity": 767,
     "base": "🏰",
     "category": "Travel"
   },
-  "fire-engine": {
+  {
+    "id": 333325,
     "popularity": 600,
     "base": "🚒",
     "category": "Travel"
   },
-  "department-store": {
+  {
+    "id": 694576,
     "popularity": 1149,
     "base": "🏬",
     "category": "Travel"
   },
-  "anchor": {
+  {
+    "id": 212121,
     "popularity": 582,
     "base": "⚓",
     "category": "Travel"
   },
-  "airplane": {
+  {
+    "id": 883269,
     "popularity": 292,
     "base": "✈️",
     "category": "Travel"
   },
-  "airplane-departure": {
+  {
+    "id": 722363,
     "popularity": 820,
     "base": "🛫",
     "category": "Travel"
   },
-  "tractor": {
+  {
+    "id": 132630,
     "popularity": 798,
     "base": "🚜",
     "category": "Travel"
   },
-  "factory": {
+  {
+    "id": 694272,
     "popularity": 1284,
     "base": "🏭",
     "category": "Travel"
   },
-  "ship": {
+  {
+    "id": 507725,
     "popularity": 737,
     "base": "🚢",
     "category": "Travel"
   },
-  "european-post-office": {
+  {
+    "id": 353604,
     "popularity": 1335,
     "base": "🏤",
     "category": "Travel"
   },
-  "new-moon": {
+  {
+    "id": 770413,
     "popularity": 714,
     "base": "🌑",
     "category": "Travel"
   },
-  "foggy": {
+  {
+    "id": 222962,
     "popularity": 1103,
     "base": "🌁",
     "category": "Travel"
   },
-  "tent": {
+  {
+    "id": 748758,
     "popularity": 907,
     "base": "⛺",
     "category": "Travel"
   },
-  "cloud": {
+  {
+    "id": 389695,
     "popularity": 381,
     "base": "☁️",
     "category": "Travel"
   },
-  "full-moon": {
+  {
+    "id": 798961,
     "popularity": 478,
     "base": "🌕",
     "category": "Travel"
   },
-  "beach-with-umbrella": {
+  {
+    "id": 456070,
     "popularity": 356,
     "base": "🏖️",
     "category": "Travel"
   },
-  "clock1230": {
+  {
+    "id": 420413,
     "popularity": 1392,
     "base": "🕧",
     "category": "Travel"
   },
-  "bridge-at-night": {
+  {
+    "id": 997118,
     "popularity": 388,
     "base": "🌉",
     "category": "Travel"
   },
-  "ambulance": {
+  {
+    "id": 931091,
     "popularity": 789,
     "base": "🚑",
     "category": "Travel"
   },
-  "stars": {
+  {
+    "id": 314528,
     "popularity": 362,
     "base": "🌠",
     "category": "Travel"
   },
-  "motor-scooter": {
+  {
+    "id": 482271,
     "popularity": 621,
     "base": "🛵",
     "category": "Travel"
   },
-  "hotel": {
+  {
+    "id": 948675,
     "popularity": 871,
     "base": "🏨",
     "category": "Travel"
   },
-  "helicopter": {
+  {
+    "id": 993732,
     "popularity": 887,
     "base": "🚁",
     "category": "Travel"
   },
-  "statue-of-liberty": {
+  {
+    "id": 118656,
     "popularity": 720,
     "base": "🗽",
     "category": "Travel"
   },
-  "car": {
+  {
+    "id": 918255,
     "popularity": 318,
     "base": "🚗",
     "category": "Travel"
   },
-  "clock1030": {
+  {
+    "id": 622710,
     "popularity": 1257,
     "base": "🕥",
     "category": "Travel"
   },
-  "world-map": {
+  {
+    "id": 700566,
     "popularity": 1234,
     "base": "🗺️",
     "category": "Travel"
   },
-  "skateboard": {
+  {
+    "id": 691154,
     "popularity": 858,
     "base": "🛹",
     "category": "Travel"
   },
-  "clock130": {
+  {
+    "id": 167513,
     "popularity": 830,
     "base": "🕜",
     "category": "Travel"
   },
-  "ocean": {
+  {
+    "id": 954468,
     "popularity": 215,
     "base": "🌊",
     "category": "Travel"
   },
-  "station": {
+  {
+    "id": 273600,
     "popularity": 1221,
     "base": "🚉",
     "category": "Travel"
   },
-  "traffic-light": {
+  {
+    "id": 921697,
     "popularity": 1148,
     "base": "🚥",
     "category": "Travel"
   },
-  "octagonal-sign": {
+  {
+    "id": 190552,
     "popularity": 353,
     "base": "🛑",
     "category": "Travel"
   },
-  "city-sunrise": {
+  {
+    "id": 665968,
     "popularity": 794,
     "base": "🌇",
     "category": "Travel"
   },
-  "umbrella-with-rain-drops": {
+  {
+    "id": 408370,
     "popularity": 384,
     "base": "☔",
     "category": "Travel"
   },
-  "compass": {
+  {
+    "id": 983085,
     "popularity": 1119,
     "base": "🧭",
     "category": "Travel"
   },
-  "alarm-clock": {
+  {
+    "id": 289864,
     "popularity": 303,
     "base": "⏰",
     "category": "Travel"
   },
-  "bullettrain-front": {
+  {
+    "id": 804438,
     "popularity": 1111,
     "base": "🚅",
     "category": "Travel"
   },
-  "bank": {
+  {
+    "id": 390226,
     "popularity": 952,
     "base": "🏦",
     "category": "Travel"
   },
-  "umbrella": {
+  {
+    "id": 965210,
     "popularity": 660,
     "base": "☂️",
     "category": "Travel"
   },
-  "boat": {
+  {
+    "id": 772316,
     "popularity": 685,
     "base": "⛵",
     "category": "Travel"
   },
-  "hourglass-flowing-sand": {
+  {
+    "id": 656452,
     "popularity": 661,
     "base": "⏳",
     "category": "Travel"
   },
-  "roller-coaster": {
+  {
+    "id": 995618,
     "popularity": 932,
     "base": "🎢",
     "category": "Travel"
   },
-  "zap": {
+  {
+    "id": 373122,
     "popularity": 123,
     "base": "⚡",
     "category": "Travel"
   },
-  "earth-americas": {
+  {
+    "id": 668660,
     "popularity": 319,
     "base": "🌎",
     "category": "Travel"
   },
-  "clock11": {
+  {
+    "id": 744850,
     "popularity": 1208,
     "base": "🕚",
     "category": "Travel"
   },
-  "snow-cloud": {
+  {
+    "id": 353043,
     "popularity": 577,
     "base": "🌨️",
     "category": "Travel"
   },
-  "airplane-arriving": {
+  {
+    "id": 710566,
     "popularity": 1069,
     "base": "🛬",
     "category": "Travel"
   },
-  "rainbow": {
+  {
+    "id": 140418,
     "popularity": 107,
     "base": "🌈",
     "category": "Travel"
   },
-  "satellite": {
+  {
+    "id": 600248,
     "popularity": 1095,
     "base": "🛰️",
     "category": "Travel"
   },
-  "hourglass": {
+  {
+    "id": 769500,
     "popularity": 701,
     "base": "⌛",
     "category": "Travel"
   },
-  "volcano": {
+  {
+    "id": 736226,
     "popularity": 727,
     "base": "🌋",
     "category": "Travel"
   },
-  "wind-blowing-face": {
+  {
+    "id": 197661,
     "popularity": 575,
     "base": "🌬️",
     "category": "Travel"
   },
-  "timer-clock": {
+  {
+    "id": 937703,
     "popularity": 1303,
     "base": "⏲️",
     "category": "Travel"
   },
-  "racing-motorcycle": {
+  {
+    "id": 892496,
     "popularity": 708,
     "base": "🏍️",
     "category": "Travel"
   },
-  "clock830": {
+  {
+    "id": 597574,
     "popularity": 1372,
     "base": "🕣",
     "category": "Travel"
   },
-  "desert-island": {
+  {
+    "id": 751035,
     "popularity": 790,
     "base": "🏝️",
     "category": "Travel"
   },
-  "parachute": {
+  {
+    "id": 968124,
     "popularity": 9999,
     "base": "🪂",
     "category": "Travel"
   },
-  "fog": {
+  {
+    "id": 612163,
     "popularity": 1042,
     "base": "🌫️",
     "category": "Travel"
   },
-  "waning-gibbous-moon": {
+  {
+    "id": 697119,
     "popularity": 1024,
     "base": "🌖",
     "category": "Travel"
   },
-  "city-sunset": {
+  {
+    "id": 883405,
     "popularity": 581,
     "base": "🌆",
     "category": "Travel"
   },
-  "watch": {
+  {
+    "id": 492630,
     "popularity": 512,
     "base": "⌚",
     "category": "Travel"
   },
-  "mountain-railway": {
+  {
+    "id": 823273,
     "popularity": 1340,
     "base": "🚞",
     "category": "Travel"
   },
-  "mountain-cableway": {
+  {
+    "id": 515995,
     "popularity": 1274,
     "base": "🚠",
     "category": "Travel"
   },
-  "rocket": {
+  {
+    "id": 797938,
     "popularity": 200,
     "base": "🚀",
     "category": "Travel"
   },
-  "auto-rickshaw": {
+  {
+    "id": 482803,
     "popularity": 9999,
     "base": "🛺",
     "category": "Travel"
   },
-  "waxing-crescent-moon": {
+  {
+    "id": 894126,
     "popularity": 928,
     "base": "🌒",
     "category": "Travel"
   },
-  "railway-track": {
+  {
+    "id": 105766,
     "popularity": 1339,
     "base": "🛤️",
     "category": "Travel"
   },
-  "busstop": {
+  {
+    "id": 610722,
     "popularity": 1209,
     "base": "🚏",
     "category": "Travel"
   },
-  "racing-car": {
+  {
+    "id": 807121,
     "popularity": 717,
     "base": "🏎️",
     "category": "Travel"
   },
-  "stadium": {
+  {
+    "id": 642733,
     "popularity": 1029,
     "base": "🏟️",
     "category": "Travel"
   },
-  "national-park": {
+  {
+    "id": 893836,
     "popularity": 570,
     "base": "🏞️",
     "category": "Travel"
   },
-  "small-airplane": {
+  {
+    "id": 406112,
     "popularity": 1113,
     "base": "🛩️",
     "category": "Travel"
   },
-  "canoe": {
+  {
+    "id": 172154,
     "popularity": 1092,
     "base": "🛶",
     "category": "Travel"
   },
-  "cityscape": {
+  {
+    "id": 691132,
     "popularity": 1081,
     "base": "🏙️",
     "category": "Travel"
   },
-  "fuelpump": {
+  {
+    "id": 259632,
     "popularity": 467,
     "base": "⛽",
     "category": "Travel"
   },
-  "oncoming-bus": {
+  {
+    "id": 442776,
     "popularity": 1143,
     "base": "🚍",
     "category": "Travel"
   },
-  "sun-with-face": {
+  {
+    "id": 105496,
     "popularity": 75,
     "base": "🌞",
     "category": "Travel"
   },
-  "bike": {
+  {
+    "id": 724885,
     "popularity": 596,
     "base": "🚲",
     "category": "Travel"
   },
-  "ferris-wheel": {
+  {
+    "id": 303691,
     "popularity": 786,
     "base": "🎡",
     "category": "Travel"
   },
-  "new-moon-with-face": {
+  {
+    "id": 921998,
     "popularity": 189,
     "base": "🌚",
     "category": "Travel"
   },
-  "light-rail": {
+  {
+    "id": 603873,
     "popularity": 1292,
     "base": "🚈",
     "category": "Travel"
   },
-  "umbrella-on-ground": {
+  {
+    "id": 172065,
     "popularity": 427,
     "base": "⛱️",
     "category": "Travel"
   },
-  "hotsprings": {
+  {
+    "id": 398041,
     "popularity": 422,
     "base": "♨️",
     "category": "Travel"
   },
-  "waning-crescent-moon": {
+  {
+    "id": 849968,
     "popularity": 959,
     "base": "🌘",
     "category": "Travel"
   },
-  "manual-wheelchair": {
+  {
+    "id": 845928,
     "popularity": 9999,
     "base": "🦽",
     "category": "Travel"
   },
-  "clock1": {
+  {
+    "id": 307678,
     "popularity": 732,
     "base": "🕐",
     "category": "Travel"
   },
-  "bus": {
+  {
+    "id": 152755,
     "popularity": 796,
     "base": "🚌",
     "category": "Travel"
   },
-  "ferry": {
+  {
+    "id": 776925,
     "popularity": 1180,
     "base": "⛴️",
     "category": "Travel"
   },
-  "sunrise-over-mountains": {
+  {
+    "id": 226987,
     "popularity": 290,
     "base": "🌄",
     "category": "Travel"
   },
-  "oncoming-automobile": {
+  {
+    "id": 637097,
     "popularity": 679,
     "base": "🚘",
     "category": "Travel"
   },
-  "synagogue": {
+  {
+    "id": 964227,
     "popularity": 1310,
     "base": "🕍",
     "category": "Travel"
   },
-  "kaaba": {
+  {
+    "id": 387017,
     "popularity": 686,
     "base": "🕋",
     "category": "Travel"
   },
-  "convenience-store": {
+  {
+    "id": 968536,
     "popularity": 1083,
     "base": "🏪",
     "category": "Travel"
   },
-  "aerial-tramway": {
+  {
+    "id": 725607,
     "popularity": 1334,
     "base": "🚡",
     "category": "Travel"
   },
-  "milky-way": {
+  {
+    "id": 951759,
     "popularity": 480,
     "base": "🌌",
     "category": "Travel"
   },
-  "clock630": {
+  {
+    "id": 616848,
     "popularity": 1363,
     "base": "🕡",
     "category": "Travel"
   },
-  "earth-asia": {
+  {
+    "id": 730519,
     "popularity": 385,
     "base": "🌏",
     "category": "Travel"
   },
-  "clock430": {
+  {
+    "id": 670372,
     "popularity": 1408,
     "base": "🕟",
     "category": "Travel"
   },
-  "blue-car": {
+  {
+    "id": 244331,
     "popularity": 607,
     "base": "🚙",
     "category": "Travel"
   },
-  "building-construction": {
+  {
+    "id": 389231,
     "popularity": 1290,
     "base": "🏗️",
     "category": "Travel"
   },
-  "last-quarter-moon": {
+  {
+    "id": 335000,
     "popularity": 1025,
     "base": "🌗",
     "category": "Travel"
   },
-  "motorway": {
+  {
+    "id": 598124,
     "popularity": 875,
     "base": "🛣️",
     "category": "Travel"
   },
-  "barber": {
+  {
+    "id": 472166,
     "popularity": 825,
     "base": "💈",
     "category": "Travel"
   },
-  "night-with-stars": {
+  {
+    "id": 877895,
     "popularity": 298,
     "base": "🌃",
     "category": "Travel"
   },
-  "railway-car": {
+  {
+    "id": 273069,
     "popularity": 792,
     "base": "🚃",
     "category": "Travel"
   },
-  "clock330": {
+  {
+    "id": 105215,
     "popularity": 1269,
     "base": "🕞",
     "category": "Travel"
   },
-  "first-quarter-moon": {
+  {
+    "id": 255717,
     "popularity": 989,
     "base": "🌓",
     "category": "Travel"
   },
-  "passenger-ship": {
+  {
+    "id": 844430,
     "popularity": 1245,
     "base": "🛳️",
     "category": "Travel"
   },
-  "moon": {
+  {
+    "id": 964998,
     "popularity": 923,
     "base": "🌔",
     "category": "Travel"
   },
-  "oncoming-taxi": {
+  {
+    "id": 448172,
     "popularity": 1121,
     "base": "🚖",
     "category": "Travel"
   },
-  "fountain": {
+  {
+    "id": 440880,
     "popularity": 951,
     "base": "⛲",
     "category": "Travel"
   },
-  "mountain": {
+  {
+    "id": 184282,
     "popularity": 968,
     "base": "⛰️",
     "category": "Travel"
   },
-  "camping": {
+  {
+    "id": 643486,
     "popularity": 831,
     "base": "🏕️",
     "category": "Travel"
   },
-  "taxi": {
+  {
+    "id": 874749,
     "popularity": 944,
     "base": "🚕",
     "category": "Travel"
   },
-  "truck": {
+  {
+    "id": 969751,
     "popularity": 630,
     "base": "🚚",
     "category": "Travel"
   },
-  "clock5": {
+  {
+    "id": 420473,
     "popularity": 1226,
     "base": "🕔",
     "category": "Travel"
   },
-  "clock10": {
+  {
+    "id": 533540,
     "popularity": 1125,
     "base": "🕙",
     "category": "Travel"
   },
-  "train2": {
+  {
+    "id": 605418,
     "popularity": 1088,
     "base": "🚆",
     "category": "Travel"
   },
-  "rotating-light": {
+  {
+    "id": 693942,
     "popularity": 175,
     "base": "🚨",
     "category": "Travel"
   },
-  "clock3": {
+  {
+    "id": 444381,
     "popularity": 930,
     "base": "🕒",
     "category": "Travel"
   },
-  "thunder-cloud-and-rain": {
+  {
+    "id": 490189,
     "popularity": 642,
     "base": "⛈️",
     "category": "Travel"
   },
-  "partly-sunny": {
+  {
+    "id": 669723,
     "popularity": 662,
     "base": "⛅",
     "category": "Travel"
   },
-  "barely-sunny": {
+  {
+    "id": 345945,
     "popularity": 1142,
     "base": "🌥️",
     "category": "Travel"
   },
-  "fire": {
+  {
+    "id": 712603,
     "popularity": 16,
     "base": "🔥",
     "category": "Travel"
   },
-  "articulated-lorry": {
+  {
+    "id": 465119,
     "popularity": 715,
     "base": "🚛",
     "category": "Travel"
   },
-  "minibus": {
+  {
+    "id": 385232,
     "popularity": 915,
     "base": "🚐",
     "category": "Travel"
   },
-  "shinto-shrine": {
+  {
+    "id": 178928,
     "popularity": 1118,
     "base": "⛩️",
     "category": "Travel"
   },
-  "clock6": {
+  {
+    "id": 927753,
     "popularity": 1173,
     "base": "🕕",
     "category": "Travel"
   },
-  "oil-drum": {
+  {
+    "id": 184189,
     "popularity": 1117,
     "base": "🛢️",
     "category": "Travel"
   },
-  "lightning": {
+  {
+    "id": 140815,
     "popularity": 957,
     "base": "🌩️",
     "category": "Travel"
   },
-  "droplet": {
+  {
+    "id": 911765,
     "popularity": 241,
     "base": "💧",
     "category": "Travel"
   },
-  "japanese-castle": {
+  {
+    "id": 335684,
     "popularity": 1053,
     "base": "🏯",
     "category": "Travel"
   },
-  "hospital": {
+  {
+    "id": 777784,
     "popularity": 684,
     "base": "🏥",
     "category": "Travel"
   },
-  "house-with-garden": {
+  {
+    "id": 958722,
     "popularity": 220,
     "base": "🏡",
     "category": "Travel"
   },
-  "mount-fuji": {
+  {
+    "id": 821878,
     "popularity": 866,
     "base": "🗻",
     "category": "Travel"
   },
-  "snow-capped-mountain": {
+  {
+    "id": 734402,
     "popularity": 731,
     "base": "🏔️",
     "category": "Travel"
   },
-  "oncoming-police-car": {
+  {
+    "id": 610261,
     "popularity": 808,
     "base": "🚔",
     "category": "Travel"
   },
-  "globe-with-meridians": {
+  {
+    "id": 541953,
     "popularity": 532,
     "base": "🌐",
     "category": "Travel"
   },
-  "suspension-railway": {
+  {
+    "id": 331729,
     "popularity": 1313,
     "base": "🚟",
     "category": "Travel"
   },
-  "flying-saucer": {
+  {
+    "id": 583060,
     "popularity": 837,
     "base": "🛸",
     "category": "Travel"
   },
-  "speedboat": {
+  {
+    "id": 213547,
     "popularity": 1073,
     "base": "🚤",
     "category": "Travel"
   },
-  "bellhop-bell": {
+  {
+    "id": 365713,
     "popularity": 1286,
     "base": "🛎️",
     "category": "Travel"
   },
-  "construction": {
+  {
+    "id": 232618,
     "popularity": 853,
     "base": "🚧",
     "category": "Travel"
   },
-  "police-car": {
+  {
+    "id": 730022,
     "popularity": 791,
     "base": "🚓",
     "category": "Travel"
   },
-  "steam-locomotive": {
+  {
+    "id": 742272,
     "popularity": 656,
     "base": "🚂",
     "category": "Travel"
   },
-  "clock1130": {
+  {
+    "id": 221063,
     "popularity": 1370,
     "base": "🕦",
     "category": "Travel"
   },
-  "house": {
+  {
+    "id": 133242,
     "popularity": 209,
     "base": "🏠",
     "category": "Travel"
   },
-  "metro": {
+  {
+    "id": 335035,
     "popularity": 1199,
     "base": "🚇",
     "category": "Travel"
   },
-  "comet": {
+  {
+    "id": 818504,
     "popularity": 534,
     "base": "☄️",
     "category": "Travel"
   },
-  "post-office": {
+  {
+    "id": 493648,
     "popularity": 1276,
     "base": "🏣",
     "category": "Travel"
   },
-  "scooter": {
+  {
+    "id": 587886,
     "popularity": 879,
     "base": "🛴",
     "category": "Travel"
   },
-  "school": {
+  {
+    "id": 934664,
     "popularity": 655,
     "base": "🏫",
     "category": "Travel"
   },
-  "bullettrain-side": {
+  {
+    "id": 960628,
     "popularity": 1106,
     "base": "🚄",
     "category": "Travel"
   },
-  "office": {
+  {
+    "id": 884560,
     "popularity": 833,
     "base": "🏢",
     "category": "Travel"
   },
-  "stopwatch": {
+  {
+    "id": 281434,
     "popularity": 1050,
     "base": "⏱️",
     "category": "Travel"
   },
-  "star": {
+  {
+    "id": 953870,
     "popularity": 127,
     "base": "⭐",
     "category": "Travel"
   },
-  "last-quarter-moon-with-face": {
+  {
+    "id": 740308,
     "popularity": 458,
     "base": "🌜",
     "category": "Travel"
   },
-  "clock8": {
+  {
+    "id": 798685,
     "popularity": 1197,
     "base": "🕗",
     "category": "Travel"
   },
-  "bricks": {
+  {
+    "id": 861988,
     "popularity": 787,
     "base": "🧱",
     "category": "Travel"
   },
-  "carousel-horse": {
+  {
+    "id": 742781,
     "popularity": 823,
     "base": "🎠",
     "category": "Travel"
   },
-  "star2": {
+  {
+    "id": 316928,
     "popularity": 104,
     "base": "🌟",
     "category": "Travel"
   },
-  "ringed-planet": {
+  {
+    "id": 559170,
     "popularity": 9999,
     "base": "🪐",
     "category": "Travel"
   },
-  "house-buildings": {
+  {
+    "id": 893960,
     "popularity": 436,
     "base": "🏘️",
     "category": "Travel"
   },
-  "classical-building": {
+  {
+    "id": 574754,
     "popularity": 1312,
     "base": "🏛️",
     "category": "Travel"
   },
-  "snowman-without-snow": {
+  {
+    "id": 241326,
     "popularity": 658,
     "base": "⛄",
     "category": "Travel"
   },
-  "snowman": {
+  {
+    "id": 760311,
     "popularity": 659,
     "base": "☃️",
     "category": "Travel"
   },
-  "hindu-temple": {
+  {
+    "id": 957684,
     "popularity": 9999,
     "base": "🛕",
     "category": "Travel"
   },
-  "snowflake": {
+  {
+    "id": 760695,
     "popularity": 232,
     "base": "❄️",
     "category": "Travel"
   },
-  "closed-umbrella": {
+  {
+    "id": 793061,
     "popularity": 1027,
     "base": "🌂",
     "category": "Travel"
   },
-  "rain-cloud": {
+  {
+    "id": 367460,
     "popularity": 287,
     "base": "🌧️",
     "category": "Travel"
   },
-  "mostly-sunny": {
+  {
+    "id": 198456,
     "popularity": 886,
     "base": "🌤️",
     "category": "Travel"
   },
-  "full-moon-with-face": {
+  {
+    "id": 985880,
     "popularity": 252,
     "base": "🌝",
     "category": "Travel"
   },
-  "sunny": {
+  {
+    "id": 189417,
     "popularity": 86,
     "base": "☀️",
     "category": "Travel"
   },
-  "thermometer": {
+  {
+    "id": 575934,
     "popularity": 682,
     "base": "🌡️",
     "category": "Travel"
   },
-  "first-quarter-moon-with-face": {
+  {
+    "id": 518066,
     "popularity": 449,
     "base": "🌛",
     "category": "Travel"
   },
-  "clock930": {
+  {
+    "id": 450482,
     "popularity": 1388,
     "base": "🕤",
     "category": "Travel"
   },
-  "clock9": {
+  {
+    "id": 261359,
     "popularity": 1137,
     "base": "🕘",
     "category": "Travel"
   },
-  "monorail": {
+  {
+    "id": 596561,
     "popularity": 1301,
     "base": "🚝",
     "category": "Travel"
   },
-  "clock7": {
+  {
+    "id": 152585,
     "popularity": 1188,
     "base": "🕖",
     "category": "Travel"
   },
-  "desert": {
+  {
+    "id": 579779,
     "popularity": 842,
     "base": "🏜️",
     "category": "Travel"
   },
-  "clock530": {
+  {
+    "id": 848708,
     "popularity": 1402,
     "base": "🕠",
     "category": "Travel"
   },
-  "clock4": {
+  {
+    "id": 928173,
     "popularity": 1120,
     "base": "🕓",
     "category": "Travel"
   },
-  "clock230": {
+  {
+    "id": 574726,
     "popularity": 1156,
     "base": "🕝",
     "category": "Travel"
   },
-  "clock2": {
+  {
+    "id": 392775,
     "popularity": 1056,
     "base": "🕑",
     "category": "Travel"
   },
-  "clock12": {
+  {
+    "id": 508384,
     "popularity": 712,
     "base": "🕛",
     "category": "Travel"
   },
-  "mantelpiece-clock": {
+  {
+    "id": 817133,
     "popularity": 1315,
     "base": "🕰️",
     "category": "Travel"
   },
-  "seat": {
+  {
+    "id": 221329,
     "popularity": 1061,
     "base": "💺",
     "category": "Travel"
   },
-  "motor-boat": {
+  {
+    "id": 269868,
     "popularity": 1160,
     "base": "🛥️",
     "category": "Travel"
   },
-  "clock730": {
+  {
+    "id": 945263,
     "popularity": 1401,
     "base": "🕢",
     "category": "Travel"
   },
-  "tornado": {
+  {
+    "id": 220669,
     "popularity": 618,
     "base": "🌪️",
     "category": "Travel"
   },
-  "vertical-traffic-light": {
+  {
+    "id": 914172,
     "popularity": 861,
     "base": "🚦",
     "category": "Travel"
   },
-  "partly-sunny-rain": {
+  {
+    "id": 468068,
     "popularity": 1036,
     "base": "🌦️",
     "category": "Travel"
   },
-  "motorized-wheelchair": {
+  {
+    "id": 739143,
     "popularity": 9999,
     "base": "🦼",
     "category": "Travel"
   },
-  "trolleybus": {
+  {
+    "id": 759201,
     "popularity": 1220,
     "base": "🚎",
     "category": "Travel"
   },
-  "train": {
+  {
+    "id": 781385,
     "popularity": 1192,
     "base": "🚋",
     "category": "Travel"
   },
-  "tram": {
+  {
+    "id": 789122,
     "popularity": 1283,
     "base": "🚊",
     "category": "Travel"
   },
-  "mosque": {
+  {
+    "id": 530078,
     "popularity": 777,
     "base": "🕌",
     "category": "Travel"
   },
-  "tokyo-tower": {
+  {
+    "id": 470874,
     "popularity": 926,
     "base": "🗼",
     "category": "Travel"
   },
-  "earth-africa": {
+  {
+    "id": 701834,
     "popularity": 336,
     "base": "🌍",
     "category": "Travel"
   },
-  "sunrise": {
+  {
+    "id": 434648,
     "popularity": 305,
     "base": "🌅",
     "category": "Travel"
   },
-  "church": {
+  {
+    "id": 741379,
     "popularity": 784,
     "base": "⛪",
     "category": "Travel"
   },
-  "crescent-moon": {
+  {
+    "id": 817596,
     "popularity": 147,
     "base": "🌙",
     "category": "Travel"
   },
-  "japan": {
+  {
+    "id": 904880,
     "popularity": 1135,
     "base": "🗾",
     "category": "Travel"
   },
-  "derelict-house-building": {
+  {
+    "id": 477354,
     "popularity": 1206,
     "base": "🏚️",
     "category": "Travel"
   },
-  "luggage": {
+  {
+    "id": 551967,
     "popularity": 969,
     "base": "🧳",
     "category": "Travel"
   },
-  "circus-tent": {
+  {
+    "id": 782230,
     "popularity": 752,
     "base": "🎪",
     "category": "Travel"
   },
-  "cyclone": {
+  {
+    "id": 749822,
     "popularity": 430,
     "base": "🌀",
     "category": "Travel"
   },
-  "performing-arts": {
+  {
+    "id": 712874,
     "popularity": 551,
     "base": "🎭",
     "category": "Activities"
   },
-  "admission-tickets": {
+  {
+    "id": 524033,
     "popularity": 877,
     "base": "🎟️",
     "category": "Activities"
   },
-  "bowling": {
+  {
+    "id": 386679,
     "popularity": 931,
     "base": "🎳",
     "category": "Activities"
   },
-  "yarn": {
+  {
+    "id": 343736,
     "popularity": 970,
     "base": "🧶",
     "category": "Activities"
   },
-  "rice-scene": {
+  {
+    "id": 809926,
     "popularity": 1071,
     "base": "🎑",
     "category": "Activities"
   },
-  "field-hockey-stick-and-ball": {
+  {
+    "id": 142584,
     "popularity": 1174,
     "base": "🏑",
     "category": "Activities"
   },
-  "medal": {
+  {
+    "id": 704102,
     "popularity": 1052,
     "base": "🎖️",
     "category": "Activities"
   },
-  "tada": {
+  {
+    "id": 148227,
     "popularity": 11,
     "base": "🎉",
     "category": "Activities"
   },
-  "thread": {
+  {
+    "id": 811027,
     "popularity": 937,
     "base": "🧵",
     "category": "Activities"
   },
-  "curling-stone": {
+  {
+    "id": 768183,
     "popularity": 1200,
     "base": "🥌",
     "category": "Activities"
   },
-  "martial-arts-uniform": {
+  {
+    "id": 330376,
     "popularity": 779,
     "base": "🥋",
     "category": "Activities"
   },
-  "softball": {
+  {
+    "id": 654176,
     "popularity": 613,
     "base": "🥎",
     "category": "Activities"
   },
-  "badminton-racquet-and-shuttlecock": {
+  {
+    "id": 891097,
     "popularity": 1098,
     "base": "🏸",
     "category": "Activities"
   },
-  "confetti-ball": {
+  {
+    "id": 657911,
     "popularity": 82,
     "base": "🎊",
     "category": "Activities"
   },
-  "trophy": {
+  {
+    "id": 954092,
     "popularity": 190,
     "base": "🏆",
     "category": "Activities"
   },
-  "black-joker": {
+  {
+    "id": 616802,
     "popularity": 736,
     "base": "🃏",
     "category": "Activities"
   },
-  "diving-mask": {
+  {
+    "id": 922100,
     "popularity": 9999,
     "base": "🤿",
     "category": "Activities"
   },
-  "boxing-glove": {
+  {
+    "id": 990346,
     "popularity": 453,
     "base": "🥊",
     "category": "Activities"
   },
-  "8ball": {
+  {
+    "id": 803327,
     "popularity": 616,
     "base": "🎱",
     "category": "Activities"
   },
-  "wind-chime": {
+  {
+    "id": 514365,
     "popularity": 921,
     "base": "🎐",
     "category": "Activities"
   },
-  "jack-o-lantern": {
+  {
+    "id": 308022,
     "popularity": 475,
     "base": "🎃",
     "category": "Activities"
   },
-  "third-place-medal": {
+  {
+    "id": 403599,
     "popularity": 674,
     "base": "🥉",
     "category": "Activities"
   },
-  "tennis": {
+  {
+    "id": 762353,
     "popularity": 722,
     "base": "🎾",
     "category": "Activities"
   },
-  "dolls": {
+  {
+    "id": 952559,
     "popularity": 902,
     "base": "🎎",
     "category": "Activities"
   },
-  "dart": {
+  {
+    "id": 360799,
     "popularity": 201,
     "base": "🎯",
     "category": "Activities"
   },
-  "cricket-bat-and-ball": {
+  {
+    "id": 819469,
     "popularity": 919,
     "base": "🏏",
     "category": "Activities"
   },
-  "bamboo": {
+  {
+    "id": 754779,
     "popularity": 649,
     "base": "🎍",
     "category": "Activities"
   },
-  "basketball": {
+  {
+    "id": 116938,
     "popularity": 344,
     "base": "🏀",
     "category": "Activities"
   },
-  "fishing-pole-and-fish": {
+  {
+    "id": 276830,
     "popularity": 520,
     "base": "🎣",
     "category": "Activities"
   },
-  "rugby-football": {
+  {
+    "id": 882969,
     "popularity": 873,
     "base": "🏉",
     "category": "Activities"
   },
-  "joystick": {
+  {
+    "id": 453810,
     "popularity": 1244,
     "base": "🕹️",
     "category": "Activities"
   },
-  "ribbon": {
+  {
+    "id": 603837,
     "popularity": 249,
     "base": "🎀",
     "category": "Activities"
   },
-  "fireworks": {
+  {
+    "id": 605437,
     "popularity": 404,
     "base": "🎆",
     "category": "Activities"
   },
-  "yo-yo": {
+  {
+    "id": 123509,
     "popularity": 9999,
     "base": "🪀",
     "category": "Activities"
   },
-  "slot-machine": {
+  {
+    "id": 572160,
     "popularity": 809,
     "base": "🎰",
     "category": "Activities"
   },
-  "kite": {
+  {
+    "id": 647772,
     "popularity": 9999,
     "base": "🪁",
     "category": "Activities"
   },
-  "sparkler": {
+  {
+    "id": 883235,
     "popularity": 408,
     "base": "🎇",
     "category": "Activities"
   },
-  "baseball": {
+  {
+    "id": 208911,
     "popularity": 349,
     "base": "⚾",
     "category": "Activities"
   },
-  "teddy-bear": {
+  {
+    "id": 896774,
     "popularity": 327,
     "base": "🧸",
     "category": "Activities"
   },
-  "football": {
+  {
+    "id": 367443,
     "popularity": 530,
     "base": "🏈",
     "category": "Activities"
   },
-  "gun": {
+  {
+    "id": 177696,
     "popularity": 253,
     "base": "🔫",
     "category": "Activities"
   },
-  "running-shirt-with-sash": {
+  {
+    "id": 549110,
     "popularity": 994,
     "base": "🎽",
     "category": "Activities"
   },
-  "soccer": {
+  {
+    "id": 560258,
     "popularity": 235,
     "base": "⚽",
     "category": "Activities"
   },
-  "sled": {
+  {
+    "id": 859010,
     "popularity": 1379,
     "base": "🛷",
     "category": "Activities"
   },
-  "ice-skate": {
+  {
+    "id": 636762,
     "popularity": 1186,
     "base": "⛸️",
     "category": "Activities"
   },
-  "game-die": {
+  {
+    "id": 134026,
     "popularity": 633,
     "base": "🎲",
     "category": "Activities"
   },
-  "flower-playing-cards": {
+  {
+    "id": 537419,
     "popularity": 998,
     "base": "🎴",
     "category": "Activities"
   },
-  "table-tennis-paddle-and-ball": {
+  {
+    "id": 804835,
     "popularity": 1011,
     "base": "🏓",
     "category": "Activities"
   },
-  "frame-with-picture": {
+  {
+    "id": 337760,
     "popularity": 709,
     "base": "🖼️",
     "category": "Activities"
   },
-  "art": {
+  {
+    "id": 460780,
     "popularity": 405,
     "base": "🎨",
     "category": "Activities"
   },
-  "firecracker": {
+  {
+    "id": 351784,
     "popularity": 564,
     "base": "🧨",
     "category": "Activities"
   },
-  "video-game": {
+  {
+    "id": 701217,
     "popularity": 382,
     "base": "🎮",
     "category": "Activities"
   },
-  "diamonds": {
+  {
+    "id": 449251,
     "popularity": 513,
     "base": "♦️",
     "category": "Activities"
   },
-  "jigsaw": {
+  {
+    "id": 224076,
     "popularity": 862,
     "base": "🧩",
     "category": "Activities"
   },
-  "reminder-ribbon": {
+  {
+    "id": 785376,
     "popularity": 762,
     "base": "🎗️",
     "category": "Activities"
   },
-  "first-place-medal": {
+  {
+    "id": 795957,
     "popularity": 251,
     "base": "🥇",
     "category": "Activities"
   },
-  "red-envelope": {
+  {
+    "id": 774726,
     "popularity": 1043,
     "base": "🧧",
     "category": "Activities"
   },
-  "ticket": {
+  {
+    "id": 978576,
     "popularity": 782,
     "base": "🎫",
     "category": "Activities"
   },
-  "sports-medal": {
+  {
+    "id": 416110,
     "popularity": 399,
     "base": "🏅",
     "category": "Activities"
   },
-  "christmas-tree": {
+  {
+    "id": 468652,
     "popularity": 433,
     "base": "🎄",
     "category": "Activities"
   },
-  "flags": {
+  {
+    "id": 509936,
     "popularity": 1079,
     "base": "🎏",
     "category": "Activities"
   },
-  "clubs": {
+  {
+    "id": 255635,
     "popularity": 681,
     "base": "♣️",
     "category": "Activities"
   },
-  "second-place-medal": {
+  {
+    "id": 386575,
     "popularity": 629,
     "base": "🥈",
     "category": "Activities"
   },
-  "tanabata-tree": {
+  {
+    "id": 658148,
     "popularity": 665,
     "base": "🎋",
     "category": "Activities"
   },
-  "flying-disc": {
+  {
+    "id": 220152,
     "popularity": 1179,
     "base": "🥏",
     "category": "Activities"
   },
-  "chess-pawn": {
+  {
+    "id": 203791,
     "popularity": 1131,
     "base": "♟️",
     "category": "Activities"
   },
-  "hearts": {
+  {
+    "id": 114499,
     "popularity": 19,
     "base": "♥️",
     "category": "Activities"
   },
-  "crystal-ball": {
+  {
+    "id": 732914,
     "popularity": 446,
     "base": "🔮",
     "category": "Activities"
   },
-  "ski": {
+  {
+    "id": 898649,
     "popularity": 1046,
     "base": "🎿",
     "category": "Activities"
   },
-  "golf": {
+  {
+    "id": 523313,
     "popularity": 481,
     "base": "⛳",
     "category": "Activities"
   },
-  "goal-net": {
+  {
+    "id": 836849,
     "popularity": 975,
     "base": "🥅",
     "category": "Activities"
   },
-  "ice-hockey-stick-and-puck": {
+  {
+    "id": 310213,
     "popularity": 730,
     "base": "🏒",
     "category": "Activities"
   },
-  "volleyball": {
+  {
+    "id": 996814,
     "popularity": 724,
     "base": "🏐",
     "category": "Activities"
   },
-  "balloon": {
+  {
+    "id": 288974,
     "popularity": 48,
     "base": "🎈",
     "category": "Activities"
   },
-  "gift": {
+  {
+    "id": 587801,
     "popularity": 91,
     "base": "🎁",
     "category": "Activities"
   },
-  "sparkles": {
+  {
+    "id": 699463,
     "popularity": 36,
     "base": "✨",
     "category": "Activities"
   },
-  "lacrosse": {
+  {
+    "id": 561632,
     "popularity": 1151,
     "base": "🥍",
     "category": "Activities"
   },
-  "mahjong": {
+  {
+    "id": 984845,
     "popularity": 1035,
     "base": "🀄",
     "category": "Activities"
   },
-  "spades": {
+  {
+    "id": 634608,
     "popularity": 574,
     "base": "♠️",
     "category": "Activities"
   },
-  "safety-pin": {
+  {
+    "id": 121215,
     "popularity": 1214,
     "base": "🧷",
     "category": "Objects"
   },
-  "bookmark-tabs": {
+  {
+    "id": 169484,
     "popularity": 1123,
     "base": "📑",
     "category": "Objects"
   },
-  "ballot-box-with-ballot": {
+  {
+    "id": 185511,
     "popularity": 962,
     "base": "🗳️",
     "category": "Objects"
   },
-  "lock-with-ink-pen": {
+  {
+    "id": 508588,
     "popularity": 1212,
     "base": "🔏",
     "category": "Objects"
   },
-  "bow-and-arrow": {
+  {
+    "id": 828201,
     "popularity": 594,
     "base": "🏹",
     "category": "Objects"
   },
-  "scissors": {
+  {
+    "id": 767210,
     "popularity": 556,
     "base": "✂️",
     "category": "Objects"
   },
-  "lab-coat": {
+  {
+    "id": 506521,
     "popularity": 1168,
     "base": "🥼",
     "category": "Objects"
   },
-  "lower-left-ballpoint-pen": {
+  {
+    "id": 197691,
     "popularity": 1099,
     "base": "🖊️",
     "category": "Objects"
   },
-  "couch-and-lamp": {
+  {
+    "id": 564145,
     "popularity": 982,
     "base": "🛋️",
     "category": "Objects"
   },
-  "necktie": {
+  {
+    "id": 853446,
     "popularity": 753,
     "base": "👔",
     "category": "Objects"
   },
-  "notes": {
+  {
+    "id": 600193,
     "popularity": 80,
     "base": "🎶",
     "category": "Objects"
   },
-  "electric-plug": {
+  {
+    "id": 605906,
     "popularity": 834,
     "base": "🔌",
     "category": "Objects"
   },
-  "sari": {
+  {
+    "id": 474311,
     "popularity": 9999,
     "base": "🥻",
     "category": "Objects"
   },
-  "three-button-mouse": {
+  {
+    "id": 532118,
     "popularity": 1308,
     "base": "🖱️",
     "category": "Objects"
   },
-  "stethoscope": {
+  {
+    "id": 763103,
     "popularity": 9999,
     "base": "🩺",
     "category": "Objects"
   },
-  "iphone": {
+  {
+    "id": 442162,
     "popularity": 294,
     "base": "📱",
     "category": "Objects"
   },
-  "sandal": {
+  {
+    "id": 893724,
     "popularity": 1140,
     "base": "👡",
     "category": "Objects"
   },
-  "gear": {
+  {
+    "id": 902449,
     "popularity": 1014,
     "base": "⚙️",
     "category": "Objects"
   },
-  "books": {
+  {
+    "id": 861852,
     "popularity": 313,
     "base": "📚",
     "category": "Objects"
   },
-  "roll-of-paper": {
+  {
+    "id": 743829,
     "popularity": 990,
     "base": "🧻",
     "category": "Objects"
   },
-  "jeans": {
+  {
+    "id": 940445,
     "popularity": 645,
     "base": "👖",
     "category": "Objects"
   },
-  "inbox-tray": {
+  {
+    "id": 863693,
     "popularity": 818,
     "base": "📥",
     "category": "Objects"
   },
-  "black-nib": {
+  {
+    "id": 825873,
     "popularity": 1003,
     "base": "✒️",
     "category": "Objects"
   },
-  "newspaper": {
+  {
+    "id": 386135,
     "popularity": 687,
     "base": "📰",
     "category": "Objects"
   },
-  "mute": {
+  {
+    "id": 312310,
     "popularity": 1097,
     "base": "🔇",
     "category": "Objects"
   },
-  "page-facing-up": {
+  {
+    "id": 153951,
     "popularity": 612,
     "base": "📄",
     "category": "Objects"
   },
-  "purse": {
+  {
+    "id": 106264,
     "popularity": 802,
     "base": "👛",
     "category": "Objects"
   },
-  "hiking-boot": {
+  {
+    "id": 197670,
     "popularity": 804,
     "base": "🥾",
     "category": "Objects"
   },
-  "spiral-calendar-pad": {
+  {
+    "id": 440300,
     "popularity": 852,
     "base": "🗓️",
     "category": "Objects"
   },
-  "chart-with-upwards-trend": {
+  {
+    "id": 899459,
     "popularity": 426,
     "base": "📈",
     "category": "Objects"
   },
-  "postal-horn": {
+  {
+    "id": 538647,
     "popularity": 986,
     "base": "📯",
     "category": "Objects"
   },
-  "womans-clothes": {
+  {
+    "id": 762262,
     "popularity": 955,
     "base": "👚",
     "category": "Objects"
   },
-  "bulb": {
+  {
+    "id": 849072,
     "popularity": 264,
     "base": "💡",
     "category": "Objects"
   },
-  "dna": {
+  {
+    "id": 604833,
     "popularity": 531,
     "base": "🧬",
     "category": "Objects"
   },
-  "incoming-envelope": {
+  {
+    "id": 546386,
     "popularity": 783,
     "base": "📨",
     "category": "Objects"
   },
-  "helmet-with-white-cross": {
+  {
+    "id": 887949,
     "popularity": 1091,
     "base": "⛑️",
     "category": "Objects"
   },
-  "camera-with-flash": {
+  {
+    "id": 414508,
     "popularity": 210,
     "base": "📸",
     "category": "Objects"
   },
-  "linked-paperclips": {
+  {
+    "id": 305468,
     "popularity": 1028,
     "base": "🖇️",
     "category": "Objects"
   },
-  "keyboard": {
+  {
+    "id": 460668,
     "popularity": 1207,
     "base": "⌨️",
     "category": "Objects"
   },
-  "studio-microphone": {
+  {
+    "id": 777421,
     "popularity": 611,
     "base": "🎙️",
     "category": "Objects"
   },
-  "book": {
+  {
+    "id": 565022,
     "popularity": 415,
     "base": "📖",
     "category": "Objects"
   },
-  "hammer": {
+  {
+    "id": 233736,
     "popularity": 608,
     "base": "🔨",
     "category": "Objects"
   },
-  "spiral-note-pad": {
+  {
+    "id": 489344,
     "popularity": 1344,
     "base": "🗒️",
     "category": "Objects"
   },
-  "socks": {
+  {
+    "id": 565285,
     "popularity": 881,
     "base": "🧦",
     "category": "Objects"
   },
-  "shirt": {
+  {
+    "id": 986029,
     "popularity": 651,
     "base": "👕",
     "category": "Objects"
   },
-  "open-file-folder": {
+  {
+    "id": 245754,
     "popularity": 1198,
     "base": "📂",
     "category": "Objects"
   },
-  "radio": {
+  {
+    "id": 579897,
     "popularity": 671,
     "base": "📻",
     "category": "Objects"
   },
-  "paperclip": {
+  {
+    "id": 510209,
     "popularity": 756,
     "base": "📎",
     "category": "Objects"
   },
-  "mag-right": {
+  {
+    "id": 994872,
     "popularity": 623,
     "base": "🔎",
     "category": "Objects"
   },
-  "trumpet": {
+  {
+    "id": 887881,
     "popularity": 776,
     "base": "🎺",
     "category": "Objects"
   },
-  "mans-shoe": {
+  {
+    "id": 915868,
     "popularity": 840,
     "base": "👞",
     "category": "Objects"
   },
-  "ballet-shoes": {
+  {
+    "id": 261901,
     "popularity": 9999,
     "base": "🩰",
     "category": "Objects"
   },
-  "speaker": {
+  {
+    "id": 132766,
     "popularity": 1063,
     "base": "🔈",
     "category": "Objects"
   },
-  "gloves": {
+  {
+    "id": 717270,
     "popularity": 807,
     "base": "🧤",
     "category": "Objects"
   },
-  "toilet": {
+  {
+    "id": 667216,
     "popularity": 652,
     "base": "🚽",
     "category": "Objects"
   },
-  "mailbox-closed": {
+  {
+    "id": 125584,
     "popularity": 1329,
     "base": "📪",
     "category": "Objects"
   },
-  "womans-flat-shoe": {
+  {
+    "id": 693960,
     "popularity": 1255,
     "base": "🥿",
     "category": "Objects"
   },
-  "gem": {
+  {
+    "id": 891073,
     "popularity": 182,
     "base": "💎",
     "category": "Objects"
   },
-  "hammer-and-pick": {
+  {
+    "id": 238615,
     "popularity": 918,
     "base": "⚒️",
     "category": "Objects"
   },
-  "banjo": {
+  {
+    "id": 956151,
     "popularity": 9999,
     "base": "🪕",
     "category": "Objects"
   },
-  "musical-score": {
+  {
+    "id": 149665,
     "popularity": 273,
     "base": "🎼",
     "category": "Objects"
   },
-  "chains": {
+  {
+    "id": 687581,
     "popularity": 843,
     "base": "⛓️",
     "category": "Objects"
   },
-  "rolled-up-newspaper": {
+  {
+    "id": 409398,
     "popularity": 909,
     "base": "🗞️",
     "category": "Objects"
   },
-  "telephone-receiver": {
+  {
+    "id": 615743,
     "popularity": 370,
     "base": "📞",
     "category": "Objects"
   },
-  "level-slider": {
+  {
+    "id": 362140,
     "popularity": 1075,
     "base": "🎚️",
     "category": "Objects"
   },
-  "probing-cane": {
+  {
+    "id": 468046,
     "popularity": 9999,
     "base": "🦯",
     "category": "Objects"
   },
-  "wastebasket": {
+  {
+    "id": 476665,
     "popularity": 445,
     "base": "🗑️",
     "category": "Objects"
   },
-  "battery": {
+  {
+    "id": 912203,
     "popularity": 841,
     "base": "🔋",
     "category": "Objects"
   },
-  "scarf": {
+  {
+    "id": 588011,
     "popularity": 995,
     "base": "🧣",
     "category": "Objects"
   },
-  "candle": {
+  {
+    "id": 377147,
     "popularity": 441,
     "base": "🕯️",
     "category": "Objects"
   },
-  "abacus": {
+  {
+    "id": 514440,
     "popularity": 1163,
     "base": "🧮",
     "category": "Objects"
   },
-  "postbox": {
+  {
+    "id": 120129,
     "popularity": 540,
     "base": "📮",
     "category": "Objects"
   },
-  "musical-note": {
+  {
+    "id": 472161,
     "popularity": 162,
     "base": "🎵",
     "category": "Objects"
   },
-  "shopping-trolley": {
+  {
+    "id": 383706,
     "popularity": 196,
     "base": "🛒",
     "category": "Objects"
   },
-  "file-cabinet": {
+  {
+    "id": 253037,
     "popularity": 1356,
     "base": "🗄️",
     "category": "Objects"
   },
-  "loudspeaker": {
+  {
+    "id": 148443,
     "popularity": 183,
     "base": "📢",
     "category": "Objects"
   },
-  "blue-book": {
+  {
+    "id": 849325,
     "popularity": 880,
     "base": "📘",
     "category": "Objects"
   },
-  "key": {
+  {
+    "id": 399383,
     "popularity": 558,
     "base": "🔑",
     "category": "Objects"
   },
-  "high-heel": {
+  {
+    "id": 432267,
     "popularity": 450,
     "base": "👠",
     "category": "Objects"
   },
-  "handbag": {
+  {
+    "id": 177980,
     "popularity": 849,
     "base": "👜",
     "category": "Objects"
   },
-  "card-file-box": {
+  {
+    "id": 136236,
     "popularity": 1394,
     "base": "🗃️",
     "category": "Objects"
   },
-  "memo": {
+  {
+    "id": 648592,
     "popularity": 330,
     "base": "📝",
     "category": "Objects"
   },
-  "briefcase": {
+  {
+    "id": 243271,
     "popularity": 878,
     "base": "💼",
     "category": "Objects"
   },
-  "pouch": {
+  {
+    "id": 144079,
     "popularity": 1277,
     "base": "👝",
     "category": "Objects"
   },
-  "bikini": {
+  {
+    "id": 412698,
     "popularity": 462,
     "base": "👙",
     "category": "Objects"
   },
-  "unlock": {
+  {
+    "id": 120502,
     "popularity": 888,
     "base": "🔓",
     "category": "Objects"
   },
-  "control-knobs": {
+  {
+    "id": 308227,
     "popularity": 1219,
     "base": "🎛️",
     "category": "Objects"
   },
-  "microscope": {
+  {
+    "id": 723264,
     "popularity": 1129,
     "base": "🔬",
     "category": "Objects"
   },
-  "alembic": {
+  {
+    "id": 300665,
     "popularity": 1294,
     "base": "⚗️",
     "category": "Objects"
   },
-  "hammer-and-wrench": {
+  {
+    "id": 453747,
     "popularity": 1165,
     "base": "🛠️",
     "category": "Objects"
   },
-  "pound": {
+  {
+    "id": 711967,
     "popularity": 1017,
     "base": "💷",
     "category": "Objects"
   },
-  "computer": {
+  {
+    "id": 819326,
     "popularity": 423,
     "base": "💻",
     "category": "Objects"
   },
-  "dress": {
+  {
+    "id": 741297,
     "popularity": 391,
     "base": "👗",
     "category": "Objects"
   },
-  "bell": {
+  {
+    "id": 135593,
     "popularity": 304,
     "base": "🔔",
     "category": "Objects"
   },
-  "page-with-curl": {
+  {
+    "id": 681669,
     "popularity": 1019,
     "base": "📃",
     "category": "Objects"
   },
-  "bookmark": {
+  {
+    "id": 274046,
     "popularity": 826,
     "base": "🔖",
     "category": "Objects"
   },
-  "mailbox": {
+  {
+    "id": 163740,
     "popularity": 1187,
     "base": "📫",
     "category": "Objects"
   },
-  "womans-hat": {
+  {
+    "id": 977492,
     "popularity": 744,
     "base": "👒",
     "category": "Objects"
   },
-  "magnet": {
+  {
+    "id": 428652,
     "popularity": 1015,
     "base": "🧲",
     "category": "Objects"
   },
-  "axe": {
+  {
+    "id": 701592,
     "popularity": 9999,
     "base": "🪓",
     "category": "Objects"
   },
-  "drop-of-blood": {
+  {
+    "id": 219868,
     "popularity": 9999,
     "base": "🩸",
     "category": "Objects"
   },
-  "razor": {
+  {
+    "id": 152396,
     "popularity": 9999,
     "base": "🪒",
     "category": "Objects"
   },
-  "petri-dish": {
+  {
+    "id": 942057,
     "popularity": 1158,
     "base": "🧫",
     "category": "Objects"
   },
-  "ledger": {
+  {
+    "id": 188602,
     "popularity": 1040,
     "base": "📒",
     "category": "Objects"
   },
-  "adhesive-bandage": {
+  {
+    "id": 821246,
     "popularity": 9999,
     "base": "🩹",
     "category": "Objects"
   },
-  "file-folder": {
+  {
+    "id": 532476,
     "popularity": 1141,
     "base": "📁",
     "category": "Objects"
   },
-  "lock": {
+  {
+    "id": 225548,
     "popularity": 614,
     "base": "🔒",
     "category": "Objects"
   },
-  "loud-sound": {
+  {
+    "id": 648925,
     "popularity": 321,
     "base": "🔊",
     "category": "Objects"
   },
-  "pager": {
+  {
+    "id": 113540,
     "popularity": 1249,
     "base": "📟",
     "category": "Objects"
   },
-  "satellite-antenna": {
+  {
+    "id": 505043,
     "popularity": 718,
     "base": "📡",
     "category": "Objects"
   },
-  "door": {
+  {
+    "id": 639270,
     "popularity": 678,
     "base": "🚪",
     "category": "Objects"
   },
-  "boot": {
+  {
+    "id": 141418,
     "popularity": 974,
     "base": "👢",
     "category": "Objects"
   },
-  "closed-book": {
+  {
+    "id": 637193,
     "popularity": 739,
     "base": "📕",
     "category": "Objects"
   },
-  "shopping-bags": {
+  {
+    "id": 539405,
     "popularity": 646,
     "base": "🛍️",
     "category": "Objects"
   },
-  "film-frames": {
+  {
+    "id": 419568,
     "popularity": 1034,
     "base": "🎞️",
     "category": "Objects"
   },
-  "lower-left-crayon": {
+  {
+    "id": 563432,
     "popularity": 1084,
     "base": "🖍️",
     "category": "Objects"
   },
-  "trackball": {
+  {
+    "id": 823646,
     "popularity": 1385,
     "base": "🖲️",
     "category": "Objects"
   },
-  "crown": {
+  {
+    "id": 132872,
     "popularity": 90,
     "base": "👑",
     "category": "Objects"
   },
-  "nazar-amulet": {
+  {
+    "id": 536235,
     "popularity": 343,
     "base": "🧿",
     "category": "Objects"
   },
-  "funeral-urn": {
+  {
+    "id": 347676,
     "popularity": 1228,
     "base": "⚱️",
     "category": "Objects"
   },
-  "fire-extinguisher": {
+  {
+    "id": 283001,
     "popularity": 1210,
     "base": "🧯",
     "category": "Objects"
   },
-  "sponge": {
+  {
+    "id": 634251,
     "popularity": 949,
     "base": "🧽",
     "category": "Objects"
   },
-  "basket": {
+  {
+    "id": 948477,
     "popularity": 716,
     "base": "🧺",
     "category": "Objects"
   },
-  "lotion-bottle": {
+  {
+    "id": 461786,
     "popularity": 1065,
     "base": "🧴",
     "category": "Objects"
   },
-  "shower": {
+  {
+    "id": 309584,
     "popularity": 323,
     "base": "🚿",
     "category": "Objects"
   },
-  "telescope": {
+  {
+    "id": 246821,
     "popularity": 1037,
     "base": "🔭",
     "category": "Objects"
   },
-  "violin": {
+  {
+    "id": 547743,
     "popularity": 499,
     "base": "🎻",
     "category": "Objects"
   },
-  "briefs": {
+  {
+    "id": 372491,
     "popularity": 9999,
     "base": "🩲",
     "category": "Objects"
   },
-  "test-tube": {
+  {
+    "id": 369728,
     "popularity": 943,
     "base": "🧪",
     "category": "Objects"
   },
-  "toolbox": {
+  {
+    "id": 274990,
     "popularity": 1205,
     "base": "🧰",
     "category": "Objects"
   },
-  "scales": {
+  {
+    "id": 607661,
     "popularity": 747,
     "base": "⚖️",
     "category": "Objects"
   },
-  "compression": {
+  {
+    "id": 138345,
     "popularity": 1400,
     "base": "🗜️",
     "category": "Objects"
   },
-  "nut-and-bolt": {
+  {
+    "id": 118648,
     "popularity": 1195,
     "base": "🔩",
     "category": "Objects"
   },
-  "wrench": {
+  {
+    "id": 159153,
     "popularity": 1067,
     "base": "🔧",
     "category": "Objects"
   },
-  "e-mail": {
+  {
+    "id": 884753,
     "popularity": 971,
     "base": "📧",
     "category": "Objects"
   },
-  "bomb": {
+  {
+    "id": 360892,
     "popularity": 242,
     "base": "💣",
     "category": "Objects"
   },
-  "crossed-swords": {
+  {
+    "id": 787818,
     "popularity": 425,
     "base": "⚔️",
     "category": "Objects"
   },
-  "dagger-knife": {
+  {
+    "id": 686211,
     "popularity": 561,
     "base": "🗡️",
     "category": "Objects"
   },
-  "pencil2": {
+  {
+    "id": 784096,
     "popularity": 609,
     "base": "✏️",
     "category": "Objects"
   },
-  "closed-lock-with-key": {
+  {
+    "id": 234789,
     "popularity": 657,
     "base": "🔐",
     "category": "Objects"
   },
-  "card-index-dividers": {
+  {
+    "id": 346354,
     "popularity": 1469,
     "base": "🗂️",
     "category": "Objects"
   },
-  "triangular-ruler": {
+  {
+    "id": 455528,
     "popularity": 1074,
     "base": "📐",
     "category": "Objects"
   },
-  "straight-ruler": {
+  {
+    "id": 940603,
     "popularity": 821,
     "base": "📏",
     "category": "Objects"
   },
-  "round-pushpin": {
+  {
+    "id": 634575,
     "popularity": 248,
     "base": "📍",
     "category": "Objects"
   },
-  "pushpin": {
+  {
+    "id": 845224,
     "popularity": 204,
     "base": "📌",
     "category": "Objects"
   },
-  "clipboard": {
+  {
+    "id": 312423,
     "popularity": 956,
     "base": "📋",
     "category": "Objects"
   },
-  "bar-chart": {
+  {
+    "id": 165204,
     "popularity": 676,
     "base": "📊",
     "category": "Objects"
   },
-  "chart-with-downwards-trend": {
+  {
+    "id": 376958,
     "popularity": 728,
     "base": "📉",
     "category": "Objects"
   },
-  "calendar": {
+  {
+    "id": 719277,
     "popularity": 696,
     "base": "📆",
     "category": "Objects"
   },
-  "lower-left-paintbrush": {
+  {
+    "id": 737953,
     "popularity": 771,
     "base": "🖌️",
     "category": "Objects"
   },
-  "lower-left-fountain-pen": {
+  {
+    "id": 460708,
     "popularity": 1105,
     "base": "🖋️",
     "category": "Objects"
   },
-  "mailbox-with-mail": {
+  {
+    "id": 966332,
     "popularity": 769,
     "base": "📬",
     "category": "Objects"
   },
-  "package": {
+  {
+    "id": 496728,
     "popularity": 479,
     "base": "📦",
     "category": "Objects"
   },
-  "outbox-tray": {
+  {
+    "id": 424740,
     "popularity": 1033,
     "base": "📤",
     "category": "Objects"
   },
-  "envelope-with-arrow": {
+  {
+    "id": 859124,
     "popularity": 332,
     "base": "📩",
     "category": "Objects"
   },
-  "shield": {
+  {
+    "id": 926449,
     "popularity": 772,
     "base": "🛡️",
     "category": "Objects"
   },
-  "email": {
+  {
+    "id": 369280,
     "popularity": 474,
     "base": "✉️",
     "category": "Objects"
   },
-  "chart": {
+  {
+    "id": 707419,
     "popularity": 1016,
     "base": "💹",
     "category": "Objects"
   },
-  "receipt": {
+  {
+    "id": 400682,
     "popularity": 1114,
     "base": "🧾",
     "category": "Objects"
   },
-  "money-with-wings": {
+  {
+    "id": 481619,
     "popularity": 233,
     "base": "💸",
     "category": "Objects"
   },
-  "euro": {
+  {
+    "id": 102956,
     "popularity": 797,
     "base": "💶",
     "category": "Objects"
   },
-  "notebook": {
+  {
+    "id": 552193,
     "popularity": 1076,
     "base": "📓",
     "category": "Objects"
   },
-  "moneybag": {
+  {
+    "id": 524341,
     "popularity": 88,
     "base": "💰",
     "category": "Objects"
   },
-  "dollar": {
+  {
+    "id": 849771,
     "popularity": 333,
     "base": "💵",
     "category": "Objects"
   },
-  "orange-book": {
+  {
+    "id": 976784,
     "popularity": 1008,
     "base": "📙",
     "category": "Objects"
   },
-  "green-book": {
+  {
+    "id": 359345,
     "popularity": 1001,
     "base": "📗",
     "category": "Objects"
   },
-  "notebook-with-decorative-cover": {
+  {
+    "id": 418051,
     "popularity": 1104,
     "base": "📔",
     "category": "Objects"
   },
-  "diya-lamp": {
+  {
+    "id": 367571,
     "popularity": 9999,
     "base": "🪔",
     "category": "Objects"
   },
-  "izakaya-lantern": {
+  {
+    "id": 375602,
     "popularity": 855,
     "base": "🏮",
     "category": "Objects"
   },
-  "flashlight": {
+  {
+    "id": 437997,
     "popularity": 1110,
     "base": "🔦",
     "category": "Objects"
   },
-  "mag": {
+  {
+    "id": 942722,
     "popularity": 533,
     "base": "🔍",
     "category": "Objects"
   },
-  "vhs": {
+  {
+    "id": 617013,
     "popularity": 1096,
     "base": "📼",
     "category": "Objects"
   },
-  "video-camera": {
+  {
+    "id": 293169,
     "popularity": 819,
     "base": "📹",
     "category": "Objects"
   },
-  "film-projector": {
+  {
+    "id": 631880,
     "popularity": 814,
     "base": "📽️",
     "category": "Objects"
   },
-  "cd": {
+  {
+    "id": 478847,
     "popularity": 890,
     "base": "💿",
     "category": "Objects"
   },
-  "floppy-disk": {
+  {
+    "id": 952893,
     "popularity": 1231,
     "base": "💾",
     "category": "Objects"
   },
-  "minidisc": {
+  {
+    "id": 311654,
     "popularity": 1100,
     "base": "💽",
     "category": "Objects"
   },
-  "printer": {
+  {
+    "id": 170725,
     "popularity": 1164,
     "base": "🖨️",
     "category": "Objects"
   },
-  "desktop-computer": {
+  {
+    "id": 571615,
     "popularity": 917,
     "base": "🖥️",
     "category": "Objects"
   },
-  "fax": {
+  {
+    "id": 993715,
     "popularity": 961,
     "base": "📠",
     "category": "Objects"
   },
-  "drum-with-drumsticks": {
+  {
+    "id": 241198,
     "popularity": 509,
     "base": "🥁",
     "category": "Objects"
   },
-  "pick": {
+  {
+    "id": 738669,
     "popularity": 844,
     "base": "⛏️",
     "category": "Objects"
   },
-  "coat": {
+  {
+    "id": 109208,
     "popularity": 1090,
     "base": "🧥",
     "category": "Objects"
   },
-  "microphone": {
+  {
+    "id": 117908,
     "popularity": 219,
     "base": "🎤",
     "category": "Objects"
   },
-  "no-bell": {
+  {
+    "id": 425005,
     "popularity": 1093,
     "base": "🔕",
     "category": "Objects"
   },
-  "mega": {
+  {
+    "id": 672920,
     "popularity": 177,
     "base": "📣",
     "category": "Objects"
   },
-  "sound": {
+  {
+    "id": 521605,
     "popularity": 1030,
     "base": "🔉",
     "category": "Objects"
   },
-  "old-key": {
+  {
+    "id": 370124,
     "popularity": 650,
     "base": "🗝️",
     "category": "Objects"
   },
-  "ring": {
+  {
+    "id": 868021,
     "popularity": 261,
     "base": "💍",
     "category": "Objects"
   },
-  "lipstick": {
+  {
+    "id": 999979,
     "popularity": 401,
     "base": "💄",
     "category": "Objects"
   },
-  "prayer-beads": {
+  {
+    "id": 467334,
     "popularity": 711,
     "base": "📿",
     "category": "Objects"
   },
-  "billed-cap": {
+  {
+    "id": 534005,
     "popularity": 269,
     "base": "🧢",
     "category": "Objects"
   },
-  "mortar-board": {
+  {
+    "id": 555637,
     "popularity": 461,
     "base": "🎓",
     "category": "Objects"
   },
-  "tophat": {
+  {
+    "id": 976143,
     "popularity": 567,
     "base": "🎩",
     "category": "Objects"
   },
-  "moyai": {
+  {
+    "id": 764854,
     "popularity": 463,
     "base": "🗿",
     "category": "Objects"
   },
-  "coffin": {
+  {
+    "id": 785775,
     "popularity": 484,
     "base": "⚰️",
     "category": "Objects"
   },
-  "school-satchel": {
+  {
+    "id": 663992,
     "popularity": 725,
     "base": "🎒",
     "category": "Objects"
   },
-  "broom": {
+  {
+    "id": 703216,
     "popularity": 692,
     "base": "🧹",
     "category": "Objects"
   },
-  "link": {
+  {
+    "id": 777233,
     "popularity": 414,
     "base": "🔗",
     "category": "Objects"
   },
-  "shorts": {
+  {
+    "id": 740406,
     "popularity": 9999,
     "base": "🩳",
     "category": "Objects"
   },
-  "dark-sunglasses": {
+  {
+    "id": 126265,
     "popularity": 622,
     "base": "🕶️",
     "category": "Objects"
   },
-  "one-piece-swimsuit": {
+  {
+    "id": 623372,
     "popularity": 9999,
     "base": "🩱",
     "category": "Objects"
   },
-  "kimono": {
+  {
+    "id": 549734,
     "popularity": 857,
     "base": "👘",
     "category": "Objects"
   },
-  "guitar": {
+  {
+    "id": 749937,
     "popularity": 315,
     "base": "🎸",
     "category": "Objects"
   },
-  "label": {
+  {
+    "id": 841252,
     "popularity": 1080,
     "base": "🏷️",
     "category": "Objects"
   },
-  "safety-vest": {
+  {
+    "id": 138469,
     "popularity": 9999,
     "base": "🦺",
     "category": "Objects"
   },
-  "eyeglasses": {
+  {
+    "id": 540026,
     "popularity": 673,
     "base": "👓",
     "category": "Objects"
   },
-  "musical-keyboard": {
+  {
+    "id": 419437,
     "popularity": 485,
     "base": "🎹",
     "category": "Objects"
   },
-  "yen": {
+  {
+    "id": 804113,
     "popularity": 801,
     "base": "💴",
     "category": "Objects"
   },
-  "credit-card": {
+  {
+    "id": 628991,
     "popularity": 576,
     "base": "💳",
     "category": "Objects"
   },
-  "calling": {
+  {
+    "id": 485008,
     "popularity": 275,
     "base": "📲",
     "category": "Objects"
   },
-  "soap": {
+  {
+    "id": 942392,
     "popularity": 748,
     "base": "🧼",
     "category": "Objects"
   },
-  "scroll": {
+  {
+    "id": 198019,
     "popularity": 892,
     "base": "📜",
     "category": "Objects"
   },
-  "bathtub": {
+  {
+    "id": 683605,
     "popularity": 700,
     "base": "🛁",
     "category": "Objects"
   },
-  "phone": {
+  {
+    "id": 765559,
     "popularity": 254,
     "base": "☎️",
     "category": "Objects"
   },
-  "camera": {
+  {
+    "id": 379029,
     "popularity": 205,
     "base": "📷",
     "category": "Objects"
   },
-  "saxophone": {
+  {
+    "id": 836956,
     "popularity": 788,
     "base": "🎷",
     "category": "Objects"
   },
-  "goggles": {
+  {
+    "id": 924601,
     "popularity": 1122,
     "base": "🥽",
     "category": "Objects"
   },
-  "headphones": {
+  {
+    "id": 811694,
     "popularity": 258,
     "base": "🎧",
     "category": "Objects"
   },
-  "tv": {
+  {
+    "id": 564895,
     "popularity": 301,
     "base": "📺",
     "category": "Objects"
   },
-  "athletic-shoe": {
+  {
+    "id": 362566,
     "popularity": 624,
     "base": "👟",
     "category": "Objects"
   },
-  "movie-camera": {
+  {
+    "id": 853583,
     "popularity": 308,
     "base": "🎥",
     "category": "Objects"
   },
-  "clapper": {
+  {
+    "id": 912869,
     "popularity": 363,
     "base": "🎬",
     "category": "Objects"
   },
-  "chair": {
+  {
+    "id": 618931,
     "popularity": 9999,
     "base": "🪑",
     "category": "Objects"
   },
-  "date": {
+  {
+    "id": 661653,
     "popularity": 710,
     "base": "📅",
     "category": "Objects"
   },
-  "card-index": {
+  {
+    "id": 481696,
     "popularity": 1384,
     "base": "📇",
     "category": "Objects"
   },
-  "mailbox-with-no-mail": {
+  {
+    "id": 763532,
     "popularity": 1352,
     "base": "📭",
     "category": "Objects"
   },
-  "dvd": {
+  {
+    "id": 852438,
     "popularity": 920,
     "base": "📀",
     "category": "Objects"
   },
-  "rewind": {
+  {
+    "id": 964603,
     "popularity": 1082,
     "base": "⏪",
     "category": "Symbols"
   },
-  "white-medium-small-square": {
+  {
+    "id": 118396,
     "popularity": 1018,
     "base": "◽",
     "category": "Symbols"
   },
-  "u5272": {
+  {
+    "id": 976082,
     "popularity": 1252,
     "base": "🈹",
     "category": "Symbols"
   },
-  "black-right-pointing-triangle-with-double-vertical-bar": {
+  {
+    "id": 686548,
     "popularity": 848,
     "base": "⏯️",
     "category": "Symbols"
   },
-  "o": {
+  {
+    "id": 270840,
     "popularity": 307,
     "base": "⭕",
     "category": "Symbols"
   },
-  "eight-spoked-asterisk": {
+  {
+    "id": 889561,
     "popularity": 948,
     "base": "✳️",
     "category": "Symbols"
   },
-  "large-yellow-circle": {
+  {
+    "id": 573979,
     "popularity": 9999,
     "base": "🟡",
     "category": "Symbols"
   },
-  "arrow-up-small": {
+  {
+    "id": 746989,
     "popularity": 1136,
     "base": "🔼",
     "category": "Symbols"
   },
-  "white-medium-square": {
+  {
+    "id": 881457,
     "popularity": 1153,
     "base": "◻️",
     "category": "Symbols"
   },
-  "u6307": {
+  {
+    "id": 602490,
     "popularity": 1316,
     "base": "🈯",
     "category": "Symbols"
   },
-  "abc": {
+  {
+    "id": 381817,
     "popularity": 1324,
     "base": "🔤",
     "category": "Symbols"
   },
-  "wheel-of-dharma": {
+  {
+    "id": 627746,
     "popularity": 1264,
     "base": "☸️",
     "category": "Symbols"
   },
-  "put-litter-in-its-place": {
+  {
+    "id": 181172,
     "popularity": 504,
     "base": "🚮",
     "category": "Symbols"
   },
-  "arrow-up": {
+  {
+    "id": 412481,
     "popularity": 508,
     "base": "⬆️",
     "category": "Symbols"
   },
-  "arrow-lower-left": {
+  {
+    "id": 490693,
     "popularity": 898,
     "base": "↙️",
     "category": "Symbols"
   },
-  "grey-exclamation": {
+  {
+    "id": 945495,
     "popularity": 743,
     "base": "❕",
     "category": "Symbols"
   },
-  "large-orange-diamond": {
+  {
+    "id": 580188,
     "popularity": 666,
     "base": "🔶",
     "category": "Symbols"
   },
-  "small-orange-diamond": {
+  {
+    "id": 229486,
     "popularity": 667,
     "base": "🔸",
     "category": "Symbols"
   },
-  "large-yellow-square": {
+  {
+    "id": 907119,
     "popularity": 9999,
     "base": "🟨",
     "category": "Symbols"
   },
-  "black-circle-for-record": {
+  {
+    "id": 482390,
     "popularity": 1275,
     "base": "⏺️",
     "category": "Symbols"
   },
-  "fast-forward": {
+  {
+    "id": 561692,
     "popularity": 610,
     "base": "⏩",
     "category": "Symbols"
   },
-  "wheelchair": {
+  {
+    "id": 676972,
     "popularity": 1045,
     "base": "♿",
     "category": "Symbols"
   },
-  "small-blue-diamond": {
+  {
+    "id": 940754,
     "popularity": 417,
     "base": "🔹",
     "category": "Symbols"
   },
-  "registered": {
+  {
+    "id": 446793,
     "popularity": 9999,
     "base": "®️",
     "category": "Symbols"
   },
-  "eight-pointed-black-star": {
+  {
+    "id": 527713,
     "popularity": 870,
     "base": "✴️",
     "category": "Symbols"
   },
-  "large-purple-square": {
+  {
+    "id": 441474,
     "popularity": 9999,
     "base": "🟪",
     "category": "Symbols"
   },
-  "sparkle": {
+  {
+    "id": 252718,
     "popularity": 872,
     "base": "❇️",
     "category": "Symbols"
   },
-  "white-large-square": {
+  {
+    "id": 971418,
     "popularity": 695,
     "base": "⬜",
     "category": "Symbols"
   },
-  "large-blue-square": {
+  {
+    "id": 672563,
     "popularity": 9999,
     "base": "🟦",
     "category": "Symbols"
   },
-  "koko": {
+  {
+    "id": 680860,
     "popularity": 1514,
     "base": "🈁",
     "category": "Symbols"
   },
-  "mens": {
+  {
+    "id": 866552,
     "popularity": 904,
     "base": "🚹",
     "category": "Symbols"
   },
-  "heavy-division-sign": {
+  {
+    "id": 831209,
     "popularity": 1233,
     "base": "➗",
     "category": "Symbols"
   },
-  "large-green-circle": {
+  {
+    "id": 350296,
     "popularity": 9999,
     "base": "🟢",
     "category": "Symbols"
   },
-  "wavy-dash": {
+  {
+    "id": 297756,
     "popularity": 626,
     "base": "〰️",
     "category": "Symbols"
   },
-  "heavy-plus-sign": {
+  {
+    "id": 944866,
     "popularity": 770,
     "base": "➕",
     "category": "Symbols"
   },
-  "aries": {
+  {
+    "id": 337313,
     "popularity": 631,
     "base": "♈",
     "category": "Symbols"
   },
-  "black-right-pointing-double-triangle-with-vertical-bar": {
+  {
+    "id": 307181,
     "popularity": 1145,
     "base": "⏭️",
     "category": "Symbols"
   },
-  "arrow-down": {
+  {
+    "id": 565633,
     "popularity": 227,
     "base": "⬇️",
     "category": "Symbols"
   },
-  "black-medium-small-square": {
+  {
+    "id": 621372,
     "popularity": 847,
     "base": "◾",
     "category": "Symbols"
   },
-  "star-of-david": {
+  {
+    "id": 742853,
     "popularity": 1009,
     "base": "✡️",
     "category": "Symbols"
   },
-  "infinity": {
+  {
+    "id": 501606,
     "popularity": 539,
     "base": "♾️",
     "category": "Symbols"
   },
-  "name-badge": {
+  {
+    "id": 274249,
     "popularity": 774,
     "base": "📛",
     "category": "Symbols"
   },
-  "arrow-heading-up": {
+  {
+    "id": 278067,
     "popularity": 1013,
     "base": "⤴️",
     "category": "Symbols"
   },
-  "no-mobile-phones": {
+  {
+    "id": 307171,
     "popularity": 1177,
     "base": "📵",
     "category": "Symbols"
   },
-  "negative-squared-cross-mark": {
+  {
+    "id": 367565,
     "popularity": 781,
     "base": "❎",
     "category": "Symbols"
   },
-  "place-of-worship": {
+  {
+    "id": 872552,
     "popularity": 455,
     "base": "🛐",
     "category": "Symbols"
   },
-  "scorpius": {
+  {
+    "id": 215640,
     "popularity": 967,
     "base": "♏",
     "category": "Symbols"
   },
-  "heavy-check-mark": {
+  {
+    "id": 853914,
     "popularity": 192,
     "base": "✔️",
     "category": "Symbols"
   },
-  "hash": {
+  {
+    "id": 493480,
     "popularity": 9999,
     "base": "#️⃣",
     "category": "Symbols"
   },
-  "black-small-square": {
+  {
+    "id": 274199,
     "popularity": 713,
     "base": "▪️",
     "category": "Symbols"
   },
-  "aquarius": {
+  {
+    "id": 901658,
     "popularity": 958,
     "base": "♒",
     "category": "Symbols"
   },
-  "tm": {
+  {
+    "id": 509038,
     "popularity": 9999,
     "base": "™️",
     "category": "Symbols"
   },
-  "arrow-double-down": {
+  {
+    "id": 681056,
     "popularity": 936,
     "base": "⏬",
     "category": "Symbols"
   },
-  "heavy-minus-sign": {
+  {
+    "id": 561156,
     "popularity": 812,
     "base": "➖",
     "category": "Symbols"
   },
-  "radioactive-sign": {
+  {
+    "id": 547479,
     "popularity": 954,
     "base": "☢️",
     "category": "Symbols"
   },
-  "restroom": {
+  {
+    "id": 314992,
     "popularity": 1247,
     "base": "🚻",
     "category": "Symbols"
   },
-  "bangbang": {
+  {
+    "id": 397369,
     "popularity": 113,
     "base": "‼️",
     "category": "Symbols"
   },
-  "left-luggage": {
+  {
+    "id": 672104,
     "popularity": 1456,
     "base": "🛅",
     "category": "Symbols"
   },
-  "twisted-rightwards-arrows": {
+  {
+    "id": 366828,
     "popularity": 1293,
     "base": "🔀",
     "category": "Symbols"
   },
-  "sa": {
+  {
+    "id": 504761,
     "popularity": 1481,
     "base": "🈂️",
     "category": "Symbols"
   },
-  "white-small-square": {
+  {
+    "id": 641905,
     "popularity": 1012,
     "base": "▫️",
     "category": "Symbols"
   },
-  "cinema": {
+  {
+    "id": 968731,
     "popularity": 1132,
     "base": "🎦",
     "category": "Symbols"
   },
-  "virgo": {
+  {
+    "id": 605948,
     "popularity": 984,
     "base": "♍",
     "category": "Symbols"
   },
-  "om-symbol": {
+  {
+    "id": 645680,
     "popularity": 703,
     "base": "🕉️",
     "category": "Symbols"
   },
-  "left-right-arrow": {
+  {
+    "id": 544621,
     "popularity": 934,
     "base": "↔️",
     "category": "Symbols"
   },
-  "large-brown-circle": {
+  {
+    "id": 941048,
     "popularity": 9999,
     "base": "🟤",
     "category": "Symbols"
   },
-  "capricorn": {
+  {
+    "id": 726921,
     "popularity": 1064,
     "base": "♑",
     "category": "Symbols"
   },
-  "fleur-de-lis": {
+  {
+    "id": 688689,
     "popularity": 760,
     "base": "⚜️",
     "category": "Symbols"
   },
-  "exclamation": {
+  {
+    "id": 828226,
     "popularity": 105,
     "base": "❗",
     "category": "Symbols"
   },
-  "arrow-backward": {
+  {
+    "id": 535017,
     "popularity": 987,
     "base": "◀️",
     "category": "Symbols"
   },
-  "arrow-upper-left": {
+  {
+    "id": 911686,
     "popularity": 1147,
     "base": "↖️",
     "category": "Symbols"
   },
-  "children-crossing": {
+  {
+    "id": 634351,
     "popularity": 1130,
     "base": "🚸",
     "category": "Symbols"
   },
-  "black-square-button": {
+  {
+    "id": 344578,
     "popularity": 1055,
     "base": "🔲",
     "category": "Symbols"
   },
-  "white-square-button": {
+  {
+    "id": 930932,
     "popularity": 1268,
     "base": "🔳",
     "category": "Symbols"
   },
-  "do-not-litter": {
+  {
+    "id": 672318,
     "popularity": 1317,
     "base": "🚯",
     "category": "Symbols"
   },
-  "small-red-triangle-down": {
+  {
+    "id": 320952,
     "popularity": 521,
     "base": "🔻",
     "category": "Symbols"
   },
-  "signal-strength": {
+  {
+    "id": 546314,
     "popularity": 1108,
     "base": "📶",
     "category": "Symbols"
   },
-  "black-medium-square": {
+  {
+    "id": 720014,
     "popularity": 1068,
     "base": "◼️",
     "category": "Symbols"
   },
-  "large-green-square": {
+  {
+    "id": 484947,
     "popularity": 9999,
     "base": "🟩",
     "category": "Symbols"
   },
-  "large-orange-square": {
+  {
+    "id": 613019,
     "popularity": 9999,
     "base": "🟧",
     "category": "Symbols"
   },
-  "large-red-square": {
+  {
+    "id": 799728,
     "popularity": 9999,
     "base": "🟥",
     "category": "Symbols"
   },
-  "black-circle": {
+  {
+    "id": 370199,
     "popularity": 338,
     "base": "⚫",
     "category": "Symbols"
   },
-  "ophiuchus": {
+  {
+    "id": 177792,
     "popularity": 1287,
     "base": "⛎",
     "category": "Symbols"
   },
-  "red-circle": {
+  {
+    "id": 553021,
     "popularity": 114,
     "base": "🔴",
     "category": "Symbols"
   },
-  "u55b6": {
+  {
+    "id": 477103,
     "popularity": 1345,
     "base": "🈺",
     "category": "Symbols"
   },
-  "secret": {
+  {
+    "id": 247257,
     "popularity": 905,
     "base": "㊙️",
     "category": "Symbols"
   },
-  "peace-symbol": {
+  {
+    "id": 384222,
     "popularity": 451,
     "base": "☮️",
     "category": "Symbols"
   },
-  "congratulations": {
+  {
+    "id": 812025,
     "popularity": 903,
     "base": "㊗️",
     "category": "Symbols"
   },
-  "u7a7a": {
+  {
+    "id": 951128,
     "popularity": 1399,
     "base": "🈳",
     "category": "Symbols"
   },
-  "u5408": {
+  {
+    "id": 584773,
     "popularity": 1311,
     "base": "🈴",
     "category": "Symbols"
   },
-  "accept": {
+  {
+    "id": 484183,
     "popularity": 1112,
     "base": "🉑",
     "category": "Symbols"
   },
-  "u7981": {
+  {
+    "id": 709795,
     "popularity": 1377,
     "base": "🈲",
     "category": "Symbols"
   },
-  "u7121": {
+  {
+    "id": 685311,
     "popularity": 1376,
     "base": "🈚",
     "category": "Symbols"
   },
-  "medical-symbol": {
+  {
+    "id": 258200,
     "popularity": 1169,
     "base": "⚕️",
     "category": "Symbols"
   },
-  "ideograph-advantage": {
+  {
+    "id": 374593,
     "popularity": 1250,
     "base": "🉐",
     "category": "Symbols"
   },
-  "u6709": {
+  {
+    "id": 461918,
     "popularity": 1178,
     "base": "🈶",
     "category": "Symbols"
   },
-  "arrow-up-down": {
+  {
+    "id": 206436,
     "popularity": 1367,
     "base": "↕️",
     "category": "Symbols"
   },
-  "symbols": {
+  {
+    "id": 183712,
     "popularity": 1482,
     "base": "🔣",
     "category": "Symbols"
   },
-  "abcd": {
+  {
+    "id": 134629,
     "popularity": 1460,
     "base": "🔡",
     "category": "Symbols"
   },
-  "capital-abcd": {
+  {
+    "id": 215946,
     "popularity": 1378,
     "base": "🔠",
     "category": "Symbols"
   },
-  "keycap-star": {
+  {
+    "id": 773006,
     "popularity": 9999,
     "base": "*️⃣",
     "category": "Symbols"
   },
-  "customs": {
+  {
+    "id": 654087,
     "popularity": 1442,
     "base": "🛃",
     "category": "Symbols"
   },
-  "u7533": {
+  {
+    "id": 586341,
     "popularity": 1395,
     "base": "🈸",
     "category": "Symbols"
   },
-  "part-alternation-mark": {
+  {
+    "id": 334322,
     "popularity": 964,
     "base": "〽️",
     "category": "Symbols"
   },
-  "loop": {
+  {
+    "id": 977479,
     "popularity": 1170,
     "base": "➿",
     "category": "Symbols"
   },
-  "curly-loop": {
+  {
+    "id": 617668,
     "popularity": 1023,
     "base": "➰",
     "category": "Symbols"
   },
-  "x": {
+  {
+    "id": 300211,
     "popularity": 194,
     "base": "❌",
     "category": "Symbols"
   },
-  "ballot-box-with-check": {
+  {
+    "id": 818733,
     "popularity": 394,
     "base": "☑️",
     "category": "Symbols"
   },
-  "beginner": {
+  {
+    "id": 613250,
     "popularity": 457,
     "base": "🔰",
     "category": "Symbols"
   },
-  "trident": {
+  {
+    "id": 951209,
     "popularity": 627,
     "base": "🔱",
     "category": "Symbols"
   },
-  "recycle": {
+  {
+    "id": 523409,
     "popularity": 416,
     "base": "♻️",
     "category": "Symbols"
   },
-  "vibration-mode": {
+  {
+    "id": 978669,
     "popularity": 1183,
     "base": "📳",
     "category": "Symbols"
   },
-  "currency-exchange": {
+  {
+    "id": 246562,
     "popularity": 1241,
     "base": "💱",
     "category": "Symbols"
   },
-  "taurus": {
+  {
+    "id": 837314,
     "popularity": 860,
     "base": "♉",
     "category": "Symbols"
   },
-  "question": {
+  {
+    "id": 532144,
     "popularity": 237,
     "base": "❓",
     "category": "Symbols"
   },
-  "heavy-multiplication-x": {
+  {
+    "id": 904039,
     "popularity": 588,
     "base": "✖️",
     "category": "Symbols"
   },
-  "male-sign": {
+  {
+    "id": 107224,
     "popularity": 9999,
     "base": "♂️",
     "category": "Symbols"
   },
-  "female-sign": {
+  {
+    "id": 883476,
     "popularity": 9999,
     "base": "♀️",
     "category": "Symbols"
   },
-  "arrow-down-small": {
+  {
+    "id": 268104,
     "popularity": 702,
     "base": "🔽",
     "category": "Symbols"
   },
-  "high-brightness": {
+  {
+    "id": 371583,
     "popularity": 514,
     "base": "🔆",
     "category": "Symbols"
   },
-  "eject": {
+  {
+    "id": 243216,
     "popularity": 1512,
     "base": "⏏️",
     "category": "Symbols"
   },
-  "arrow-double-up": {
+  {
+    "id": 340378,
     "popularity": 1262,
     "base": "⏫",
     "category": "Symbols"
   },
-  "black-left-pointing-double-triangle-with-vertical-bar": {
+  {
+    "id": 204133,
     "popularity": 1314,
     "base": "⏮️",
     "category": "Symbols"
   },
-  "repeat-one": {
+  {
+    "id": 257396,
     "popularity": 1272,
     "base": "🔂",
     "category": "Symbols"
   },
-  "repeat": {
+  {
+    "id": 727250,
     "popularity": 992,
     "base": "🔁",
     "category": "Symbols"
   },
-  "sagittarius": {
+  {
+    "id": 337423,
     "popularity": 867,
     "base": "♐",
     "category": "Symbols"
   },
-  "libra": {
+  {
+    "id": 224849,
     "popularity": 978,
     "base": "♎",
     "category": "Symbols"
   },
-  "leo": {
+  {
+    "id": 434226,
     "popularity": 941,
     "base": "♌",
     "category": "Symbols"
   },
-  "gemini": {
+  {
+    "id": 747953,
     "popularity": 885,
     "base": "♊",
     "category": "Symbols"
   },
-  "grey-question": {
+  {
+    "id": 658585,
     "popularity": 1005,
     "base": "❔",
     "category": "Symbols"
   },
-  "six-pointed-star": {
+  {
+    "id": 218993,
     "popularity": 979,
     "base": "🔯",
     "category": "Symbols"
   },
-  "menorah-with-nine-branches": {
+  {
+    "id": 959178,
     "popularity": 1236,
     "base": "🕎",
     "category": "Symbols"
   },
-  "star-and-crescent": {
+  {
+    "id": 497683,
     "popularity": 1002,
     "base": "☪️",
     "category": "Symbols"
   },
-  "orthodox-cross": {
+  {
+    "id": 138193,
     "popularity": 1193,
     "base": "☦️",
     "category": "Symbols"
   },
-  "atom-symbol": {
+  {
+    "id": 735189,
     "popularity": 1196,
     "base": "⚛️",
     "category": "Symbols"
   },
-  "copyright": {
+  {
+    "id": 751701,
     "popularity": 9999,
     "base": "©️",
     "category": "Symbols"
   },
-  "top": {
+  {
+    "id": 780285,
     "popularity": 387,
     "base": "🔝",
     "category": "Symbols"
   },
-  "soon": {
+  {
+    "id": 520950,
     "popularity": 663,
     "base": "🔜",
     "category": "Symbols"
   },
-  "end": {
+  {
+    "id": 134371,
     "popularity": 1006,
     "base": "🔚",
     "category": "Symbols"
   },
-  "back": {
+  {
+    "id": 727029,
     "popularity": 568,
     "base": "🔙",
     "category": "Symbols"
   },
-  "arrows-counterclockwise": {
+  {
+    "id": 435803,
     "popularity": 817,
     "base": "🔄",
     "category": "Symbols"
   },
-  "arrows-clockwise": {
+  {
+    "id": 255231,
     "popularity": 1176,
     "base": "🔃",
     "category": "Symbols"
   },
-  "arrow-heading-down": {
+  {
+    "id": 278364,
     "popularity": 495,
     "base": "⤵️",
     "category": "Symbols"
   },
-  "leftwards-arrow-with-hook": {
+  {
+    "id": 654638,
     "popularity": 1282,
     "base": "↩️",
     "category": "Symbols"
   },
-  "u6708": {
+  {
+    "id": 788133,
     "popularity": 1447,
     "base": "🈷️",
     "category": "Symbols"
   },
-  "arrow-left": {
+  {
+    "id": 980962,
     "popularity": 337,
     "base": "⬅️",
     "category": "Symbols"
   },
-  "arrow-lower-right": {
+  {
+    "id": 464037,
     "popularity": 908,
     "base": "↘️",
     "category": "Symbols"
   },
-  "arrow-right": {
+  {
+    "id": 841012,
     "popularity": 176,
     "base": "➡️",
     "category": "Symbols"
   },
-  "arrow-upper-right": {
+  {
+    "id": 887003,
     "popularity": 751,
     "base": "↗️",
     "category": "Symbols"
   },
-  "biohazard-sign": {
+  {
+    "id": 608298,
     "popularity": 1085,
     "base": "☣️",
     "category": "Symbols"
   },
-  "non-potable-water": {
+  {
+    "id": 916261,
     "popularity": 1371,
     "base": "🚱",
     "category": "Symbols"
   },
-  "radio-button": {
+  {
+    "id": 673262,
     "popularity": 816,
     "base": "🔘",
     "category": "Symbols"
   },
-  "no-bicycles": {
+  {
+    "id": 766050,
     "popularity": 1242,
     "base": "🚳",
     "category": "Symbols"
   },
-  "warning": {
+  {
+    "id": 930368,
     "popularity": 185,
     "base": "⚠️",
     "category": "Symbols"
   },
-  "baggage-claim": {
+  {
+    "id": 593178,
     "popularity": 1366,
     "base": "🛄",
     "category": "Symbols"
   },
-  "passport-control": {
+  {
+    "id": 869794,
     "popularity": 1325,
     "base": "🛂",
     "category": "Symbols"
   },
-  "womens": {
+  {
+    "id": 488032,
     "popularity": 863,
     "base": "🚺",
     "category": "Symbols"
   },
-  "baby-symbol": {
+  {
+    "id": 460851,
     "popularity": 1109,
     "base": "🚼",
     "category": "Symbols"
   },
-  "atm": {
+  {
+    "id": 628327,
     "popularity": 1020,
     "base": "🏧",
     "category": "Symbols"
   },
-  "small-red-triangle": {
+  {
+    "id": 827468,
     "popularity": 640,
     "base": "🔺",
     "category": "Symbols"
   },
-  "large-orange-circle": {
+  {
+    "id": 176854,
     "popularity": 9999,
     "base": "🟠",
     "category": "Symbols"
   },
-  "white-check-mark": {
+  {
+    "id": 854642,
     "popularity": 99,
     "base": "✅",
     "category": "Symbols"
   },
-  "large-brown-square": {
+  {
+    "id": 884224,
     "popularity": 9999,
     "base": "🟫",
     "category": "Symbols"
   },
-  "cancer": {
+  {
+    "id": 595881,
     "popularity": 854,
     "base": "♋",
     "category": "Symbols"
   },
-  "no-pedestrians": {
+  {
+    "id": 235503,
     "popularity": 1218,
     "base": "🚷",
     "category": "Symbols"
   },
-  "black-square-for-stop": {
+  {
+    "id": 355810,
     "popularity": 1423,
     "base": "⏹️",
     "category": "Symbols"
   },
-  "vs": {
+  {
+    "id": 894177,
     "popularity": 726,
     "base": "🆚",
     "category": "Symbols"
   },
-  "arrow-right-hook": {
+  {
+    "id": 284678,
     "popularity": 1202,
     "base": "↪️",
     "category": "Symbols"
   },
-  "1234": {
+  {
+    "id": 478805,
     "popularity": 1157,
     "base": "🔢",
     "category": "Symbols"
   },
-  "pisces": {
+  {
+    "id": 821925,
     "popularity": 1000,
     "base": "♓",
     "category": "Symbols"
   },
-  "yin-yang": {
+  {
+    "id": 768323,
     "popularity": 927,
     "base": "☯️",
     "category": "Symbols"
   },
-  "on": {
+  {
+    "id": 814699,
     "popularity": 742,
     "base": "🔛",
     "category": "Symbols"
   },
-  "heavy-dollar-sign": {
+  {
+    "id": 478561,
     "popularity": 312,
     "base": "💲",
     "category": "Symbols"
   },
-  "potable-water": {
+  {
+    "id": 582139,
     "popularity": 1038,
     "base": "🚰",
     "category": "Symbols"
   },
-  "large-blue-diamond": {
+  {
+    "id": 299920,
     "popularity": 644,
     "base": "🔷",
     "category": "Symbols"
   },
-  "no-entry": {
+  {
+    "id": 471345,
     "popularity": 668,
     "base": "⛔",
     "category": "Symbols"
   },
-  "large-blue-circle": {
+  {
+    "id": 515108,
     "popularity": 286,
     "base": "🔵",
     "category": "Symbols"
   },
-  "no-entry-sign": {
+  {
+    "id": 981304,
     "popularity": 272,
     "base": "🚫",
     "category": "Symbols"
   },
-  "white-circle": {
+  {
+    "id": 659195,
     "popularity": 392,
     "base": "⚪",
     "category": "Symbols"
   },
-  "large-purple-circle": {
+  {
+    "id": 153300,
     "popularity": 9999,
     "base": "🟣",
     "category": "Symbols"
   },
-  "interrobang": {
+  {
+    "id": 942334,
     "popularity": 239,
     "base": "⁉️",
     "category": "Symbols"
   },
-  "mobile-phone-off": {
+  {
+    "id": 621140,
     "popularity": 535,
     "base": "📴",
     "category": "Symbols"
   },
-  "diamond-shape-with-a-dot-inside": {
+  {
+    "id": 207744,
     "popularity": 634,
     "base": "💠",
     "category": "Symbols"
   },
-  "double-vertical-bar": {
+  {
+    "id": 647111,
     "popularity": 1326,
     "base": "⏸️",
     "category": "Symbols"
   },
-  "low-brightness": {
+  {
+    "id": 598306,
     "popularity": 765,
     "base": "🔅",
     "category": "Symbols"
   },
-  "latin-cross": {
+  {
+    "id": 508853,
     "popularity": 257,
     "base": "✝️",
     "category": "Symbols"
   },
-  "arrow-forward": {
+  {
+    "id": 476376,
     "popularity": 309,
     "base": "▶️",
     "category": "Symbols"
   },
-  "u6e80": {
+  {
+    "id": 953144,
     "popularity": 1152,
     "base": "🈵",
     "category": "Symbols"
   },
-  "black-large-square": {
+  {
+    "id": 144954,
     "popularity": 565,
     "base": "⬛",
     "category": "Symbols"
   },
-  "flag-ss": {
+  {
+    "id": 840959,
     "popularity": 1449,
     "base": "🇸🇸",
     "category": "Flags"
   },
-  "flag-cz": {
+  {
+    "id": 321786,
     "popularity": 1296,
     "base": "🇨🇿",
     "category": "Flags"
   },
-  "flag-gg": {
+  {
+    "id": 412029,
     "popularity": 1507,
     "base": "🇬🇬",
     "category": "Flags"
   },
-  "flag-lr": {
+  {
+    "id": 634179,
     "popularity": 1021,
     "base": "🇱🇷",
     "category": "Flags"
   },
-  "flag-hu": {
+  {
+    "id": 635207,
     "popularity": 1216,
     "base": "🇭🇺",
     "category": "Flags"
   },
-  "flag-in": {
+  {
+    "id": 890790,
     "popularity": 439,
     "base": "🇮🇳",
     "category": "Flags"
   },
-  "flag-sj": {
+  {
+    "id": 332377,
     "popularity": 1464,
     "base": "🇸🇯",
     "category": "Flags"
   },
-  "flag-bo": {
+  {
+    "id": 499339,
     "popularity": 1222,
     "base": "🇧🇴",
     "category": "Flags"
   },
-  "flag-pr": {
+  {
+    "id": 966248,
     "popularity": 883,
     "base": "🇵🇷",
     "category": "Flags"
   },
-  "flag-cy": {
+  {
+    "id": 454323,
     "popularity": 1441,
     "base": "🇨🇾",
     "category": "Flags"
   },
-  "flag-sl": {
+  {
+    "id": 188690,
     "popularity": 1424,
     "base": "🇸🇱",
     "category": "Flags"
   },
-  "flag-cl": {
+  {
+    "id": 533443,
     "popularity": 846,
     "base": "🇨🇱",
     "category": "Flags"
   },
-  "flag-hk": {
+  {
+    "id": 876988,
     "popularity": 1288,
     "base": "🇭🇰",
     "category": "Flags"
   },
-  "flag-sm": {
+  {
+    "id": 121048,
     "popularity": 1504,
     "base": "🇸🇲",
     "category": "Flags"
   },
-  "flag-pf": {
+  {
+    "id": 604006,
     "popularity": 1539,
     "base": "🇵🇫",
     "category": "Flags"
   },
-  "flag-sd": {
+  {
+    "id": 790704,
     "popularity": 1306,
     "base": "🇸🇩",
     "category": "Flags"
   },
-  "flag-cm": {
+  {
+    "id": 963599,
     "popularity": 1251,
     "base": "🇨🇲",
     "category": "Flags"
   },
-  "flag-so": {
+  {
+    "id": 912397,
     "popularity": 1354,
     "base": "🇸🇴",
     "category": "Flags"
   },
-  "flag-sa": {
+  {
+    "id": 702728,
     "popularity": 894,
     "base": "🇸🇦",
     "category": "Flags"
   },
-  "flag-tv": {
+  {
+    "id": 616271,
     "popularity": 1428,
     "base": "🇹🇻",
     "category": "Flags"
   },
-  "flag-fi": {
+  {
+    "id": 669761,
     "popularity": 1191,
     "base": "🇫🇮",
     "category": "Flags"
   },
-  "flag-aq": {
+  {
+    "id": 136609,
     "popularity": 1383,
     "base": "🇦🇶",
     "category": "Flags"
   },
-  "flag-eu": {
+  {
+    "id": 761913,
     "popularity": 1062,
     "base": "🇪🇺",
     "category": "Flags"
   },
-  "flag-ca": {
+  {
+    "id": 800400,
     "popularity": 442,
     "base": "🇨🇦",
     "category": "Flags"
   },
-  "flag-cx": {
+  {
+    "id": 323362,
     "popularity": 1534,
     "base": "🇨🇽",
     "category": "Flags"
   },
-  "flag-ee": {
+  {
+    "id": 852553,
     "popularity": 1327,
     "base": "🇪🇪",
     "category": "Flags"
   },
-  "flag-mp": {
+  {
+    "id": 805275,
     "popularity": 1544,
     "base": "🇲🇵",
     "category": "Flags"
   },
-  "flag-mz": {
+  {
+    "id": 551673,
     "popularity": 1468,
     "base": "🇲🇿",
     "category": "Flags"
   },
-  "flag-is": {
+  {
+    "id": 255250,
     "popularity": 1362,
     "base": "🇮🇸",
     "category": "Flags"
   },
-  "flag-ls": {
+  {
+    "id": 516993,
     "popularity": 1461,
     "base": "🇱🇸",
     "category": "Flags"
   },
-  "flag-ve": {
+  {
+    "id": 436725,
     "popularity": 851,
     "base": "🇻🇪",
     "category": "Flags"
   },
-  "flag-me": {
+  {
+    "id": 886316,
     "popularity": 1448,
     "base": "🇲🇪",
     "category": "Flags"
   },
-  "flag-pl": {
+  {
+    "id": 175101,
     "popularity": 985,
     "base": "🇵🇱",
     "category": "Flags"
   },
-  "flag-sv": {
+  {
+    "id": 504747,
     "popularity": 1189,
     "base": "🇸🇻",
     "category": "Flags"
   },
-  "flag-si": {
+  {
+    "id": 545268,
     "popularity": 1439,
     "base": "🇸🇮",
     "category": "Flags"
   },
-  "waving-white-flag": {
+  {
+    "id": 959041,
     "popularity": 945,
     "base": "🏳️",
     "category": "Flags"
   },
-  "flag-dz": {
+  {
+    "id": 325103,
     "popularity": 988,
     "base": "🇩🇿",
     "category": "Flags"
   },
-  "flag-um": {
+  {
+    "id": 708848,
     "popularity": 413,
     "base": "🇺🇲",
     "category": "Flags"
   },
-  "flag-mn": {
+  {
+    "id": 588455,
     "popularity": 1457,
     "base": "🇲🇳",
     "category": "Flags"
   },
-  "flag-bb": {
+  {
+    "id": 843539,
     "popularity": 1349,
     "base": "🇧🇧",
     "category": "Flags"
   },
-  "crossed-flags": {
+  {
+    "id": 575459,
     "popularity": 1031,
     "base": "🎌",
     "category": "Flags"
   },
-  "flag-mo": {
+  {
+    "id": 896621,
     "popularity": 1436,
     "base": "🇲🇴",
     "category": "Flags"
   },
-  "flag-tw": {
+  {
+    "id": 218779,
     "popularity": 1211,
     "base": "🇹🇼",
     "category": "Flags"
   },
-  "flag-tm": {
+  {
+    "id": 848465,
     "popularity": 1422,
     "base": "🇹🇲",
     "category": "Flags"
   },
-  "flag-bl": {
+  {
+    "id": 241746,
     "popularity": 1479,
     "base": "🇧🇱",
     "category": "Flags"
   },
-  "flag-aw": {
+  {
+    "id": 549986,
     "popularity": 1410,
     "base": "🇦🇼",
     "category": "Flags"
   },
-  "flag-sy": {
+  {
+    "id": 304284,
     "popularity": 1298,
     "base": "🇸🇾",
     "category": "Flags"
   },
-  "flag-gh": {
+  {
+    "id": 713254,
     "popularity": 1101,
     "base": "🇬🇭",
     "category": "Flags"
   },
-  "flag-cr": {
+  {
+    "id": 829605,
     "popularity": 1261,
     "base": "🇨🇷",
     "category": "Flags"
   },
-  "flag-fk": {
+  {
+    "id": 960266,
     "popularity": 1513,
     "base": "🇫🇰",
     "category": "Flags"
   },
-  "flag-ms": {
+  {
+    "id": 449037,
     "popularity": 1529,
     "base": "🇲🇸",
     "category": "Flags"
   },
-  "flag-zm": {
+  {
+    "id": 495161,
     "popularity": 1336,
     "base": "🇿🇲",
     "category": "Flags"
   },
-  "flag-tz": {
+  {
+    "id": 353658,
     "popularity": 1359,
     "base": "🇹🇿",
     "category": "Flags"
   },
-  "flag-sn": {
+  {
+    "id": 462846,
     "popularity": 1321,
     "base": "🇸🇳",
     "category": "Flags"
   },
-  "flag-england": {
+  {
+    "id": 766672,
     "popularity": 1094,
     "base": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "category": "Flags"
   },
-  "flag-li": {
+  {
+    "id": 253634,
     "popularity": 1530,
     "base": "🇱🇮",
     "category": "Flags"
   },
-  "flag-za": {
+  {
+    "id": 589129,
     "popularity": 947,
     "base": "🇿🇦",
     "category": "Flags"
   },
-  "flag-yt": {
+  {
+    "id": 478475,
     "popularity": 1463,
     "base": "🇾🇹",
     "category": "Flags"
   },
-  "flag-km": {
+  {
+    "id": 789804,
     "popularity": 1484,
     "base": "🇰🇲",
     "category": "Flags"
   },
-  "flag-ye": {
+  {
+    "id": 133552,
     "popularity": 1057,
     "base": "🇾🇪",
     "category": "Flags"
   },
-  "flag-xk": {
+  {
+    "id": 850601,
     "popularity": 1438,
     "base": "🇽🇰",
     "category": "Flags"
   },
-  "flag-qa": {
+  {
+    "id": 122711,
     "popularity": 1232,
     "base": "🇶🇦",
     "category": "Flags"
   },
-  "flag-gt": {
+  {
+    "id": 845084,
     "popularity": 1238,
     "base": "🇬🇹",
     "category": "Flags"
   },
-  "flag-wf": {
+  {
+    "id": 112460,
     "popularity": 1488,
     "base": "🇼🇫",
     "category": "Flags"
   },
-  "flag-vu": {
+  {
+    "id": 268487,
     "popularity": 1420,
     "base": "🇻🇺",
     "category": "Flags"
   },
-  "flag-iq": {
+  {
+    "id": 830933,
     "popularity": 1041,
     "base": "🇮🇶",
     "category": "Flags"
   },
-  "flag-vg": {
+  {
+    "id": 244392,
     "popularity": 1427,
     "base": "🇻🇬",
     "category": "Flags"
   },
-  "flag-vc": {
+  {
+    "id": 250937,
     "popularity": 1390,
     "base": "🇻🇨",
     "category": "Flags"
   },
-  "flag-uz": {
+  {
+    "id": 429538,
     "popularity": 1393,
     "base": "🇺🇿",
     "category": "Flags"
   },
-  "flag-uy": {
+  {
+    "id": 697609,
     "popularity": 1155,
     "base": "🇺🇾",
     "category": "Flags"
   },
-  "flag-un": {
+  {
+    "id": 451018,
     "popularity": 1347,
     "base": "🇺🇳",
     "category": "Flags"
   },
-  "flag-ug": {
+  {
+    "id": 252304,
     "popularity": 1305,
     "base": "🇺🇬",
     "category": "Flags"
   },
-  "flag-to": {
+  {
+    "id": 634243,
     "popularity": 1418,
     "base": "🇹🇴",
     "category": "Flags"
   },
-  "flag-tn": {
+  {
+    "id": 342086,
     "popularity": 1270,
     "base": "🇹🇳",
     "category": "Flags"
   },
-  "flag-tk": {
+  {
+    "id": 798571,
     "popularity": 1506,
     "base": "🇹🇰",
     "category": "Flags"
   },
-  "flag-tj": {
+  {
+    "id": 177410,
     "popularity": 1430,
     "base": "🇹🇯",
     "category": "Flags"
   },
-  "flag-nl": {
+  {
+    "id": 704059,
     "popularity": 1051,
     "base": "🇳🇱",
     "category": "Flags"
   },
-  "flag-th": {
+  {
+    "id": 261317,
     "popularity": 946,
     "base": "🇹🇭",
     "category": "Flags"
   },
-  "flag-tg": {
+  {
+    "id": 452551,
     "popularity": 1386,
     "base": "🇹🇬",
     "category": "Flags"
   },
-  "flag-tf": {
+  {
+    "id": 474424,
     "popularity": 1518,
     "base": "🇹🇫",
     "category": "Flags"
   },
-  "flag-td": {
+  {
+    "id": 771268,
     "popularity": 1425,
     "base": "🇹🇩",
     "category": "Flags"
   },
-  "flag-mk": {
+  {
+    "id": 847440,
     "popularity": 1373,
     "base": "🇲🇰",
     "category": "Flags"
   },
-  "flag-ta": {
+  {
+    "id": 398721,
     "popularity": 1477,
     "base": "🇹🇦",
     "category": "Flags"
   },
-  "flag-sx": {
+  {
+    "id": 381623,
     "popularity": 1517,
     "base": "🇸🇽",
     "category": "Flags"
   },
-  "flag-st": {
+  {
+    "id": 167739,
     "popularity": 1495,
     "base": "🇸🇹",
     "category": "Flags"
   },
-  "flag-sr": {
+  {
+    "id": 832588,
     "popularity": 1454,
     "base": "🇸🇷",
     "category": "Flags"
   },
-  "flag-no": {
+  {
+    "id": 328916,
     "popularity": 1240,
     "base": "🇳🇴",
     "category": "Flags"
   },
-  "flag-sg": {
+  {
+    "id": 609801,
     "popularity": 1258,
     "base": "🇸🇬",
     "category": "Flags"
   },
-  "flag-se": {
+  {
+    "id": 717956,
     "popularity": 953,
     "base": "🇸🇪",
     "category": "Flags"
   },
-  "flag-sb": {
+  {
+    "id": 198724,
     "popularity": 1511,
     "base": "🇸🇧",
     "category": "Flags"
   },
-  "flag-rw": {
+  {
+    "id": 467485,
     "popularity": 1450,
     "base": "🇷🇼",
     "category": "Flags"
   },
-  "ru": {
+  {
+    "id": 752244,
     "popularity": 966,
     "base": "🇷🇺",
     "category": "Flags"
   },
-  "flag-rs": {
+  {
+    "id": 351192,
     "popularity": 1307,
     "base": "🇷🇸",
     "category": "Flags"
   },
-  "flag-ro": {
+  {
+    "id": 347425,
     "popularity": 1343,
     "base": "🇷🇴",
     "category": "Flags"
   },
-  "flag-re": {
+  {
+    "id": 137468,
     "popularity": 1483,
     "base": "🇷🇪",
     "category": "Flags"
   },
-  "flag-py": {
+  {
+    "id": 530041,
     "popularity": 1194,
     "base": "🇵🇾",
     "category": "Flags"
   },
-  "flag-pw": {
+  {
+    "id": 463828,
     "popularity": 1528,
     "base": "🇵🇼",
     "category": "Flags"
   },
-  "flag-ps": {
+  {
+    "id": 307977,
     "popularity": 859,
     "base": "🇵🇸",
     "category": "Flags"
   },
-  "flag-pn": {
+  {
+    "id": 410740,
     "popularity": 1535,
     "base": "🇵🇳",
     "category": "Flags"
   },
-  "flag-pm": {
+  {
+    "id": 809297,
     "popularity": 1543,
     "base": "🇵🇲",
     "category": "Flags"
   },
-  "flag-pk": {
+  {
+    "id": 411611,
     "popularity": 850,
     "base": "🇵🇰",
     "category": "Flags"
   },
-  "flag-ph": {
+  {
+    "id": 450850,
     "popularity": 869,
     "base": "🇵🇭",
     "category": "Flags"
   },
-  "flag-ao": {
+  {
+    "id": 117407,
     "popularity": 1309,
     "base": "🇦🇴",
     "category": "Flags"
   },
-  "flag-eg": {
+  {
+    "id": 902888,
     "popularity": 828,
     "base": "🇪🇬",
     "category": "Flags"
   },
-  "flag-om": {
+  {
+    "id": 417726,
     "popularity": 1382,
     "base": "🇴🇲",
     "category": "Flags"
   },
-  "flag-nz": {
+  {
+    "id": 182394,
     "popularity": 1279,
     "base": "🇳🇿",
     "category": "Flags"
   },
-  "flag-np": {
+  {
+    "id": 660711,
     "popularity": 1285,
     "base": "🇳🇵",
     "category": "Flags"
   },
-  "flag-sk": {
+  {
+    "id": 412484,
     "popularity": 1419,
     "base": "🇸🇰",
     "category": "Flags"
   },
-  "flag-ni": {
+  {
+    "id": 957226,
     "popularity": 1217,
     "base": "🇳🇮",
     "category": "Flags"
   },
-  "flag-ng": {
+  {
+    "id": 755061,
     "popularity": 983,
     "base": "🇳🇬",
     "category": "Flags"
   },
-  "flag-nf": {
+  {
+    "id": 121768,
     "popularity": 1480,
     "base": "🇳🇫",
     "category": "Flags"
   },
-  "flag-dm": {
+  {
+    "id": 346412,
     "popularity": 1499,
     "base": "🇩🇲",
     "category": "Flags"
   },
-  "flag-na": {
+  {
+    "id": 668441,
     "popularity": 1472,
     "base": "🇳🇦",
     "category": "Flags"
   },
-  "flag-my": {
+  {
+    "id": 370601,
     "popularity": 1144,
     "base": "🇲🇾",
     "category": "Flags"
   },
-  "flag-mx": {
+  {
+    "id": 319061,
     "popularity": 487,
     "base": "🇲🇽",
     "category": "Flags"
   },
-  "flag-mt": {
+  {
+    "id": 125102,
     "popularity": 1452,
     "base": "🇲🇹",
     "category": "Flags"
   },
-  "flag-mr": {
+  {
+    "id": 269328,
     "popularity": 1451,
     "base": "🇲🇷",
     "category": "Flags"
   },
-  "flag-mq": {
+  {
+    "id": 848881,
     "popularity": 1546,
     "base": "🇲🇶",
     "category": "Flags"
   },
-  "flag-mm": {
+  {
+    "id": 751138,
     "popularity": 1440,
     "base": "🇲🇲",
     "category": "Flags"
   },
-  "flag-ml": {
+  {
+    "id": 709319,
     "popularity": 1389,
     "base": "🇲🇱",
     "category": "Flags"
   },
-  "flag-tc": {
+  {
+    "id": 244049,
     "popularity": 1471,
     "base": "🇹🇨",
     "category": "Flags"
   },
-  "flag-mh": {
+  {
+    "id": 620407,
     "popularity": 1531,
     "base": "🇲🇭",
     "category": "Flags"
   },
-  "flag-mg": {
+  {
+    "id": 701756,
     "popularity": 1459,
     "base": "🇲🇬",
     "category": "Flags"
   },
-  "flag-nc": {
+  {
+    "id": 899674,
     "popularity": 1538,
     "base": "🇳🇨",
     "category": "Flags"
   },
-  "flag-md": {
+  {
+    "id": 280190,
     "popularity": 1466,
     "base": "🇲🇩",
     "category": "Flags"
   },
-  "flag-mc": {
+  {
+    "id": 806789,
     "popularity": 1223,
     "base": "🇲🇨",
     "category": "Flags"
   },
-  "flag-ly": {
+  {
+    "id": 904693,
     "popularity": 1190,
     "base": "🇱🇾",
     "category": "Flags"
   },
-  "flag-lv": {
+  {
+    "id": 340466,
     "popularity": 1360,
     "base": "🇱🇻",
     "category": "Flags"
   },
-  "flag-lu": {
+  {
+    "id": 238005,
     "popularity": 1365,
     "base": "🇱🇺",
     "category": "Flags"
   },
-  "flag-lk": {
+  {
+    "id": 245693,
     "popularity": 1407,
     "base": "🇱🇰",
     "category": "Flags"
   },
-  "flag-lc": {
+  {
+    "id": 400289,
     "popularity": 1486,
     "base": "🇱🇨",
     "category": "Flags"
   },
-  "flag-kp": {
+  {
+    "id": 672543,
     "popularity": 1416,
     "base": "🇰🇵",
     "category": "Flags"
   },
-  "gb": {
+  {
+    "id": 835443,
     "popularity": 584,
     "base": "🇬🇧",
     "category": "Flags"
   },
-  "flag-lb": {
+  {
+    "id": 140679,
     "popularity": 1134,
     "base": "🇱🇧",
     "category": "Flags"
   },
-  "flag-jo": {
+  {
+    "id": 578008,
     "popularity": 1265,
     "base": "🇯🇴",
     "category": "Flags"
   },
-  "flag-kz": {
+  {
+    "id": 924561,
     "popularity": 1375,
     "base": "🇰🇿",
     "category": "Flags"
   },
-  "flag-ky": {
+  {
+    "id": 229711,
     "popularity": 1540,
     "base": "🇰🇾",
     "category": "Flags"
   },
-  "flag-jm": {
+  {
+    "id": 330546,
     "popularity": 1049,
     "base": "🇯🇲",
     "category": "Flags"
   },
-  "flag-kn": {
+  {
+    "id": 835199,
     "popularity": 1508,
     "base": "🇰🇳",
     "category": "Flags"
   },
-  "flag-gu": {
+  {
+    "id": 609839,
     "popularity": 1476,
     "base": "🇬🇺",
     "category": "Flags"
   },
-  "flag-scotland": {
+  {
+    "id": 619287,
     "popularity": 1072,
     "base": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
     "category": "Flags"
   },
-  "flag-kg": {
+  {
+    "id": 420379,
     "popularity": 1433,
     "base": "🇰🇬",
     "category": "Flags"
   },
-  "flag-ke": {
+  {
+    "id": 560879,
     "popularity": 1263,
     "base": "🇰🇪",
     "category": "Flags"
   },
-  "jp": {
+  {
+    "id": 409793,
     "popularity": 579,
     "base": "🇯🇵",
     "category": "Flags"
   },
-  "flag-je": {
+  {
+    "id": 974071,
     "popularity": 1522,
     "base": "🇯🇪",
     "category": "Flags"
   },
-  "flag-vi": {
+  {
+    "id": 218971,
     "popularity": 1338,
     "base": "🇻🇮",
     "category": "Flags"
   },
-  "flag-io": {
+  {
+    "id": 484084,
     "popularity": 1470,
     "base": "🇮🇴",
     "category": "Flags"
   },
-  "flag-im": {
+  {
+    "id": 508112,
     "popularity": 1490,
     "base": "🇮🇲",
     "category": "Flags"
   },
-  "flag-il": {
+  {
+    "id": 857987,
     "popularity": 822,
     "base": "🇮🇱",
     "category": "Flags"
   },
-  "flag-id": {
+  {
+    "id": 339434,
     "popularity": 916,
     "base": "🇮🇩",
     "category": "Flags"
   },
-  "flag-ic": {
+  {
+    "id": 670120,
     "popularity": 1429,
     "base": "🇮🇨",
     "category": "Flags"
   },
-  "flag-ht": {
+  {
+    "id": 995151,
     "popularity": 1254,
     "base": "🇭🇹",
     "category": "Flags"
   },
-  "flag-hn": {
+  {
+    "id": 604678,
     "popularity": 1256,
     "base": "🇭🇳",
     "category": "Flags"
   },
-  "flag-ws": {
+  {
+    "id": 721948,
     "popularity": 1369,
     "base": "🇼🇸",
     "category": "Flags"
   },
-  "flag-gr": {
+  {
+    "id": 206255,
     "popularity": 1054,
     "base": "🇬🇷",
     "category": "Flags"
   },
-  "flag-gp": {
+  {
+    "id": 703249,
     "popularity": 1547,
     "base": "🇬🇵",
     "category": "Flags"
   },
-  "flag-gm": {
+  {
+    "id": 927316,
     "popularity": 1487,
     "base": "🇬🇲",
     "category": "Flags"
   },
-  "flag-gl": {
+  {
+    "id": 552432,
     "popularity": 1396,
     "base": "🇬🇱",
     "category": "Flags"
   },
-  "flag-gi": {
+  {
+    "id": 486782,
     "popularity": 1523,
     "base": "🇬🇮",
     "category": "Flags"
   },
-  "flag-gf": {
+  {
+    "id": 655673,
     "popularity": 1532,
     "base": "🇬🇫",
     "category": "Flags"
   },
-  "flag-ge": {
+  {
+    "id": 258254,
     "popularity": 1243,
     "base": "🇬🇪",
     "category": "Flags"
   },
-  "flag-ga": {
+  {
+    "id": 149146,
     "popularity": 1435,
     "base": "🇬🇦",
     "category": "Flags"
   },
-  "flag-fo": {
+  {
+    "id": 523255,
     "popularity": 1519,
     "base": "🇫🇴",
     "category": "Flags"
   },
-  "flag-fm": {
+  {
+    "id": 160675,
     "popularity": 1502,
     "base": "🇫🇲",
     "category": "Flags"
   },
-  "flag-fj": {
+  {
+    "id": 391484,
     "popularity": 1505,
     "base": "🇫🇯",
     "category": "Flags"
   },
-  "flag-et": {
+  {
+    "id": 617057,
     "popularity": 1358,
     "base": "🇪🇹",
     "category": "Flags"
   },
-  "es": {
+  {
+    "id": 943042,
     "popularity": 766,
     "base": "🇪🇸",
     "category": "Flags"
   },
-  "flag-er": {
+  {
+    "id": 309560,
     "popularity": 1417,
     "base": "🇪🇷",
     "category": "Flags"
   },
-  "flag-eh": {
+  {
+    "id": 356523,
     "popularity": 1446,
     "base": "🇪🇭",
     "category": "Flags"
   },
-  "flag-pa": {
+  {
+    "id": 242916,
     "popularity": 1260,
     "base": "🇵🇦",
     "category": "Flags"
   },
-  "flag-ec": {
+  {
+    "id": 657060,
     "popularity": 1032,
     "base": "🇪🇨",
     "category": "Flags"
   },
-  "flag-ea": {
+  {
+    "id": 716688,
     "popularity": 1150,
     "base": "🇪🇦",
     "category": "Flags"
   },
-  "flag-do": {
+  {
+    "id": 664248,
     "popularity": 1139,
     "base": "🇩🇴",
     "category": "Flags"
   },
-  "flag-mf": {
+  {
+    "id": 339123,
     "popularity": 1411,
     "base": "🇲🇫",
     "category": "Flags"
   },
-  "flag-dk": {
+  {
+    "id": 448937,
     "popularity": 1204,
     "base": "🇩🇰",
     "category": "Flags"
   },
-  "flag-dj": {
+  {
+    "id": 911020,
     "popularity": 1496,
     "base": "🇩🇯",
     "category": "Flags"
   },
-  "flag-dg": {
+  {
+    "id": 332230,
     "popularity": 1536,
     "base": "🇩🇬",
     "category": "Flags"
   },
-  "de": {
+  {
+    "id": 876527,
     "popularity": 689,
     "base": "🇩🇪",
     "category": "Flags"
   },
-  "flag-cw": {
+  {
+    "id": 402306,
     "popularity": 1526,
     "base": "🇨🇼",
     "category": "Flags"
   },
-  "flag-cu": {
+  {
+    "id": 619673,
     "popularity": 1087,
     "base": "🇨🇺",
     "category": "Flags"
   },
-  "flag-ad": {
+  {
+    "id": 460761,
     "popularity": 1342,
     "base": "🇦🇩",
     "category": "Flags"
   },
-  "flag-cp": {
+  {
+    "id": 267138,
     "popularity": 1154,
     "base": "🇨🇵",
     "category": "Flags"
   },
-  "flag-co": {
+  {
+    "id": 816263,
     "popularity": 750,
     "base": "🇨🇴",
     "category": "Flags"
   },
-  "flag-ck": {
+  {
+    "id": 453056,
     "popularity": 1491,
     "base": "🇨🇰",
     "category": "Flags"
   },
-  "flag-cg": {
+  {
+    "id": 228192,
     "popularity": 1434,
     "base": "🇨🇬",
     "category": "Flags"
   },
-  "flag-cd": {
+  {
+    "id": 217377,
     "popularity": 1253,
     "base": "🇨🇩",
     "category": "Flags"
   },
-  "flag-cc": {
+  {
+    "id": 479597,
     "popularity": 1453,
     "base": "🇨🇨",
     "category": "Flags"
   },
-  "flag-by": {
+  {
+    "id": 116522,
     "popularity": 1380,
     "base": "🇧🇾",
     "category": "Flags"
   },
-  "flag-be": {
+  {
+    "id": 967123,
     "popularity": 1077,
     "base": "🇧🇪",
     "category": "Flags"
   },
-  "flag-bt": {
+  {
+    "id": 845184,
     "popularity": 1443,
     "base": "🇧🇹",
     "category": "Flags"
   },
-  "flag-bs": {
+  {
+    "id": 330021,
     "popularity": 1412,
     "base": "🇧🇸",
     "category": "Flags"
   },
-  "flag-bq": {
+  {
+    "id": 330398,
     "popularity": 1489,
     "base": "🇧🇶",
     "category": "Flags"
   },
-  "flag-bn": {
+  {
+    "id": 532890,
     "popularity": 1351,
     "base": "🇧🇳",
     "category": "Flags"
   },
-  "flag-bm": {
+  {
+    "id": 230911,
     "popularity": 1444,
     "base": "🇧🇲",
     "category": "Flags"
   },
-  "flag-bj": {
+  {
+    "id": 879019,
     "popularity": 1337,
     "base": "🇧🇯",
     "category": "Flags"
   },
-  "flag-bi": {
+  {
+    "id": 777098,
     "popularity": 1414,
     "base": "🇧🇮",
     "category": "Flags"
   },
-  "flag-bh": {
+  {
+    "id": 244442,
     "popularity": 1248,
     "base": "🇧🇭",
     "category": "Flags"
   },
-  "flag-bg": {
+  {
+    "id": 874423,
     "popularity": 1171,
     "base": "🇧🇬",
     "category": "Flags"
   },
-  "flag-bf": {
+  {
+    "id": 535538,
     "popularity": 1405,
     "base": "🇧🇫",
     "category": "Flags"
   },
-  "flag-bd": {
+  {
+    "id": 170234,
     "popularity": 1278,
     "base": "🇧🇩",
     "category": "Flags"
   },
-  "flag-az": {
+  {
+    "id": 683980,
     "popularity": 1182,
     "base": "🇦🇿",
     "category": "Flags"
   },
-  "flag-au": {
+  {
+    "id": 854243,
     "popularity": 827,
     "base": "🇦🇺",
     "category": "Flags"
   },
-  "flag-at": {
+  {
+    "id": 491279,
     "popularity": 925,
     "base": "🇦🇹",
     "category": "Flags"
   },
-  "flag-as": {
+  {
+    "id": 751381,
     "popularity": 1403,
     "base": "🇦🇸",
     "category": "Flags"
   },
-  "flag-pe": {
+  {
+    "id": 103165,
     "popularity": 914,
     "base": "🇵🇪",
     "category": "Flags"
   },
-  "flag-am": {
+  {
+    "id": 483488,
     "popularity": 1138,
     "base": "🇦🇲",
     "category": "Flags"
   },
-  "flag-al": {
+  {
+    "id": 791753,
     "popularity": 1166,
     "base": "🇦🇱",
     "category": "Flags"
   },
-  "flag-ai": {
+  {
+    "id": 193914,
     "popularity": 1397,
     "base": "🇦🇮",
     "category": "Flags"
   },
-  "flag-af": {
+  {
+    "id": 177925,
     "popularity": 1271,
     "base": "🇦🇫",
     "category": "Flags"
   },
-  "flag-ac": {
+  {
+    "id": 530546,
     "popularity": 1368,
     "base": "🇦🇨",
     "category": "Flags"
   },
-  "pirate-flag": {
+  {
+    "id": 974164,
     "popularity": 836,
     "base": "🏴‍☠️",
     "category": "Flags"
   },
-  "waving-black-flag": {
+  {
+    "id": 996104,
     "popularity": 889,
     "base": "🏴",
     "category": "Flags"
   },
-  "triangular-flag-on-post": {
+  {
+    "id": 531475,
     "popularity": 212,
     "base": "🚩",
     "category": "Flags"
   },
-  "checkered-flag": {
+  {
+    "id": 433309,
     "popularity": 468,
     "base": "🏁",
     "category": "Flags"
   },
-  "flag-ua": {
+  {
+    "id": 480395,
     "popularity": 1078,
     "base": "🇺🇦",
     "category": "Flags"
   },
-  "flag-tl": {
+  {
+    "id": 719295,
     "popularity": 1465,
     "base": "🇹🇱",
     "category": "Flags"
   },
-  "flag-sc": {
+  {
+    "id": 262980,
     "popularity": 1509,
     "base": "🇸🇨",
     "category": "Flags"
   },
-  "flag-pg": {
+  {
+    "id": 852381,
     "popularity": 1516,
     "base": "🇵🇬",
     "category": "Flags"
   },
-  "flag-ci": {
+  {
+    "id": 983956,
     "popularity": 1162,
     "base": "🇨🇮",
     "category": "Flags"
   },
-  "flag-ki": {
+  {
+    "id": 405287,
     "popularity": 1515,
     "base": "🇰🇮",
     "category": "Flags"
   },
-  "flag-ir": {
+  {
+    "id": 702235,
     "popularity": 1291,
     "base": "🇮🇷",
     "category": "Flags"
   },
-  "flag-hm": {
+  {
+    "id": 337927,
     "popularity": 1415,
     "base": "🇭🇲",
     "category": "Flags"
   },
-  "flag-gy": {
+  {
+    "id": 625484,
     "popularity": 1387,
     "base": "🇬🇾",
     "category": "Flags"
   },
-  "flag-ba": {
+  {
+    "id": 472323,
     "popularity": 1328,
     "base": "🇧🇦",
     "category": "Flags"
   },
-  "flag-lt": {
+  {
+    "id": 201475,
     "popularity": 1413,
     "base": "🇱🇹",
     "category": "Flags"
   },
-  "flag-vn": {
+  {
+    "id": 536698,
     "popularity": 1203,
     "base": "🇻🇳",
     "category": "Flags"
   },
-  "flag-sh": {
+  {
+    "id": 172388,
     "popularity": 1533,
     "base": "🇸🇭",
     "category": "Flags"
   },
-  "flag-wales": {
+  {
+    "id": 301482,
     "popularity": 1159,
     "base": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
     "category": "Flags"
   },
-  "flag-ne": {
+  {
+    "id": 298805,
     "popularity": 1302,
     "base": "🇳🇪",
     "category": "Flags"
   },
-  "fr": {
+  {
+    "id": 608828,
     "popularity": 723,
     "base": "🇫🇷",
     "category": "Flags"
   },
-  "kr": {
+  {
+    "id": 336407,
     "popularity": 694,
     "base": "🇰🇷",
     "category": "Flags"
   },
-  "flag-cv": {
+  {
+    "id": 747291,
     "popularity": 1467,
     "base": "🇨🇻",
     "category": "Flags"
   },
-  "flag-br": {
+  {
+    "id": 548511,
     "popularity": 406,
     "base": "🇧🇷",
     "category": "Flags"
   },
-  "us": {
+  {
+    "id": 647190,
     "popularity": 236,
     "base": "🇺🇸",
     "category": "Flags"
   },
-  "flag-mw": {
+  {
+    "id": 967850,
     "popularity": 1527,
     "base": "🇲🇼",
     "category": "Flags"
   },
-  "flag-cf": {
+  {
+    "id": 450357,
     "popularity": 1503,
     "base": "🇨🇫",
     "category": "Flags"
   },
-  "flag-kh": {
+  {
+    "id": 468389,
     "popularity": 1421,
     "base": "🇰🇭",
     "category": "Flags"
   },
-  "flag-ma": {
+  {
+    "id": 591679,
     "popularity": 999,
     "base": "🇲🇦",
     "category": "Flags"
   },
-  "flag-gn": {
+  {
+    "id": 847880,
     "popularity": 1331,
     "base": "🇬🇳",
     "category": "Flags"
   },
-  "flag-ar": {
+  {
+    "id": 138634,
     "popularity": 672,
     "base": "🇦🇷",
     "category": "Flags"
   },
-  "cn": {
+  {
+    "id": 790620,
     "popularity": 754,
     "base": "🇨🇳",
     "category": "Flags"
   },
-  "flag-zw": {
+  {
+    "id": 959283,
     "popularity": 1300,
     "base": "🇿🇼",
     "category": "Flags"
   },
-  "flag-gq": {
+  {
+    "id": 500791,
     "popularity": 1521,
     "base": "🇬🇶",
     "category": "Flags"
   },
-  "flag-ae": {
+  {
+    "id": 161434,
     "popularity": 845,
     "base": "🇦🇪",
     "category": "Flags"
   },
-  "rainbow-flag": {
+  {
+    "id": 806392,
     "popularity": 377,
     "base": "🏳️‍🌈",
     "category": "Flags"
   },
-  "flag-nr": {
+  {
+    "id": 592510,
     "popularity": 1545,
     "base": "🇳🇷",
     "category": "Flags"
   },
-  "flag-kw": {
+  {
+    "id": 200163,
     "popularity": 1230,
     "base": "🇰🇼",
     "category": "Flags"
   },
-  "flag-bv": {
+  {
+    "id": 431339,
     "popularity": 1409,
     "base": "🇧🇻",
     "category": "Flags"
   },
-  "flag-gs": {
+  {
+    "id": 516635,
     "popularity": 1524,
     "base": "🇬🇸",
     "category": "Flags"
   },
-  "flag-bz": {
+  {
+    "id": 999690,
     "popularity": 1492,
     "base": "🇧🇿",
     "category": "Flags"
   },
-  "flag-ch": {
+  {
+    "id": 142430,
     "popularity": 1116,
     "base": "🇨🇭",
     "category": "Flags"
   },
-  "flag-ax": {
+  {
+    "id": 244349,
     "popularity": 1391,
     "base": "🇦🇽",
     "category": "Flags"
   },
-  "flag-ie": {
+  {
+    "id": 933891,
     "popularity": 991,
     "base": "🇮🇪",
     "category": "Flags"
   },
-  "flag-gw": {
+  {
+    "id": 480503,
     "popularity": 1473,
     "base": "🇬🇼",
     "category": "Flags"
   },
-  "flag-hr": {
+  {
+    "id": 301410,
     "popularity": 1304,
     "base": "🇭🇷",
     "category": "Flags"
   },
-  "flag-bw": {
+  {
+    "id": 759321,
     "popularity": 1355,
     "base": "🇧🇼",
     "category": "Flags"
   },
-  "flag-va": {
+  {
+    "id": 384975,
     "popularity": 1406,
     "base": "🇻🇦",
     "category": "Flags"
   },
-  "flag-gd": {
+  {
+    "id": 940368,
     "popularity": 1501,
     "base": "🇬🇩",
     "category": "Flags"
   },
-  "flag-mu": {
+  {
+    "id": 232812,
     "popularity": 1437,
     "base": "🇲🇺",
     "category": "Flags"
   },
-  "flag-pt": {
+  {
+    "id": 683877,
     "popularity": 973,
     "base": "🇵🇹",
     "category": "Flags"
   },
-  "flag-tt": {
+  {
+    "id": 271404,
     "popularity": 1289,
     "base": "🇹🇹",
     "category": "Flags"
   },
-  "flag-la": {
+  {
+    "id": 110332,
     "popularity": 1381,
     "base": "🇱🇦",
     "category": "Flags"
   },
-  "flag-nu": {
+  {
+    "id": 750654,
     "popularity": 1537,
     "base": "🇳🇺",
     "category": "Flags"
   },
-  "flag-ag": {
+  {
+    "id": 340723,
     "popularity": 1404,
     "base": "🇦🇬",
     "category": "Flags"
   },
-  "flag-tr": {
+  {
+    "id": 479360,
     "popularity": 454,
     "base": "🇹🇷",
     "category": "Flags"
   },
-  "flag-sz": {
+  {
+    "id": 289453,
     "popularity": 1494,
     "base": "🇸🇿",
     "category": "Flags"
   },
-  "it": {
+  {
+    "id": 877226,
     "popularity": 546,
     "base": "🇮🇹",
     "category": "Flags"
   },
-  "flag-mv": {
+  {
+    "id": 702481,
     "popularity": 1474,
     "base": "🇲🇻",
     "category": "Flags"
   },
-  "skin-tone-5": {
+  {
+    "id": 734908,
     "popularity": 9999,
     "base": "🏾",
     "category": "Tones"
   },
-  "skin-tone-4": {
+  {
+    "id": 235652,
     "popularity": 9999,
     "base": "🏽",
     "category": "Tones"
   },
-  "skin-tone-3": {
+  {
+    "id": 893720,
     "popularity": 9999,
     "base": "🏼",
     "category": "Tones"
   },
-  "skin-tone-6": {
+  {
+    "id": 389209,
     "popularity": 9999,
     "base": "🏿",
     "category": "Tones"
   },
-  "skin-tone-2": {
+  {
+    "id": 348352,
     "popularity": 9999,
     "base": "🏻",
     "category": "Tones"
   }
-}
+]
