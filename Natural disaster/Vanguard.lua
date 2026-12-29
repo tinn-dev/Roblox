@@ -25,6 +25,7 @@ HTTP = CR(game:GetService("HttpService"))
 TS = CR(game:GetService("TweenService"))
 RUNSERVICE = CR(game:GetService("RunService"))
 PLAYERS = CR(game:GetService("Players"))
+UIS = CR(game:GetService("UserInputService"))
 WORKSPACE = CR(game:GetService("Workspace"))
 
 LOCAL_PLAYER = PLAYERS.LocalPlayer
@@ -1378,6 +1379,19 @@ PredictingDisasters, TOGGLE_PD = ADD_OPTION(107893299352180, "Predicting disaste
     SET_SETTING("PredictingDisasters", state)
 end)
 if GET_SETTING("PredictingDisasters") then TOGGLE_PD(true) end
+
+-- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
+
+UIS.InputBegan:Connect(function(input, gameProcessed)
+    if input.KeyCode == Enum.KeyCode.V then
+    if GUISERVICE.MenuIsOpen then return end
+        OPEN_VG()
+    end
+end)
+
+if UIS.KeyboardEnabled then
+    Notify("PC or keyboard detected", "You can press the V key to open or close the menu!", 10)
+end
 
 -- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
 
