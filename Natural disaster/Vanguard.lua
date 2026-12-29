@@ -18,7 +18,7 @@ ENV.VG_LOADED = true
 
 -- =÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷=÷= --
 
-CR = cloneref or function(object) return object end
+CR = cloneref or function(obj) return obj end
 CORE = CR(game:GetService("CoreGui"))
 GUISERVICE = CR(game:GetService("GuiService"))
 HTTP = CR(game:GetService("HttpService"))
